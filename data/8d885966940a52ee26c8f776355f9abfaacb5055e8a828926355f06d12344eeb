@@ -1,0 +1,17 @@
+{
+	id: "5d49718d-6a3c-4cc3-befc-919a65cb0fe1"
+	type: "player"
+	player_name: "Yuik1ne"
+	ranks: {
+		5d49718d-6a3c-4cc3-befc-919a65cb0fe1: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Yuik1ne"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF5959"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
