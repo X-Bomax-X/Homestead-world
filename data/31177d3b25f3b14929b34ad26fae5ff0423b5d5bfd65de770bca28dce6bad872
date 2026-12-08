@@ -2904,6 +2904,7 @@
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
       "cooked_mutton": "2026-12-08 14:06:49 +0200",
+      "cooked_beef": "2026-12-08 16:23:38 +0200",
       "apple": "2026-12-08 11:26:04 +0200",
       "mutton": "2026-12-08 14:40:17 +0200",
       "carrot": "2026-12-08 12:04:39 +0200"
@@ -8592,73 +8593,73 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 16:22:21 +0200"
+      "log_spam_fixer": "2026-12-08 16:32:22 +0200"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 16:22:21 +0200"
+      "log_spam_fixer": "2026-12-08 16:32:22 +0200"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 16:22:21 +0200"
+      "log_spam_fixer": "2026-12-08 16:32:22 +0200"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 16:22:21 +0200"
+      "log_spam_fixer": "2026-12-08 16:32:22 +0200"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 16:22:21 +0200"
+      "log_spam_fixer": "2026-12-08 16:32:22 +0200"
     },
     "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 16:22:21 +0200"
+      "log_spam_fixer": "2026-12-08 16:32:22 +0200"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 16:22:21 +0200"
+      "log_spam_fixer": "2026-12-08 16:32:22 +0200"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 16:22:21 +0200"
+      "log_spam_fixer": "2026-12-08 16:32:22 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 16:22:21 +0200"
+      "log_spam_fixer": "2026-12-08 16:32:22 +0200"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 16:22:21 +0200"
+      "log_spam_fixer": "2026-12-08 16:32:22 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 16:22:21 +0200"
+      "log_spam_fixer": "2026-12-08 16:32:22 +0200"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 16:22:21 +0200"
+      "log_spam_fixer": "2026-12-08 16:32:22 +0200"
     },
     "done": false
   },
@@ -8701,6 +8702,12 @@
   "minecraft:recipes/building_blocks/stone_stairs_from_stone_stonecutting": {
     "criteria": {
       "has_stone": "2026-12-08 15:34:28 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/redwood_window_sill": {
+    "criteria": {
+      "has_flower_pot": "2026-12-08 16:29:56 +0200"
     },
     "done": true
   },
@@ -8752,6 +8759,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/cherry_window_sill": {
+    "criteria": {
+      "has_flower_pot": "2026-12-08 16:29:56 +0200"
+    },
+    "done": true
+  },
   "cozystudioscore:recipes/misc/peaceful_mob_drops/rabbit_hide": {
     "criteria": {
       "has_leather": "2026-12-08 16:01:07 +0200"
@@ -8773,6 +8786,12 @@
   "railways:recipes/misc/crafting/palettes/trapdoors/turquoise_locometal_trapdoor": {
     "criteria": {
       "has_item": "2026-12-08 15:54:25 +0200"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/sign_post_oak": {
+    "criteria": {
+      "has_oak_sign": "2026-12-08 16:27:13 +0200"
     },
     "done": true
   },
@@ -8842,6 +8861,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/mangrove_window_sill": {
+    "criteria": {
+      "has_flower_pot": "2026-12-08 16:29:56 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/copper_valve_handle_from_others": {
     "criteria": {
       "has_item": "2026-12-08 16:07:00 +0200"
@@ -8869,6 +8894,12 @@
   "clutter:recipes/building_blocks/reinforced_copper_glass": {
     "criteria": {
       "has_glass": "2026-12-08 16:21:31 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_ingot_from_nuggets": {
+    "criteria": {
+      "has_iron_nugget": "2026-12-08 16:31:13 +0200"
     },
     "done": true
   },
@@ -8950,6 +8981,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/warped_window_sill": {
+    "criteria": {
+      "has_flower_pot": "2026-12-08 16:29:56 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/pink_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-12-08 16:21:54 +0200"
@@ -8974,6 +9011,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/decorated_pot_simple": {
+    "criteria": {
+      "has_brick": "2026-12-08 16:29:33 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/copper_catwalk_from_stonecutting": {
     "criteria": {
       "has_item": "2026-12-08 16:07:00 +0200"
@@ -8989,6 +9032,12 @@
   "minecraft:recipes/brewing/glass_bottle": {
     "criteria": {
       "has_glass": "2026-12-08 16:21:31 +0200"
+    },
+    "done": true
+  },
+  "vinery:recipes/loam": {
+    "criteria": {
+      "has_clay_ball": "2026-12-08 16:28:47 +0200"
     },
     "done": true
   },
@@ -9028,6 +9077,12 @@
     },
     "done": true
   },
+  "beautify:botanist_workbench": {
+    "criteria": {
+      "requirement": "2026-12-08 16:29:56 +0200"
+    },
+    "done": true
+  },
   "railways:recipes/misc/crafting/palettes/trapdoors/gray_locometal_trapdoor": {
     "criteria": {
       "has_item": "2026-12-08 15:54:25 +0200"
@@ -9049,6 +9104,12 @@
   "minecraft:recipes/decorations/brown_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-12-08 16:21:54 +0200"
+    },
+    "done": true
+  },
+  "beautify:candelabras": {
+    "criteria": {
+      "requirement": "2026-12-08 16:31:13 +0200"
     },
     "done": true
   },
@@ -9076,6 +9137,12 @@
     },
     "done": true
   },
+  "supplementaries:recipes/daub": {
+    "criteria": {
+      "has_clay_ball": "2026-12-08 16:28:47 +0200"
+    },
+    "done": true
+  },
   "sophisticatedbackpacks:recipes/misc/iron_backpack": {
     "criteria": {
       "has_backpack": "2026-12-08 16:04:12 +0200"
@@ -9085,6 +9152,12 @@
   "candlelight:recipes/cooking_pot": {
     "criteria": {
       "has_copper_ingot": "2026-12-08 16:07:00 +0200"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/window_sill": {
+    "criteria": {
+      "has_flower_pot": "2026-12-08 16:29:56 +0200"
     },
     "done": true
   },
@@ -9238,6 +9311,12 @@
     },
     "done": true
   },
+  "supplementaries:recipes/planter_rich": {
+    "criteria": {
+      "has_brick": "2026-12-08 16:29:33 +0200"
+    },
+    "done": true
+  },
   "supplementaries:recipes/pedestal": {
     "criteria": {
       "has_stone_bricks": "2026-12-08 15:37:44 +0200"
@@ -9274,6 +9353,24 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/crimson_window_sill": {
+    "criteria": {
+      "has_flower_pot": "2026-12-08 16:29:56 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/ornate_iron_window": {
+    "criteria": {
+      "has_ingredient": "2026-12-08 16:31:13 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/spruce_window_sill": {
+    "criteria": {
+      "has_flower_pot": "2026-12-08 16:29:56 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/copper_facade_from_stonecutting": {
     "criteria": {
       "has_item": "2026-12-08 16:07:00 +0200"
@@ -9283,6 +9380,12 @@
   "minecraft:recipes/decorations/item_frame": {
     "criteria": {
       "has_leather": "2026-12-08 16:01:07 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/dark_oak_window_sill": {
+    "criteria": {
+      "has_flower_pot": "2026-12-08 16:29:56 +0200"
     },
     "done": true
   },
@@ -9325,6 +9428,12 @@
   "candlelight:recipes/stone_bricks_counter": {
     "criteria": {
       "has_stone_bricks": "2026-12-08 15:37:44 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/oven": {
+    "criteria": {
+      "has_oven": "2026-12-08 16:29:33 +0200"
     },
     "done": true
   },
@@ -9412,9 +9521,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/bricks": {
+    "criteria": {
+      "has_brick": "2026-12-08 16:29:33 +0200"
+    },
+    "done": true
+  },
   "railways:recipes/misc/crafting/palettes/trapdoors/cyan_locometal_trapdoor": {
     "criteria": {
       "has_item": "2026-12-08 15:54:25 +0200"
+    },
+    "done": true
+  },
+  "hexalia:recipes/decorations/censer": {
+    "criteria": {
+      "has_brick": "2026-12-08 16:29:33 +0200"
     },
     "done": true
   },
@@ -9652,6 +9773,18 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/clay": {
+    "criteria": {
+      "has_clay_ball": "2026-12-08 16:28:47 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/acacia_window_sill": {
+    "criteria": {
+      "has_flower_pot": "2026-12-08 16:29:56 +0200"
+    },
+    "done": true
+  },
   "justhammers:recipes/tools/stone_destructor_hammer": {
     "criteria": {
       "has_material": "2026-12-08 15:34:28 +0200"
@@ -9748,6 +9881,12 @@
     },
     "done": true
   },
+  "farm_and_charm:recipes/pitchfork": {
+    "criteria": {
+      "has_iron_nugget": "2026-12-08 16:31:13 +0200"
+    },
+    "done": true
+  },
   "sootychimneys:recipes/decorations/stone_brick_chimney": {
     "criteria": {
       "has_stone": "2026-12-08 15:34:28 +0200"
@@ -9769,6 +9908,12 @@
   "clutter:recipes/decorations/oak_window_sill": {
     "criteria": {
       "has_oak_slab": "2026-12-08 15:39:56 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/brick": {
+    "criteria": {
+      "has_clay_ball": "2026-12-08 16:28:47 +0200"
     },
     "done": true
   },
@@ -9805,6 +9950,12 @@
   "railways:recipes/misc/crafting/palettes/windows/scorchia_single_pane_locometal_window": {
     "criteria": {
       "has_item": "2026-12-08 16:21:31 +0200"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/kiln/clay_to_brick": {
+    "criteria": {
+      "has_ingredient": "2026-12-08 16:28:47 +0200"
     },
     "done": true
   },
@@ -9850,6 +10001,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/bamboo_window_sill": {
+    "criteria": {
+      "has_flower_pot": "2026-12-08 16:29:56 +0200"
+    },
+    "done": true
+  },
   "bakery:recipes/jar": {
     "criteria": {
       "has_glass_pane": "2026-12-08 16:21:54 +0200"
@@ -9880,6 +10037,12 @@
     },
     "done": true
   },
+  "vinery:recipes/flower_pot": {
+    "criteria": {
+      "has_brick": "2026-12-08 16:29:33 +0200"
+    },
+    "done": true
+  },
   "railways:recipes/misc/crafting/palettes/windows/red_single_pane_locometal_window": {
     "criteria": {
       "has_item": "2026-12-08 16:21:31 +0200"
@@ -9907,6 +10070,12 @@
   "create:recipes/building_blocks/tiled_glass_pane_from_colorless_glass_panes_stonecutting": {
     "criteria": {
       "has_colorless_glass_panes": "2026-12-08 16:21:54 +0200"
+    },
+    "done": true
+  },
+  "hexalia:recipes/brewing/rustic_bottle": {
+    "criteria": {
+      "has_clay_ball": "2026-12-08 16:28:47 +0200"
     },
     "done": true
   },
@@ -9949,6 +10118,12 @@
   "railways:recipes/misc/crafting/palettes/windows/black_single_pane_locometal_window": {
     "criteria": {
       "has_item": "2026-12-08 16:21:31 +0200"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/skillet": {
+    "criteria": {
+      "has_brick": "2026-12-08 16:29:33 +0200"
     },
     "done": true
   },
@@ -10003,6 +10178,12 @@
   "railways:recipes/misc/crafting/palettes/windows/olive_green_single_pane_locometal_window": {
     "criteria": {
       "has_item": "2026-12-08 16:21:31 +0200"
+    },
+    "done": true
+  },
+  "bakery:recipes/baking_station": {
+    "criteria": {
+      "has_brick": "2026-12-08 16:29:33 +0200"
     },
     "done": true
   },
@@ -10102,6 +10283,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/jungle_window_sill": {
+    "criteria": {
+      "has_flower_pot": "2026-12-08 16:29:56 +0200"
+    },
+    "done": true
+  },
   "regions_unexplored:recipes/building_blocks/stone_grass_block": {
     "criteria": {
       "has_stone": "2026-12-08 15:34:28 +0200"
@@ -10153,6 +10340,12 @@
   "railways:recipes/misc/crafting/palettes/windows/gray_single_pane_locometal_window": {
     "criteria": {
       "has_item": "2026-12-08 16:21:31 +0200"
+    },
+    "done": true
+  },
+  "candlelight:recipes/table_set": {
+    "criteria": {
+      "has_brick": "2026-12-08 16:29:33 +0200"
     },
     "done": true
   },
@@ -10258,6 +10451,12 @@
     },
     "done": true
   },
+  "brewery:recipes/breathalyzer": {
+    "criteria": {
+      "has_iron_nugget": "2026-12-08 16:31:13 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/horizontal_framed_glass_pane_from_colorless_glass_panes_stonecutting": {
     "criteria": {
       "has_colorless_glass_panes": "2026-12-08 16:21:54 +0200"
@@ -10267,6 +10466,12 @@
   "natures_spirit:recipes/building_blocks/sandy_soil": {
     "criteria": {
       "has_sand": "2026-12-08 16:20:15 +0200"
+    },
+    "done": true
+  },
+  "bakery:recipes/cake_stand": {
+    "criteria": {
+      "has_brick": "2026-12-08 16:29:33 +0200"
     },
     "done": true
   },
@@ -10345,6 +10550,12 @@
   "minecraft:recipes/building_blocks/glass": {
     "criteria": {
       "has_smelts_to_glass": "2026-12-08 16:20:15 +0200"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/sign_post_birch": {
+    "criteria": {
+      "has_birch_sign": "2026-12-08 16:25:29 +0200"
     },
     "done": true
   },
@@ -10510,9 +10721,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/flower_pot": {
+    "criteria": {
+      "has_brick": "2026-12-08 16:29:33 +0200"
+    },
+    "done": true
+  },
   "mcwholidays:recipes/gravestone": {
     "criteria": {
       "has_planks": "2026-12-08 15:34:28 +0200"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/sconce_soul": {
+    "criteria": {
+      "has_iron_nugget": "2026-12-08 16:31:13 +0200"
     },
     "done": true
   },
@@ -10525,6 +10748,12 @@
   "create:recipes/building_blocks/tiled_glass_from_colorless_glass_stonecutting": {
     "criteria": {
       "has_colorless_glass": "2026-12-08 16:21:31 +0200"
+    },
+    "done": true
+  },
+  "sootychimneys:recipes/decorations/brick_chimney": {
+    "criteria": {
+      "has_brick": "2026-12-08 16:29:33 +0200"
     },
     "done": true
   },
