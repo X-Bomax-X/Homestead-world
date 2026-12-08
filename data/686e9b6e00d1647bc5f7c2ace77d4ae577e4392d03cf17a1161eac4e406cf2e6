@@ -8593,73 +8593,73 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 17:02:27 +0200"
+      "log_spam_fixer": "2026-12-08 17:12:27 +0200"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 17:02:27 +0200"
+      "log_spam_fixer": "2026-12-08 17:12:27 +0200"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 17:02:27 +0200"
+      "log_spam_fixer": "2026-12-08 17:12:27 +0200"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 17:02:27 +0200"
+      "log_spam_fixer": "2026-12-08 17:12:27 +0200"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 17:02:27 +0200"
+      "log_spam_fixer": "2026-12-08 17:12:27 +0200"
     },
     "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 17:02:27 +0200"
+      "log_spam_fixer": "2026-12-08 17:12:27 +0200"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 17:02:27 +0200"
+      "log_spam_fixer": "2026-12-08 17:12:27 +0200"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 17:02:27 +0200"
+      "log_spam_fixer": "2026-12-08 17:12:27 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 17:02:27 +0200"
+      "log_spam_fixer": "2026-12-08 17:12:27 +0200"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 17:02:27 +0200"
+      "log_spam_fixer": "2026-12-08 17:12:27 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 17:02:27 +0200"
+      "log_spam_fixer": "2026-12-08 17:12:27 +0200"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 17:02:27 +0200"
+      "log_spam_fixer": "2026-12-08 17:12:27 +0200"
     },
     "done": false
   },
@@ -8746,6 +8746,12 @@
       "has_copper_ingot": "2026-12-08 16:07:00 +0200"
     },
     "done": true
+  },
+  "farmersdelight:main/plant_all_crops": {
+    "criteria": {
+      "wheat": "2026-12-08 17:11:06 +0200"
+    },
+    "done": false
   },
   "supplementaries:recipes/wrench": {
     "criteria": {
@@ -8879,6 +8885,12 @@
     },
     "done": true
   },
+  "hearth_and_home:recipes/thatch": {
+    "criteria": {
+      "has_item": "2026-12-08 17:10:59 +0200"
+    },
+    "done": true
+  },
   "handcrafted:recipes/misc/skeleton_trophy": {
     "criteria": {
       "has_skeleton_trophy": "2026-12-08 15:34:28 +0200"
@@ -8888,6 +8900,12 @@
   "railways:recipes/misc/crafting/palettes/trapdoors/locometal_trapdoor": {
     "criteria": {
       "has_item": "2026-12-08 15:54:25 +0200"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/wheat_dough_from_egg": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
     },
     "done": true
   },
@@ -9098,6 +9116,12 @@
   "create:recipes/building_blocks/vertical_framed_glass_from_colorless_glass_stonecutting": {
     "criteria": {
       "has_colorless_glass": "2026-12-08 16:21:31 +0200"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/food/peaceful_mob_drops/mutton": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
     },
     "done": true
   },
@@ -9407,6 +9431,12 @@
     },
     "done": true
   },
+  "cozystudioscore:recipes/shapless_bread": {
+    "criteria": {
+      "has_ingredient": "2026-12-08 17:10:59 +0200"
+    },
+    "done": true
+  },
   "hearth_and_home:recipes/barred_glass": {
     "criteria": {
       "has_item": "2026-12-08 16:21:31 +0200"
@@ -9446,6 +9476,12 @@
   "handcrafted:recipes/misc/pillager_trophy": {
     "criteria": {
       "has_pillager_trophy": "2026-12-08 15:34:28 +0200"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/food/shapless_bread": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
     },
     "done": true
   },
@@ -9551,6 +9587,12 @@
     },
     "done": true
   },
+  "candlelight:recipes/dough": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
+    },
+    "done": true
+  },
   "railways:recipes/misc/crafting/palettes/trapdoors/cyan_locometal_trapdoor": {
     "criteria": {
       "has_item": "2026-12-08 15:54:25 +0200"
@@ -9566,6 +9608,12 @@
   "minecraft:recipes/building_blocks/chiseled_stone_bricks": {
     "criteria": {
       "has_tag": "2026-12-08 15:37:44 +0200"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/food/peaceful_mob_drops/beef": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
     },
     "done": true
   },
@@ -9680,6 +9728,12 @@
   "railways:recipes/misc/crafting/palettes/trapdoors/yellow_locometal_trapdoor": {
     "criteria": {
       "has_item": "2026-12-08 15:54:25 +0200"
+    },
+    "done": true
+  },
+  "brewery:recipes/rope": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
     },
     "done": true
   },
@@ -9989,9 +10043,21 @@
     },
     "done": true
   },
+  "clutter:recipes/misc/beach_hat": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
+    },
+    "done": true
+  },
   "railways:recipes/misc/crafting/palettes/windows/scorchia_single_pane_locometal_window": {
     "criteria": {
       "has_item": "2026-12-08 16:21:31 +0200"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/pie_crust": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
     },
     "done": true
   },
@@ -10037,6 +10103,12 @@
     },
     "done": true
   },
+  "regions_unexplored:recipes/misc/red_dye_from_poppy_bush": {
+    "criteria": {
+      "has_poppy_bush": "2026-12-08 17:08:06 +0200"
+    },
+    "done": true
+  },
   "railways:recipes/misc/crafting/palettes/trapdoors/green_locometal_trapdoor": {
     "criteria": {
       "has_item": "2026-12-08 15:54:25 +0200"
@@ -10058,6 +10130,12 @@
   "createdeco:recipes/decorations/copper_bars_from_stonecutting": {
     "criteria": {
       "has_item": "2026-12-08 16:07:00 +0200"
+    },
+    "done": true
+  },
+  "vinery:recipes/basket": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
     },
     "done": true
   },
@@ -10283,6 +10361,18 @@
     },
     "done": true
   },
+  "brewery:recipes/pretzel": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
+    },
+    "done": true
+  },
+  "brewery:recipes/gingerbread": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
+    },
+    "done": true
+  },
   "railways:recipes/misc/crafting/palettes/windows/orange_single_pane_locometal_window": {
     "criteria": {
       "has_item": "2026-12-08 16:21:31 +0200"
@@ -10391,9 +10481,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/food/bread": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
+    },
+    "done": true
+  },
   "railways:recipes/misc/crafting/palettes/windows/gray_single_pane_locometal_window": {
     "criteria": {
       "has_item": "2026-12-08 16:21:31 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/hay_block": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
     },
     "done": true
   },
@@ -10565,6 +10667,12 @@
     },
     "done": true
   },
+  "meadow:recipes/cheese_tart": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
+    },
+    "done": true
+  },
   "mcwholidays:recipes/orange_oak_leaves_carpet": {
     "criteria": {
       "has_planks": "2026-12-08 15:45:59 +0200"
@@ -10703,6 +10811,12 @@
     },
     "done": true
   },
+  "vinery:recipes/straw_hat": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
+    },
+    "done": true
+  },
   "railways:recipes/misc/crafting/palettes/windows/pine_green_single_pane_locometal_window": {
     "criteria": {
       "has_item": "2026-12-08 16:21:31 +0200"
@@ -10736,6 +10850,12 @@
   "sophisticatedbackpacks:recipes/misc/copper_backpack": {
     "criteria": {
       "has_backpack": "2026-12-08 16:04:12 +0200"
+    },
+    "done": true
+  },
+  "meadow:recipes/cheesecake": {
+    "criteria": {
+      "has_wheat": "2026-12-08 17:10:59 +0200"
     },
     "done": true
   },
@@ -10784,6 +10904,12 @@
   "railways:recipes/misc/crafting/palettes/trapdoors/scorchia_locometal_trapdoor": {
     "criteria": {
       "has_item": "2026-12-08 15:54:25 +0200"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/plant_seed": {
+    "criteria": {
+      "wheat": "2026-12-08 17:11:06 +0200"
     },
     "done": true
   },
