@@ -1,0 +1,12 @@
+{
+	version: 1
+	uuid: "248770e6b75744578004f937b115c8cd"
+	name: "X_Bomax_X#248770e6"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}
