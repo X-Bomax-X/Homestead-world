@@ -1,0 +1,17 @@
+{
+	id: "3e1af6bf-9edf-498e-aeb4-72de965fe9f9"
+	type: "player"
+	player_name: "Amogus12067"
+	ranks: {
+		3e1af6bf-9edf-498e-aeb4-72de965fe9f9: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Amogus12067"
+		"ftbteams:description": ""
+		"ftbteams:color": "#5963FF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
