@@ -25,7 +25,7 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 22:20:42 +0200"
+      "log_spam_fixer": "2026-12-08 22:30:42 +0200"
     },
     "done": false
   },
@@ -192,6 +192,18 @@
     },
     "done": true
   },
+  "minecraft:adventure/sleep_in_bed": {
+    "criteria": {
+      "slept_in_bed": "2026-12-08 22:21:24 +0200"
+    },
+    "done": true
+  },
+  "vc_gliders:recipes/transportation/paraglider_iron": {
+    "criteria": {
+      "has_crafting_table": "2026-12-08 22:28:59 +0200"
+    },
+    "done": true
+  },
   "cozystudioscore:recipes/misc/peaceful_mob_drops/rotten_flesh_from_mutton": {
     "criteria": {
       "has_mutton": "2026-12-08 22:04:26 +0200"
@@ -247,6 +259,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/packed_mud": {
+    "criteria": {
+      "has_mud": "2026-12-08 22:26:28 +0200"
+    },
+    "done": true
+  },
   "spuds_shops:recipes/building_blocks/shop_birch_green": {
     "criteria": {
       "has_chest": "2026-12-08 22:08:36 +0200"
@@ -274,6 +292,12 @@
   "bakery:recipes/bread_knife": {
     "criteria": {
       "has_iron_ingot": "2026-12-08 22:02:41 +0200"
+    },
+    "done": true
+  },
+  "vc_gliders:recipes/misc/reinforced_paper": {
+    "criteria": {
+      "has_crafting_table": "2026-12-08 22:28:59 +0200"
     },
     "done": true
   },
@@ -371,6 +395,12 @@
   "spuds_shops:recipes/building_blocks/shop_oak_gray": {
     "criteria": {
       "has_chest": "2026-12-08 22:08:36 +0200"
+    },
+    "done": true
+  },
+  "vc_gliders:recipes/transportation/paraglider_gold": {
+    "criteria": {
+      "has_crafting_table": "2026-12-08 22:28:59 +0200"
     },
     "done": true
   },
@@ -497,6 +527,12 @@
   "railways:recipes/misc/crafting/palettes/trapdoors/olive_green_locometal_trapdoor": {
     "criteria": {
       "has_item": "2026-12-08 22:09:04 +0200"
+    },
+    "done": true
+  },
+  "vc_gliders:recipes/transportation/paraglider_netherite": {
+    "criteria": {
+      "has_crafting_table": "2026-12-08 22:28:59 +0200"
     },
     "done": true
   },
@@ -683,7 +719,7 @@
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 22:20:42 +0200"
+      "log_spam_fixer": "2026-12-08 22:30:42 +0200"
     },
     "done": false
   },
@@ -828,6 +864,12 @@
     },
     "done": true
   },
+  "candlelight:recipes/mud_stove": {
+    "criteria": {
+      "has_mud": "2026-12-08 22:26:28 +0200"
+    },
+    "done": true
+  },
   "tokimistoolshed:recipes/smelting/diamond_excavator_smelting": {
     "criteria": {
       "has_diamond_excavator": "2026-12-08 21:54:23 +0200"
@@ -867,6 +909,12 @@
   "regions_unexplored:recipes/transportation/pine_chest_boat": {
     "criteria": {
       "has_boat": "2026-12-08 22:08:12 +0200"
+    },
+    "done": true
+  },
+  "sootychimneys:recipes/decorations/mud_brick_chimney": {
+    "criteria": {
+      "has_mud": "2026-12-08 22:26:28 +0200"
     },
     "done": true
   },
@@ -980,7 +1028,7 @@
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 22:20:42 +0200"
+      "log_spam_fixer": "2026-12-08 22:30:42 +0200"
     },
     "done": false
   },
@@ -1152,6 +1200,12 @@
     },
     "done": true
   },
+  "vc_gliders:recipes/misc/reinforced_paper_gold": {
+    "criteria": {
+      "has_crafting_table": "2026-12-08 22:28:59 +0200"
+    },
+    "done": true
+  },
   "spuds_shops:recipes/building_blocks/shelf_shop_birch": {
     "criteria": {
       "has_chest": "2026-12-08 22:08:36 +0200"
@@ -1231,6 +1285,12 @@
     },
     "done": true
   },
+  "vc_gliders:recipes/misc/reinforced_paper_iron": {
+    "criteria": {
+      "has_crafting_table": "2026-12-08 22:28:59 +0200"
+    },
+    "done": true
+  },
   "biomeswevegone:recipes/transportation/blue_enchanted_chest_boat": {
     "criteria": {
       "has_boat": "2026-12-08 22:08:12 +0200"
@@ -1240,6 +1300,12 @@
   "minecraft:recipes/combat/shield": {
     "criteria": {
       "has_iron_ingot": "2026-12-08 22:02:41 +0200"
+    },
+    "done": true
+  },
+  "immersive_furniture:misc/furniture_crafter": {
+    "criteria": {
+      "has_item": "2026-12-08 22:28:59 +0200"
     },
     "done": true
   },
@@ -1324,7 +1390,7 @@
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 22:20:42 +0200"
+      "log_spam_fixer": "2026-12-08 22:30:42 +0200"
     },
     "done": false
   },
@@ -1511,6 +1577,12 @@
       "temperate_grove": "2026-12-08 21:57:15 +0200"
     },
     "done": false
+  },
+  "cozystudioscore:recipes/decorations/arborist_table": {
+    "criteria": {
+      "has_crafting_table": "2026-12-08 22:28:59 +0200"
+    },
+    "done": true
   },
   "spuds_shops:recipes/building_blocks/shop_crimson_cyan": {
     "criteria": {
@@ -1898,7 +1970,7 @@
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 22:20:42 +0200"
+      "log_spam_fixer": "2026-12-08 22:30:42 +0200"
     },
     "done": false
   },
@@ -2252,6 +2324,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/charcoal": {
+    "criteria": {
+      "has_log": "2026-12-08 22:26:02 +0200"
+    },
+    "done": true
+  },
   "vinery:recipes/campfire": {
     "criteria": {
       "has_stick": "2026-12-08 22:17:29 +0200"
@@ -2375,6 +2453,12 @@
   "farmersdelight:recipes/food/shepherds_pie_block": {
     "criteria": {
       "has_cooked_mutton": "2026-12-08 22:17:23 +0200"
+    },
+    "done": true
+  },
+  "vc_gliders:recipes/misc/copper_upgrade": {
+    "criteria": {
+      "has_crafting_table": "2026-12-08 22:28:59 +0200"
     },
     "done": true
   },
@@ -2735,6 +2819,12 @@
   "cozystudioscore:recipes/deepslate_stonecutting/polished_deepslate_stairs_from_deepslate_stonecutting": {
     "criteria": {
       "has_ingredient": "2026-12-08 21:54:23 +0200"
+    },
+    "done": true
+  },
+  "candlelight:recipes/mud_counter": {
+    "criteria": {
+      "has_mud": "2026-12-08 22:26:28 +0200"
     },
     "done": true
   },
@@ -3378,6 +3468,12 @@
     },
     "done": true
   },
+  "vc_gliders:recipes/misc/reinforced_paper_netherite": {
+    "criteria": {
+      "has_crafting_table": "2026-12-08 22:28:59 +0200"
+    },
+    "done": true
+  },
   "regions_unexplored:recipes/transportation/willow_boat": {
     "criteria": {
       "in_water": "2026-12-08 21:56:12 +0200"
@@ -3405,6 +3501,12 @@
   "spuds_shops:recipes/building_blocks/shop_warped_gray": {
     "criteria": {
       "has_chest": "2026-12-08 22:08:36 +0200"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-12-08 22:28:59 +0200"
     },
     "done": true
   },
@@ -3465,6 +3567,12 @@
   "minecraft:recipes/decorations/ladder": {
     "criteria": {
       "has_stick": "2026-12-08 22:17:29 +0200"
+    },
+    "done": true
+  },
+  "vc_gliders:recipes/misc/reinforced_paper_diamond": {
+    "criteria": {
+      "has_crafting_table": "2026-12-08 22:28:59 +0200"
     },
     "done": true
   },
@@ -3586,6 +3694,12 @@
   "spuds_shops:recipes/building_blocks/shop_cherry_lime": {
     "criteria": {
       "has_chest": "2026-12-08 22:08:36 +0200"
+    },
+    "done": true
+  },
+  "biomeswevegone:recipes/building_blocks/maple_wood": {
+    "criteria": {
+      "has_log": "2026-12-08 22:26:02 +0200"
     },
     "done": true
   },
@@ -3844,7 +3958,7 @@
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 22:20:42 +0200"
+      "log_spam_fixer": "2026-12-08 22:30:42 +0200"
     },
     "done": false
   },
@@ -4006,7 +4120,7 @@
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 22:20:42 +0200"
+      "log_spam_fixer": "2026-12-08 22:30:42 +0200"
     },
     "done": false
   },
@@ -4138,7 +4252,7 @@
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 22:20:42 +0200"
+      "log_spam_fixer": "2026-12-08 22:30:42 +0200"
     },
     "done": false
   },
@@ -4630,9 +4744,15 @@
     },
     "done": true
   },
+  "vc_gliders:recipes/transportation/paraglider_wood": {
+    "criteria": {
+      "has_crafting_table": "2026-12-08 22:28:59 +0200"
+    },
+    "done": true
+  },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 22:20:42 +0200"
+      "log_spam_fixer": "2026-12-08 22:30:42 +0200"
     },
     "done": false
   },
@@ -4662,7 +4782,7 @@
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 22:20:42 +0200"
+      "log_spam_fixer": "2026-12-08 22:30:42 +0200"
     },
     "done": false
   },
@@ -5334,6 +5454,12 @@
     },
     "done": true
   },
+  "create:recipes/misc/crafting/appliances/crafting_blueprint": {
+    "criteria": {
+      "has_item": "2026-12-08 22:28:59 +0200"
+    },
+    "done": true
+  },
   "candlelight:recipes/floorboard": {
     "criteria": {
       "has_oak_planks": "2026-12-08 22:17:26 +0200"
@@ -5684,6 +5810,12 @@
     },
     "done": true
   },
+  "naturescompass:natures_compass_log": {
+    "criteria": {
+      "has_log": "2026-12-08 22:26:02 +0200"
+    },
+    "done": true
+  },
   "mcwholidays:recipes/standing_rake": {
     "criteria": {
       "has_planks": "2026-12-08 22:17:29 +0200"
@@ -5882,6 +6014,12 @@
     },
     "done": true
   },
+  "vc_gliders:recipes/misc/nether_upgrade": {
+    "criteria": {
+      "has_crafting_table": "2026-12-08 22:28:59 +0200"
+    },
+    "done": true
+  },
   "incendium:technical/using/shield": {
     "criteria": {
       "log_spam_fixer": "2026-12-08 21:54:24 +0200"
@@ -6020,9 +6158,15 @@
     },
     "done": true
   },
+  "vc_gliders:recipes/transportation/paraglider_diamond": {
+    "criteria": {
+      "has_crafting_table": "2026-12-08 22:28:59 +0200"
+    },
+    "done": true
+  },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 22:20:42 +0200"
+      "log_spam_fixer": "2026-12-08 22:30:42 +0200"
     },
     "done": false
   },
@@ -6292,7 +6436,7 @@
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-08 22:20:42 +0200"
+      "log_spam_fixer": "2026-12-08 22:30:42 +0200"
     },
     "done": false
   },
@@ -6719,6 +6863,12 @@
   "candlelight:recipes/mozzarella": {
     "criteria": {
       "has_water_bucket": "2026-12-08 22:02:52 +0200"
+    },
+    "done": true
+  },
+  "biomeswevegone:recipes/building_blocks/maple_planks": {
+    "criteria": {
+      "has_log": "2026-12-08 22:26:02 +0200"
     },
     "done": true
   },
