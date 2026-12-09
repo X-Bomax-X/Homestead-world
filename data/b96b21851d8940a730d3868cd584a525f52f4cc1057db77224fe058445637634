@@ -1,0 +1,22 @@
+{
+	version: 1
+	uuid: "6b1ebd6289c03f12aec09b524362f4ac"
+	name: "charaXL#6b1ebd62"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		07DAFE773DDBAF28: 13050
+		30AAE4195248A5E7: 2915
+	}
+	started: {
+		07DAFE773DDBAF28: 1796804225291L
+		0000000000000001: 1796804225291L
+		1793D9CDA5CB10C7: 1796804225291L
+		3E5E175DD327839E: 1796804225291L
+		30AAE4195248A5E7: 1796804264756L
+		1DAFA16DACE341E9: 1796804264756L
+	}
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}
