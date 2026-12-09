@@ -13226,73 +13226,73 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 18:36:54 +0200"
+      "log_spam_fixer": "2026-12-09 18:46:57 +0200"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 18:36:54 +0200"
+      "log_spam_fixer": "2026-12-09 18:46:57 +0200"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 18:36:54 +0200"
+      "log_spam_fixer": "2026-12-09 18:46:57 +0200"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 18:36:54 +0200"
+      "log_spam_fixer": "2026-12-09 18:46:57 +0200"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 18:36:54 +0200"
+      "log_spam_fixer": "2026-12-09 18:46:57 +0200"
     },
     "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 18:36:54 +0200"
+      "log_spam_fixer": "2026-12-09 18:46:57 +0200"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 18:36:54 +0200"
+      "log_spam_fixer": "2026-12-09 18:46:57 +0200"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 18:36:54 +0200"
+      "log_spam_fixer": "2026-12-09 18:46:57 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 18:36:54 +0200"
+      "log_spam_fixer": "2026-12-09 18:46:57 +0200"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 18:36:54 +0200"
+      "log_spam_fixer": "2026-12-09 18:46:57 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 18:36:54 +0200"
+      "log_spam_fixer": "2026-12-09 18:46:57 +0200"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 18:36:54 +0200"
+      "log_spam_fixer": "2026-12-09 18:46:57 +0200"
     },
     "done": false
   },
@@ -13566,6 +13566,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/iron_ingot_from_iron_block": {
+    "criteria": {
+      "has_iron_block": "2026-12-09 18:43:50 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/decal_no_entry": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
@@ -13665,6 +13671,12 @@
   "createdeco:recipes/decorations/decal_fire_diamond": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
+    },
+    "done": true
+  },
+  "justhammers:recipes/tools/iron_reinforced_impact_hammer": {
+    "criteria": {
+      "has_material": "2026-12-09 18:43:50 +0200"
     },
     "done": true
   },
@@ -13836,6 +13848,12 @@
     },
     "done": true
   },
+  "justhammers:recipes/tools/iron_impact_hammer": {
+    "criteria": {
+      "has_material": "2026-12-09 18:43:50 +0200"
+    },
+    "done": true
+  },
   "handcrafted:recipes/misc/cherry_drawer": {
     "criteria": {
       "has_cherry_drawer": "2026-12-09 16:36:42 +0200"
@@ -13863,6 +13881,12 @@
   "supplementaries:recipes/decorations/natures_spirit/sign_post_sugi": {
     "criteria": {
       "has_item": "2026-12-09 16:36:57 +0200"
+    },
+    "done": true
+  },
+  "tokimistoolshed:recipes/misc/obsidian_scythe": {
+    "criteria": {
+      "has_obsidian_ingot": "2026-12-09 18:38:26 +0200"
     },
     "done": true
   },
@@ -13953,6 +13977,12 @@
   "vinery:recipes/grapevine_pot": {
     "criteria": {
       "has_spruce_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
+  "justhammers:recipes/tools/iron_reinforced_hammer": {
+    "criteria": {
+      "has_material": "2026-12-09 18:43:50 +0200"
     },
     "done": true
   },
@@ -14403,6 +14433,12 @@
   "create:recipes/misc/crafting/kinetics/gearshift": {
     "criteria": {
       "has_item": "2026-12-09 14:48:38 +0200"
+    },
+    "done": true
+  },
+  "tokimistoolshed:recipes/misc/obsidian_excavator": {
+    "criteria": {
+      "has_obsidian_ingot": "2026-12-09 18:38:26 +0200"
     },
     "done": true
   },
@@ -14928,6 +14964,12 @@
     },
     "done": true
   },
+  "justhammers:recipes/tools/iron_destructor_hammer": {
+    "criteria": {
+      "has_material": "2026-12-09 18:43:50 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/blue_andesite_lamp": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
@@ -14961,6 +15003,12 @@
   "master_cutter:recipes/quartz/nether_quartz": {
     "criteria": {
       "requirement": "2026-12-09 15:16:54 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/anvil": {
+    "criteria": {
+      "has_iron_block": "2026-12-09 18:43:50 +0200"
     },
     "done": true
   },
@@ -15192,6 +15240,12 @@
     },
     "done": true
   },
+  "tokimistoolshed:recipes/misc/obsidian_hammer": {
+    "criteria": {
+      "has_obsidian_ingot": "2026-12-09 18:38:26 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/cherry_door": {
     "criteria": {
       "has_planks": "2026-12-09 16:36:42 +0200"
@@ -15267,6 +15321,12 @@
   "minecraft:recipes/tools/clock": {
     "criteria": {
       "has_redstone": "2026-12-09 15:18:19 +0200"
+    },
+    "done": true
+  },
+  "tokimistoolshed:recipes/misc/obsidian_lumber_axe": {
+    "criteria": {
+      "has_obsidian_ingot": "2026-12-09 18:38:26 +0200"
     },
     "done": true
   },
@@ -15471,6 +15531,12 @@
   "sophisticatedstorage:recipes/misc/spruce_barrel": {
     "criteria": {
       "has_spruce_plank": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/stonecutting/riveted_locometal": {
+    "criteria": {
+      "has_item": "2026-12-09 18:43:50 +0200"
     },
     "done": true
   },
