@@ -9589,73 +9589,73 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 14:57:18 +0200"
+      "log_spam_fixer": "2026-12-09 15:07:18 +0200"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 14:57:18 +0200"
+      "log_spam_fixer": "2026-12-09 15:07:18 +0200"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 14:57:18 +0200"
+      "log_spam_fixer": "2026-12-09 15:07:18 +0200"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 14:57:18 +0200"
+      "log_spam_fixer": "2026-12-09 15:07:18 +0200"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 14:57:18 +0200"
+      "log_spam_fixer": "2026-12-09 15:07:18 +0200"
     },
     "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 14:57:18 +0200"
+      "log_spam_fixer": "2026-12-09 15:07:18 +0200"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 14:57:18 +0200"
+      "log_spam_fixer": "2026-12-09 15:07:18 +0200"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 14:57:18 +0200"
+      "log_spam_fixer": "2026-12-09 15:07:18 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 14:57:18 +0200"
+      "log_spam_fixer": "2026-12-09 15:07:18 +0200"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 14:57:18 +0200"
+      "log_spam_fixer": "2026-12-09 15:07:18 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 14:57:18 +0200"
+      "log_spam_fixer": "2026-12-09 15:07:18 +0200"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 14:57:18 +0200"
+      "log_spam_fixer": "2026-12-09 15:07:18 +0200"
     },
     "done": false
   },
@@ -9677,6 +9677,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/cherry_wall_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/cut_veridium_brick_wall_from_stone_types_veridium_stonecutting": {
     "criteria": {
       "has_stone_types_veridium": "2026-12-09 14:45:04 +0200"
@@ -9686,6 +9692,12 @@
   "cozystudioscore:recipes/food/peaceful_mob_drops/porkchop": {
     "criteria": {
       "has_beetroot": "2026-12-09 14:50:59 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/lectern": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
     },
     "done": true
   },
@@ -9785,6 +9797,12 @@
     },
     "done": true
   },
+  "hexalia:recipes/misc/verdant_grimoire": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/firework_rocket_simple": {
     "criteria": {
       "has_gunpowder": "2026-12-09 14:53:38 +0200"
@@ -9833,6 +9851,12 @@
     },
     "done": true
   },
+  "beautify:bookstack": {
+    "criteria": {
+      "requirement": "2026-12-09 15:01:57 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/copper_catwalk_from_stonecutting": {
     "criteria": {
       "has_item": "2026-12-09 14:53:54 +0200"
@@ -9869,6 +9893,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/warped_wall_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/small_calcite_bricks_from_stone_types_calcite_stonecutting": {
     "criteria": {
       "has_stone_types_calcite": "2026-12-09 14:41:54 +0200"
@@ -9884,6 +9914,12 @@
   "mcwholidays:recipes/hanging_cobweb": {
     "criteria": {
       "has_planks": "2026-12-09 14:54:03 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/birch_wall_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
     },
     "done": true
   },
@@ -9995,6 +10031,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/writable_book": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/cut_veridium_wall_from_stone_types_veridium_stonecutting": {
     "criteria": {
       "has_stone_types_veridium": "2026-12-09 14:45:04 +0200"
@@ -10016,6 +10058,12 @@
   "create:recipes/misc/crafting/kinetics/fluid_pipe_vertical": {
     "criteria": {
       "has_item": "2026-12-09 14:53:54 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_ingot_from_smelting_raw_gold": {
+    "criteria": {
+      "has_raw_gold": "2026-12-09 15:03:45 +0200"
     },
     "done": true
   },
@@ -10043,9 +10091,21 @@
     },
     "done": true
   },
+  "spelunkery:recipes/raw_gold": {
+    "criteria": {
+      "has_item": "2026-12-09 15:03:45 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/copper_facade_from_stonecutting": {
     "criteria": {
       "has_item": "2026-12-09 14:53:54 +0200"
+    },
+    "done": true
+  },
+  "spelunkery:recipes/raw_gold_nugget": {
+    "criteria": {
+      "has_item": "2026-12-09 15:03:45 +0200"
     },
     "done": true
   },
@@ -10094,6 +10154,12 @@
   "cozystudioscore:recipes/food/shapless_bread": {
     "criteria": {
       "has_wheat": "2026-12-09 14:51:20 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/bamboo_wall_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
     },
     "done": true
   },
@@ -10253,6 +10319,12 @@
     },
     "done": true
   },
+  "tokimistoolshed:recipes/misc/manual": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
+    },
+    "done": true
+  },
   "regions_unexplored:recipes/building_blocks/viridescent_nylium": {
     "criteria": {
       "has_mushroom": "2026-12-09 14:42:25 +0200"
@@ -10322,6 +10394,12 @@
   "create:recipes/building_blocks/cut_granite_brick_slab_from_stone_types_granite_stonecutting": {
     "criteria": {
       "has_stone_types_granite": "2026-12-09 14:46:21 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/crimson_wall_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
     },
     "done": true
   },
@@ -10463,6 +10541,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/redwood_wall_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
+    },
+    "done": true
+  },
   "twigs:recipes/basalt_blocks/smooth_basalt_brick_wall_from_smooth_basalt_stonecutting": {
     "criteria": {
       "has_item": "2026-12-09 14:41:54 +0200"
@@ -10535,6 +10619,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/blasting/zinc_ingot_from_raw_ore": {
     "criteria": {
       "has_item": "2026-12-09 14:45:32 +0200"
@@ -10556,6 +10646,12 @@
   "meadow:recipes/climbing_rope_topmount": {
     "criteria": {
       "has_lead": "2026-12-09 14:55:10 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
     },
     "done": true
   },
@@ -10619,6 +10715,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/oak_wall_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
+    },
+    "done": true
+  },
   "spelunkery:recipes/copper_ingot": {
     "criteria": {
       "has_item": "2026-12-09 14:53:54 +0200"
@@ -10661,6 +10763,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/mangrove_wall_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/layered_veridium_from_stone_types_veridium_stonecutting": {
     "criteria": {
       "has_stone_types_veridium": "2026-12-09 14:45:04 +0200"
@@ -10691,6 +10799,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/gold_ingot_from_blasting_raw_gold": {
+    "criteria": {
+      "has_raw_gold": "2026-12-09 15:03:45 +0200"
+    },
+    "done": true
+  },
   "create:copper": {
     "criteria": {
       "0": "2026-12-09 14:53:54 +0200"
@@ -10706,6 +10820,12 @@
   "create:recipes/building_blocks/cut_granite_slab_from_stone_types_granite_stonecutting": {
     "criteria": {
       "has_stone_types_granite": "2026-12-09 14:46:21 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/acacia_wall_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
     },
     "done": true
   },
@@ -10757,6 +10877,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/spruce_wall_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
+    },
+    "done": true
+  },
   "supplementaries:recipes/fodder": {
     "criteria": {
       "has_hay_block": "2026-12-09 14:51:59 +0200"
@@ -10790,6 +10916,12 @@
   "cozystudioscore:recipes/decorations/peaceful_mob_drops/skeleton_skull": {
     "criteria": {
       "has_bone": "2026-12-09 14:47:19 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/raw_gold_block": {
+    "criteria": {
+      "has_raw_gold": "2026-12-09 15:03:45 +0200"
     },
     "done": true
   },
@@ -10832,6 +10964,12 @@
   "twigs:recipes/calcite/calcite_slab_stonecutting": {
     "criteria": {
       "has_item": "2026-12-09 14:41:54 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/stackable_book": {
+    "criteria": {
+      "has_stackable_book": "2026-12-09 15:01:57 +0200"
     },
     "done": true
   },
@@ -10968,6 +11106,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/dark_oak_wall_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
+    },
+    "done": true
+  },
   "friendsandfoes:recipes/redstone/copper_button": {
     "criteria": {
       "has_copper_ingot": "2026-12-09 14:53:54 +0200"
@@ -10989,6 +11133,12 @@
   "create:recipes/building_blocks/cut_granite_stairs_from_stone_types_granite_stonecutting": {
     "criteria": {
       "has_stone_types_granite": "2026-12-09 14:46:21 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/jungle_wall_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 15:01:57 +0200"
     },
     "done": true
   },
