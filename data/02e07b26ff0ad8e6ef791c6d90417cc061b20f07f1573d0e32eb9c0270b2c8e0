@@ -13226,75 +13226,81 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:46:42 +0200"
+      "log_spam_fixer": "2026-12-09 16:56:42 +0200"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:46:42 +0200"
+      "log_spam_fixer": "2026-12-09 16:56:42 +0200"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:46:42 +0200"
+      "log_spam_fixer": "2026-12-09 16:56:42 +0200"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:46:42 +0200"
+      "log_spam_fixer": "2026-12-09 16:56:42 +0200"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:46:42 +0200"
+      "log_spam_fixer": "2026-12-09 16:56:42 +0200"
     },
     "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:46:42 +0200"
+      "log_spam_fixer": "2026-12-09 16:56:42 +0200"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:46:42 +0200"
+      "log_spam_fixer": "2026-12-09 16:56:42 +0200"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:46:42 +0200"
+      "log_spam_fixer": "2026-12-09 16:56:42 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:46:42 +0200"
+      "log_spam_fixer": "2026-12-09 16:56:42 +0200"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:46:42 +0200"
+      "log_spam_fixer": "2026-12-09 16:56:42 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:46:42 +0200"
+      "log_spam_fixer": "2026-12-09 16:56:42 +0200"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:46:42 +0200"
+      "log_spam_fixer": "2026-12-09 16:56:42 +0200"
     },
     "done": false
+  },
+  "handcrafted:recipes/misc/spruce_counter": {
+    "criteria": {
+      "has_spruce_counter": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
   },
   "createdeco:recipes/decorations/light_blue_shipping_container": {
     "criteria": {
@@ -13338,9 +13344,21 @@
     },
     "done": true
   },
+  "twigs:recipes/tables/spruce_table": {
+    "criteria": {
+      "has_bamboo": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/cherry_fence": {
     "criteria": {
       "has_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/spruce_table": {
+    "criteria": {
+      "has_spruce_table": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -13428,9 +13446,21 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/spruce_cupboard": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/decal_electrical": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/spruce_dining_bench": {
+    "criteria": {
+      "has_spruce_dining_bench": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -13449,6 +13479,30 @@
   "tokimistoolshed:recipes/misc/diamond_chisel": {
     "criteria": {
       "has_diamond": "2026-12-09 15:20:21 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/spruce_limited_barrel_2": {
+    "criteria": {
+      "has_spruce_plank": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/spruce_limited_barrel_1": {
+    "criteria": {
+      "has_spruce_plank": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/spruce_limited_barrel_4": {
+    "criteria": {
+      "has_spruce_plank": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/spruce_limited_barrel_3": {
+    "criteria": {
+      "has_spruce_plank": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -13509,6 +13563,12 @@
   "createdeco:recipes/decorations/decal_no_entry": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/stripped_spruce_chair": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -13590,6 +13650,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/spruce_sign": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/decal_fire_diamond": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
@@ -13638,9 +13704,21 @@
     },
     "done": true
   },
+  "candlelight:recipes/spruce_shelf": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/note_block": {
     "criteria": {
       "has_redstone": "2026-12-09 15:18:19 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/spruce_bench": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -13686,9 +13764,21 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/spruce_drawer": {
+    "criteria": {
+      "has_spruce_drawer": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "cozystudioscore:recipes/tools/diamond_horse_armor": {
     "criteria": {
       "has_diamond": "2026-12-09 15:20:21 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -13710,9 +13800,21 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/spruce_fancy_bed": {
+    "criteria": {
+      "has_spruce_fancy_bed": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/andesite_catwalk_stairs_from_stonecutting": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/spruce_cupboard": {
+    "criteria": {
+      "has_spruce_cupboard": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -13776,6 +13878,12 @@
     },
     "done": true
   },
+  "vinery:recipes/spruce_wine_rack_big": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/logistics/pulse_extender": {
     "criteria": {
       "has_item": "2026-12-09 15:18:19 +0200"
@@ -13800,6 +13908,12 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/spruce_shelf": {
+    "criteria": {
+      "has_spruce_shelf": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "twigs:recipes/tables/cherry_table": {
     "criteria": {
       "has_bamboo": "2026-12-09 16:36:42 +0200"
@@ -13812,9 +13926,21 @@
     },
     "done": true
   },
+  "vinery:recipes/spruce_wine_rack_small": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/mossy_stone_brick_slab": {
     "criteria": {
       "has_mossy_stone_bricks": "2026-12-09 16:34:17 +0200"
+    },
+    "done": true
+  },
+  "vinery:recipes/grapevine_pot": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -13836,9 +13962,21 @@
     },
     "done": true
   },
+  "create:recipes/building_blocks/spruce_window": {
+    "criteria": {
+      "has_ingredient": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/andesite_catwalk_railing_from_stonecutting": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "vinery:recipes/dark_cherry_shelf": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -13848,9 +13986,27 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/stripped_spruce_table": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "twigs:recipes/decorated_blackstone_bricks/twisting_polished_blackstone_bricks": {
     "criteria": {
       "has_item": "2026-12-09 15:28:50 +0200"
+    },
+    "done": true
+  },
+  "mcwpaths:recipes/spruce": {
+    "criteria": {
+      "has_wood": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -13863,6 +14019,18 @@
   "clutter:recipes/decorations/cherry_short_bench": {
     "criteria": {
       "has_cherry_log": "2026-12-09 16:28:34 +0200"
+    },
+    "done": true
+  },
+  "umbrellas:recipes/decorations/spruce_umbrella_stand": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/spruce_pillar_trim": {
+    "criteria": {
+      "has_spruce_pillar_trim": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -14058,6 +14226,12 @@
     },
     "done": true
   },
+  "twigs:recipes/tables/spruce_table_slab": {
+    "criteria": {
+      "has_bamboo": "2026-12-09 16:53:21 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/decal_top_right": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
@@ -14079,6 +14253,12 @@
   "createdeco:recipes/decorations/pink_shipping_container": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/spruce_couch": {
+    "criteria": {
+      "has_spruce_couch": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -14181,6 +14361,12 @@
   "createdeco:recipes/decorations/yellow_andesite_lamp": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/spruce_chair": {
+    "criteria": {
+      "has_spruce_chair": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -14316,6 +14502,18 @@
     },
     "done": true
   },
+  "candlelight:recipes/spruce_cabinet": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_button": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "mythicupgrades:recipes/building_blocks/sapphire_crystal_block_from_shards": {
     "criteria": {
       "has_sapphire_crystal_shard": "2026-12-09 15:28:17 +0200"
@@ -14325,6 +14523,12 @@
   "minecraft:recipes/redstone/comparator": {
     "criteria": {
       "has_quartz": "2026-12-09 15:16:54 +0200"
+    },
+    "done": true
+  },
+  "candlelight:recipes/spruce_table": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -14406,6 +14610,12 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/spruce_corner_trim": {
+    "criteria": {
+      "has_spruce_corner_trim": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "sophisticatedstorage:recipes/misc/cherry_limited_barrel_1": {
     "criteria": {
       "has_cherry_plank": "2026-12-09 16:36:42 +0200"
@@ -14433,6 +14643,12 @@
   "minecraft:recipes/misc/nether_brick": {
     "criteria": {
       "has_netherrack": "2026-12-09 15:26:49 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/spruce_desk": {
+    "criteria": {
+      "has_spruce_desk": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -14490,6 +14706,12 @@
     },
     "done": true
   },
+  "sophisticatedstorage:recipes/misc/spruce_chest": {
+    "criteria": {
+      "has_spruce_plank": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "handcrafted:recipes/misc/cherry_counter": {
     "criteria": {
       "has_cherry_counter": "2026-12-09 16:36:42 +0200"
@@ -14499,6 +14721,12 @@
   "supplementaries:recipes/decorations/sign_post_cherry": {
     "criteria": {
       "has_item": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/spruce_chair": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -14550,9 +14778,21 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/spruce_shelf": {
+    "criteria": {
+      "has_spruce_slab": "2026-12-09 16:53:21 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/decal_creeper": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/decorations/sign_post_spruce": {
+    "criteria": {
+      "has_item": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -14649,6 +14889,12 @@
   "mcwpaths:recipes/cherry": {
     "criteria": {
       "has_wood": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/spruce_mosaic": {
+    "criteria": {
+      "has_spruce_slab": "2026-12-09 16:53:21 +0200"
     },
     "done": true
   },
@@ -14826,6 +15072,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/spruce_fence": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/tools/diamond_shovel": {
     "criteria": {
       "has_diamond": "2026-12-09 15:20:21 +0200"
@@ -14874,6 +15126,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/spruce_wall_cupboard": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "natures_spirit:recipes/redstone/sugi_fence_gate": {
     "criteria": {
       "has_planks": "2026-12-09 16:36:57 +0200"
@@ -14883,6 +15141,12 @@
   "create:recipes/misc/crafting/kinetics/turntable": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "candlelight:recipes/spruce_chair": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -14916,6 +15180,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/stripped_spruce_bench": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/diamond_leggings": {
     "criteria": {
       "has_diamond": "2026-12-09 15:20:21 +0200"
@@ -14943,6 +15213,18 @@
   "clutter:recipes/decorations/cherry_cupboard": {
     "criteria": {
       "has_cherry_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/spruce_trellis": {
+    "criteria": {
+      "has_spruce_slab": "2026-12-09 16:53:21 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/spruce_table": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -15036,6 +15318,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/spruce_slab": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/windmill_bearing": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
@@ -15057,6 +15345,18 @@
   "spelunkery:recipes/rough_diamond": {
     "criteria": {
       "has_item": "2026-12-09 15:18:40 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/spruce_nightstand": {
+    "criteria": {
+      "has_spruce_nightstand": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/spruce_bench": {
+    "criteria": {
+      "has_spruce_bench": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -15084,6 +15384,18 @@
     },
     "done": true
   },
+  "suppsquared:recipes/decorations/item_shelf_spruce": {
+    "criteria": {
+      "has_item": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/spruce_short_bench": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/logistics/powered_toggle_latch": {
     "criteria": {
       "has_item": "2026-12-09 15:18:19 +0200"
@@ -15099,6 +15411,18 @@
   "create:recipes/building_blocks/cherry_window": {
     "criteria": {
       "has_ingredient": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_door": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/spruce_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -15120,6 +15444,12 @@
     },
     "done": true
   },
+  "sophisticatedstorage:recipes/misc/spruce_barrel": {
+    "criteria": {
+      "has_spruce_plank": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "spelunkery:recipes/flint": {
     "criteria": {
       "has_item": "2026-12-09 15:15:07 +0200"
@@ -15132,9 +15462,21 @@
     },
     "done": true
   },
+  "candlelight:recipes/spruce_drawer": {
+    "criteria": {
+      "has_spruce_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
   "simpleradio:recipes/misc/speaker_module": {
     "criteria": {
       "has_copper_wire": "2026-12-09 15:56:46 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },
@@ -15147,6 +15489,12 @@
   "cozystudioscore:recipes/kiln/netherrack_to_netherbrick": {
     "criteria": {
       "has_ingredient": "2026-12-09 15:26:49 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/spruce_side_table": {
+    "criteria": {
+      "has_spruce_side_table": "2026-12-09 16:52:51 +0200"
     },
     "done": true
   },

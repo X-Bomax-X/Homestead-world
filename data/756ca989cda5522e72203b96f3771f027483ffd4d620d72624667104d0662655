@@ -11424,87 +11424,507 @@
     },
     "done": true
   },
-  "incendium:technical/sentrys_wrath": {
+  "mythicupgrades:recipes/building_blocks/polished_aquamarine_schist_slab_from_stone_stonecutting": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:39:41 +0200"
+      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
     },
-    "done": false
+    "done": true
   },
-  "incendium:technical/on_block": {
+  "mythicupgrades:recipes/building_blocks/aquamarine_schist_wall_from_schist": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:39:41 +0200"
+      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
     },
-    "done": false
+    "done": true
   },
-  "incendium:technical/feed_ghastling": {
+  "mythicupgrades:recipes/building_blocks/aquamarine_schist_stairs_from_stonecutting": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:39:41 +0200"
+      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
     },
-    "done": false
+    "done": true
   },
-  "incendium:technical/multiplex_crossbow": {
+  "mythicupgrades:recipes/building_blocks/aquamarine_schist_slab_from_stonecutting": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:39:41 +0200"
+      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
     },
-    "done": false
+    "done": true
   },
-  "incendium:technical/on_player_hurt": {
+  "mythicupgrades:recipes/building_blocks/polished_aquamarine_schist_stairs_from_stone_stonecutting": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:39:41 +0200"
+      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
     },
-    "done": false
+    "done": true
   },
-  "incendium:technical/on_kill": {
+  "mythicupgrades:recipes/building_blocks/aquamarine_schist_stairs_from_stone": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:39:41 +0200"
+      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
     },
-    "done": false
+    "done": true
   },
-  "incendium:technical/on_inventory_change": {
+  "mythicupgrades:recipes/building_blocks/polished_aquamarine_stone_from_stonecutting": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:39:41 +0200"
+      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
     },
-    "done": false
+    "done": true
   },
-  "incendium:technical/holy_wrath": {
+  "mythicupgrades:recipes/building_blocks/aquamarine_schist_wall_from_stonecutting": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:39:41 +0200"
+      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
     },
-    "done": false
+    "done": true
   },
-  "incendium:technical/inventory/firestorm": {
+  "mythicupgrades:recipes/building_blocks/aquamarine_schist_slab_from_stone": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:39:41 +0200"
+      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
     },
-    "done": false
+    "done": true
   },
-  "incendium:technical/give_ghastling": {
+  "mythicupgrades:recipes/building_blocks/polished_aquamarine_stone_from_stone": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:39:41 +0200"
+      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
     },
-    "done": false
+    "done": true
   },
-  "incendium:technical/inventory/sentrys_wrath": {
+  "mythicupgrades:recipes/misc/aquamarine_ingot_from_aquamarine_and_necoium": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:39:41 +0200"
+      "has_aquamarine": "2026-12-09 16:02:42 +0200"
     },
-    "done": false
+    "done": true
   },
-  "incendium:technical/firestorm": {
+  "minecraft:story/shiny_gear": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:39:41 +0200"
+      "diamond_chestplate": "2026-12-09 16:08:12 +0200"
     },
-    "done": false
+    "done": true
   },
-  "handcrafted:recipes/misc/spruce_counter": {
+  "minecraft:story/enchant_item": {
     "criteria": {
-      "has_spruce_counter": "2026-12-09 16:31:29 +0200"
+      "enchanted_item": "2026-12-09 16:08:39 +0200"
+    },
+    "done": true
+  },
+  "minecraft:story/obtain_armor": {
+    "criteria": {
+      "iron_chestplate": "2026-12-09 16:12:23 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/gold_chest": {
+    "criteria": {
+      "has_iron_chest": "2026-12-09 16:12:33 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/iron_shulker_from_iron_chest": {
+    "criteria": {
+      "has_iron_chest": "2026-12-09 16:12:33 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/double_gold_chest": {
+    "criteria": {
+      "has_iron_chest": "2026-12-09 16:12:33 +0200"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/misc/peaceful_mob_drops/rotten_flesh_from_chicken": {
+    "criteria": {
+      "has_chicken": "2026-12-09 16:12:51 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken": {
+    "criteria": {
+      "has_chicken": "2026-12-09 16:12:51 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken_from_campfire_cooking": {
+    "criteria": {
+      "has_chicken": "2026-12-09 16:12:51 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken_from_smoking": {
+    "criteria": {
+      "has_chicken": "2026-12-09 16:12:51 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/double_diamond_chest": {
+    "criteria": {
+      "has_gold_chest": "2026-12-09 16:13:20 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/gold_shulker_from_gold_chest": {
+    "criteria": {
+      "has_gold_chest": "2026-12-09 16:13:20 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/diamond_chest": {
+    "criteria": {
+      "has_gold_chest": "2026-12-09 16:13:20 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/double_netherite_chest": {
+    "criteria": {
+      "has_diamond_chest": "2026-12-09 16:13:24 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/diamond_shulker_from_diamond_chest": {
+    "criteria": {
+      "has_diamond_chest": "2026-12-09 16:13:24 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/netherite_chest": {
+    "criteria": {
+      "has_diamond_chest": "2026-12-09 16:13:24 +0200"
+    },
+    "done": true
+  },
+  "vinery:main/fruits_of_the_field": {
+    "criteria": {
+      "fruits_of_the_field": "2026-12-09 16:15:23 +0200"
+    },
+    "done": true
+  },
+  "spelunkery:spelunkery/diamond_grindstone": {
+    "criteria": {
+      "item": "2026-12-09 16:19:58 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/blue_dye": {
+    "criteria": {
+      "has_lapis_lazuli": "2026-12-09 16:20:19 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lapis_block": {
+    "criteria": {
+      "has_lapis_lazuli": "2026-12-09 16:20:19 +0200"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/lapis_bricks": {
+    "criteria": {
+      "has_lapis_lazuli": "2026-12-09 16:20:19 +0200"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/flint_block": {
+    "criteria": {
+      "has_flint": "2026-12-09 16:26:15 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/fletching_table": {
+    "criteria": {
+      "has_flint": "2026-12-09 16:26:15 +0200"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/misc/peaceful_mob_drops/gunpowder": {
+    "criteria": {
+      "has_flint": "2026-12-09 16:26:15 +0200"
+    },
+    "done": true
+  },
+  "spelunkery:recipes/flint": {
+    "criteria": {
+      "has_item": "2026-12-09 16:26:15 +0200"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/oak_cabinet": {
+    "criteria": {
+      "has_oak_trapdoor": "2026-12-09 16:27:59 +0200"
     },
     "done": true
   },
   "railways:recipes/misc/crafting/palettes/doors/diorite_hinged_locometal_door": {
     "criteria": {
       "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/sea_green_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/royal_blue_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/green_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/granite_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/limestone_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/cyan_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/orange_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/turquoise_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/brown_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/ochrum_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/red_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/pine_green_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/olive_green_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/pink_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/vermilion_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/maroon_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/magenta_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/light_blue_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/dripstone_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/chartreuse_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/light_gray_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/white_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/purple_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/scorchia_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/yellow_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/lime_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/tuff_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/black_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/gray_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "railways:recipes/misc/crafting/palettes/doors/blue_hinged_locometal_door": {
+    "criteria": {
+      "has_item": "2026-12-09 16:28:15 +0200"
+    },
+    "done": true
+  },
+  "mcwholidays:recipes/witch_cauldron": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:28:19 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/stripped_spruce_chair": {
+    "criteria": {
+      "has_stripped_spruce_log": "2026-12-09 16:28:32 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/spruce_shelf": {
+    "criteria": {
+      "has_stripped_spruce_log": "2026-12-09 16:28:32 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/stripped_spruce_table": {
+    "criteria": {
+      "has_stripped_spruce_log": "2026-12-09 16:28:32 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_planks": {
+    "criteria": {
+      "has_logs": "2026-12-09 16:28:32 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stripped_spruce_wood": {
+    "criteria": {
+      "has_log": "2026-12-09 16:28:32 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/spruce_hanging_sign": {
+    "criteria": {
+      "has_stripped_logs": "2026-12-09 16:28:32 +0200"
+    },
+    "done": true
+  },
+  "master_cutter:recipes/wood/spruce": {
+    "criteria": {
+      "requirement": "2026-12-09 16:28:32 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/stripped_spruce_bench": {
+    "criteria": {
+      "has_stripped_spruce_log": "2026-12-09 16:28:32 +0200"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/spruce_cabinet": {
+    "criteria": {
+      "has_spruce_trapdoor": "2026-12-09 16:28:45 +0200"
+    },
+    "done": true
+  },
+  "twigs:recipes/azalea_flowers_from_flowering_azalea": {
+    "criteria": {
+      "has_item": "2026-12-09 16:29:20 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/red_dye_from_rose_bush": {
+    "criteria": {
+      "has_rose_bush": "2026-12-09 16:29:20 +0200"
+    },
+    "done": true
+  },
+  "spawn:recipes/ant/ant_farm_from_coarse_dirt": {
+    "criteria": {
+      "has_raw_item": "2026-12-09 16:29:20 +0200"
+    },
+    "done": true
+  },
+  "vinery:recipes/coarse_dirt_slab": {
+    "criteria": {
+      "has_coarse_dirt": "2026-12-09 16:29:20 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/spruce_counter": {
+    "criteria": {
+      "has_spruce_counter": "2026-12-09 16:31:29 +0200"
     },
     "done": true
   },
@@ -11517,24 +11937,6 @@
   "handcrafted:recipes/misc/spruce_table": {
     "criteria": {
       "has_spruce_table": "2026-12-09 16:31:29 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/sea_green_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "supplementaries:recipes/flint_block": {
-    "criteria": {
-      "has_flint": "2026-12-09 16:26:15 +0200"
-    },
-    "done": true
-  },
-  "sophisticatedstorage:recipes/misc/double_netherite_chest": {
-    "criteria": {
-      "has_diamond_chest": "2026-12-09 16:13:24 +0200"
     },
     "done": true
   },
@@ -11574,57 +11976,9 @@
     },
     "done": true
   },
-  "railways:recipes/misc/crafting/palettes/doors/royal_blue_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "clutter:recipes/decorations/stripped_spruce_chair": {
-    "criteria": {
-      "has_stripped_spruce_log": "2026-12-09 16:28:32 +0200"
-    },
-    "done": true
-  },
-  "minecraft:story/obtain_armor": {
-    "criteria": {
-      "iron_chestplate": "2026-12-09 16:12:23 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/green_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/spruce_sign": {
     "criteria": {
       "has_planks": "2026-12-09 16:31:29 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/granite_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "mythicupgrades:recipes/building_blocks/polished_aquamarine_schist_slab_from_stone_stonecutting": {
-    "criteria": {
-      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/limestone_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/spruce_shelf": {
-    "criteria": {
-      "has_stripped_spruce_log": "2026-12-09 16:28:32 +0200"
     },
     "done": true
   },
@@ -11640,18 +11994,6 @@
     },
     "done": true
   },
-  "railways:recipes/misc/crafting/palettes/doors/cyan_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/decorations/oak_cabinet": {
-    "criteria": {
-      "has_oak_trapdoor": "2026-12-09 16:27:59 +0200"
-    },
-    "done": true
-  },
   "handcrafted:recipes/misc/spruce_drawer": {
     "criteria": {
       "has_spruce_drawer": "2026-12-09 16:31:29 +0200"
@@ -11661,18 +12003,6 @@
   "minecraft:recipes/redstone/spruce_trapdoor": {
     "criteria": {
       "has_planks": "2026-12-09 16:31:29 +0200"
-    },
-    "done": true
-  },
-  "sophisticatedstorage:recipes/misc/double_diamond_chest": {
-    "criteria": {
-      "has_gold_chest": "2026-12-09 16:13:20 +0200"
-    },
-    "done": true
-  },
-  "mythicupgrades:recipes/building_blocks/aquamarine_schist_wall_from_schist": {
-    "criteria": {
-      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
     },
     "done": true
   },
@@ -11688,24 +12018,6 @@
     },
     "done": true
   },
-  "mcwholidays:recipes/witch_cauldron": {
-    "criteria": {
-      "has_planks": "2026-12-09 16:28:19 +0200"
-    },
-    "done": true
-  },
-  "cozystudioscore:recipes/misc/peaceful_mob_drops/rotten_flesh_from_chicken": {
-    "criteria": {
-      "has_chicken": "2026-12-09 16:12:51 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/fletching_table": {
-    "criteria": {
-      "has_flint": "2026-12-09 16:26:15 +0200"
-    },
-    "done": true
-  },
   "vinery:recipes/spruce_wine_rack_big": {
     "criteria": {
       "has_spruce_planks": "2026-12-09 16:31:29 +0200"
@@ -11715,12 +12027,6 @@
   "handcrafted:recipes/misc/spruce_shelf": {
     "criteria": {
       "has_spruce_shelf": "2026-12-09 16:31:29 +0200"
-    },
-    "done": true
-  },
-  "sophisticatedstorage:recipes/misc/diamond_shulker_from_diamond_chest": {
-    "criteria": {
-      "has_diamond_chest": "2026-12-09 16:13:24 +0200"
     },
     "done": true
   },
@@ -11736,18 +12042,6 @@
     },
     "done": true
   },
-  "railways:recipes/misc/crafting/palettes/doors/orange_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/turquoise_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
   "create:recipes/building_blocks/spruce_window": {
     "criteria": {
       "has_ingredient": "2026-12-09 16:31:29 +0200"
@@ -11760,33 +12054,9 @@
     },
     "done": true
   },
-  "vinery:main/fruits_of_the_field": {
-    "criteria": {
-      "fruits_of_the_field": "2026-12-09 16:15:23 +0200"
-    },
-    "done": true
-  },
-  "clutter:recipes/decorations/stripped_spruce_table": {
-    "criteria": {
-      "has_stripped_spruce_log": "2026-12-09 16:28:32 +0200"
-    },
-    "done": true
-  },
   "mcwpaths:recipes/spruce": {
     "criteria": {
       "has_wood": "2026-12-09 16:31:29 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/brown_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "mythicupgrades:recipes/building_blocks/aquamarine_schist_stairs_from_stonecutting": {
-    "criteria": {
-      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
     },
     "done": true
   },
@@ -11808,117 +12078,9 @@
     },
     "done": true
   },
-  "clutter:recipes/decorations/spruce_window_sill": {
-    "criteria": {
-      "has_spruce_slab": "2026-12-09 16:34:39 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/ochrum_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/red_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/pine_green_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/blue_dye": {
-    "criteria": {
-      "has_lapis_lazuli": "2026-12-09 16:20:19 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_chicken": {
-    "criteria": {
-      "has_chicken": "2026-12-09 16:12:51 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/olive_green_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "twigs:recipes/tables/spruce_table_slab": {
-    "criteria": {
-      "has_bamboo": "2026-12-09 16:34:39 +0200"
-    },
-    "done": true
-  },
-  "sophisticatedstorage:recipes/misc/gold_chest": {
-    "criteria": {
-      "has_iron_chest": "2026-12-09 16:12:33 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/pink_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
   "handcrafted:recipes/misc/spruce_couch": {
     "criteria": {
       "has_spruce_couch": "2026-12-09 16:31:29 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/vermilion_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/maroon_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "mythicupgrades:recipes/building_blocks/aquamarine_schist_slab_from_stonecutting": {
-    "criteria": {
-      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/spruce_planks": {
-    "criteria": {
-      "has_logs": "2026-12-09 16:28:32 +0200"
-    },
-    "done": true
-  },
-  "mythicupgrades:recipes/building_blocks/polished_aquamarine_schist_stairs_from_stone_stonecutting": {
-    "criteria": {
-      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/magenta_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/light_blue_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "sophisticatedstorage:recipes/misc/iron_shulker_from_iron_chest": {
-    "criteria": {
-      "has_iron_chest": "2026-12-09 16:12:33 +0200"
     },
     "done": true
   },
@@ -11928,69 +12090,9 @@
     },
     "done": true
   },
-  "sophisticatedstorage:recipes/misc/netherite_chest": {
-    "criteria": {
-      "has_diamond_chest": "2026-12-09 16:13:24 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/dripstone_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_chicken_from_campfire_cooking": {
-    "criteria": {
-      "has_chicken": "2026-12-09 16:12:51 +0200"
-    },
-    "done": true
-  },
-  "sophisticatedstorage:recipes/misc/gold_shulker_from_gold_chest": {
-    "criteria": {
-      "has_gold_chest": "2026-12-09 16:13:20 +0200"
-    },
-    "done": true
-  },
-  "twigs:recipes/azalea_flowers_from_flowering_azalea": {
-    "criteria": {
-      "has_item": "2026-12-09 16:29:20 +0200"
-    },
-    "done": true
-  },
-  "minecraft:story/shiny_gear": {
-    "criteria": {
-      "diamond_chestplate": "2026-12-09 16:08:12 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/chartreuse_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "mythicupgrades:recipes/building_blocks/aquamarine_schist_stairs_from_stone": {
-    "criteria": {
-      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
-    },
-    "done": true
-  },
   "candlelight:recipes/spruce_cabinet": {
     "criteria": {
       "has_spruce_planks": "2026-12-09 16:31:29 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/light_gray_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/stripped_spruce_wood": {
-    "criteria": {
-      "has_log": "2026-12-09 16:28:32 +0200"
     },
     "done": true
   },
@@ -12000,45 +12102,9 @@
     },
     "done": true
   },
-  "railways:recipes/misc/crafting/palettes/doors/hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
   "candlelight:recipes/spruce_table": {
     "criteria": {
       "has_spruce_planks": "2026-12-09 16:31:29 +0200"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/decorations/spruce_cabinet": {
-    "criteria": {
-      "has_spruce_trapdoor": "2026-12-09 16:28:45 +0200"
-    },
-    "done": true
-  },
-  "sophisticatedstorage:recipes/misc/diamond_chest": {
-    "criteria": {
-      "has_gold_chest": "2026-12-09 16:13:20 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_chicken_from_smoking": {
-    "criteria": {
-      "has_chicken": "2026-12-09 16:12:51 +0200"
-    },
-    "done": true
-  },
-  "mythicupgrades:recipes/building_blocks/polished_aquamarine_stone_from_stonecutting": {
-    "criteria": {
-      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/white_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
     },
     "done": true
   },
@@ -12054,12 +12120,6 @@
     },
     "done": true
   },
-  "mythicupgrades:recipes/building_blocks/aquamarine_schist_wall_from_stonecutting": {
-    "criteria": {
-      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
-    },
-    "done": true
-  },
   "sophisticatedstorage:recipes/misc/spruce_chest": {
     "criteria": {
       "has_spruce_plank": "2026-12-09 16:31:29 +0200"
@@ -12072,123 +12132,15 @@
     },
     "done": true
   },
-  "railways:recipes/misc/crafting/palettes/doors/purple_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "mythicupgrades:recipes/misc/aquamarine_ingot_from_aquamarine_and_necoium": {
-    "criteria": {
-      "has_aquamarine": "2026-12-09 16:02:42 +0200"
-    },
-    "done": true
-  },
-  "clutter:recipes/decorations/spruce_shelf": {
-    "criteria": {
-      "has_spruce_slab": "2026-12-09 16:34:39 +0200"
-    },
-    "done": true
-  },
   "supplementaries:recipes/decorations/sign_post_spruce": {
     "criteria": {
       "has_item": "2026-12-09 16:31:29 +0200"
     },
     "done": true
   },
-  "spelunkery:spelunkery/diamond_grindstone": {
-    "criteria": {
-      "item": "2026-12-09 16:19:58 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/scorchia_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "clutter:recipes/decorations/spruce_mosaic": {
-    "criteria": {
-      "has_spruce_slab": "2026-12-09 16:34:39 +0200"
-    },
-    "done": true
-  },
-  "mythicupgrades:recipes/building_blocks/aquamarine_schist_slab_from_stone": {
-    "criteria": {
-      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/yellow_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/lime_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/lapis_block": {
-    "criteria": {
-      "has_lapis_lazuli": "2026-12-09 16:20:19 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/tuff_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "cozystudioscore:recipes/misc/peaceful_mob_drops/gunpowder": {
-    "criteria": {
-      "has_flint": "2026-12-09 16:26:15 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/black_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "sophisticatedstorage:recipes/misc/double_gold_chest": {
-    "criteria": {
-      "has_iron_chest": "2026-12-09 16:12:33 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/red_dye_from_rose_bush": {
-    "criteria": {
-      "has_rose_bush": "2026-12-09 16:29:20 +0200"
-    },
-    "done": true
-  },
-  "railways:recipes/misc/crafting/palettes/doors/gray_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/spruce_hanging_sign": {
-    "criteria": {
-      "has_stripped_logs": "2026-12-09 16:28:32 +0200"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/spruce_fence": {
     "criteria": {
       "has_planks": "2026-12-09 16:31:29 +0200"
-    },
-    "done": true
-  },
-  "spawn:recipes/ant/ant_farm_from_coarse_dirt": {
-    "criteria": {
-      "has_raw_item": "2026-12-09 16:29:20 +0200"
     },
     "done": true
   },
@@ -12204,51 +12156,15 @@
     },
     "done": true
   },
-  "master_cutter:recipes/wood/spruce": {
-    "criteria": {
-      "requirement": "2026-12-09 16:28:32 +0200"
-    },
-    "done": true
-  },
-  "clutter:recipes/decorations/stripped_spruce_bench": {
-    "criteria": {
-      "has_stripped_spruce_log": "2026-12-09 16:28:32 +0200"
-    },
-    "done": true
-  },
-  "clutter:recipes/decorations/spruce_trellis": {
-    "criteria": {
-      "has_spruce_slab": "2026-12-09 16:34:39 +0200"
-    },
-    "done": true
-  },
   "clutter:recipes/decorations/spruce_table": {
     "criteria": {
       "has_spruce_planks": "2026-12-09 16:31:29 +0200"
     },
     "done": true
   },
-  "minecraft:story/enchant_item": {
-    "criteria": {
-      "enchanted_item": "2026-12-09 16:08:39 +0200"
-    },
-    "done": true
-  },
-  "vinery:recipes/coarse_dirt_slab": {
-    "criteria": {
-      "has_coarse_dirt": "2026-12-09 16:29:20 +0200"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/spruce_slab": {
     "criteria": {
       "has_planks": "2026-12-09 16:31:29 +0200"
-    },
-    "done": true
-  },
-  "mythicupgrades:recipes/building_blocks/polished_aquamarine_stone_from_stone": {
-    "criteria": {
-      "has_aquamarine_stone": "2026-12-09 16:02:41 +0200"
     },
     "done": true
   },
@@ -12288,33 +12204,15 @@
     },
     "done": true
   },
-  "railways:recipes/misc/crafting/palettes/doors/blue_hinged_locometal_door": {
-    "criteria": {
-      "has_item": "2026-12-09 16:28:15 +0200"
-    },
-    "done": true
-  },
   "sophisticatedstorage:recipes/misc/spruce_barrel": {
     "criteria": {
       "has_spruce_plank": "2026-12-09 16:31:29 +0200"
     },
     "done": true
   },
-  "spelunkery:recipes/flint": {
-    "criteria": {
-      "has_item": "2026-12-09 16:26:15 +0200"
-    },
-    "done": true
-  },
   "candlelight:recipes/spruce_drawer": {
     "criteria": {
       "has_spruce_planks": "2026-12-09 16:31:29 +0200"
-    },
-    "done": true
-  },
-  "supplementaries:recipes/lapis_bricks": {
-    "criteria": {
-      "has_lapis_lazuli": "2026-12-09 16:20:19 +0200"
     },
     "done": true
   },
@@ -12327,6 +12225,120 @@
   "handcrafted:recipes/misc/spruce_side_table": {
     "criteria": {
       "has_spruce_side_table": "2026-12-09 16:31:29 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/spruce_window_sill": {
+    "criteria": {
+      "has_spruce_slab": "2026-12-09 16:34:39 +0200"
+    },
+    "done": true
+  },
+  "twigs:recipes/tables/spruce_table_slab": {
+    "criteria": {
+      "has_bamboo": "2026-12-09 16:34:39 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/spruce_shelf": {
+    "criteria": {
+      "has_spruce_slab": "2026-12-09 16:34:39 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/spruce_mosaic": {
+    "criteria": {
+      "has_spruce_slab": "2026-12-09 16:34:39 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/spruce_trellis": {
+    "criteria": {
+      "has_spruce_slab": "2026-12-09 16:34:39 +0200"
+    },
+    "done": true
+  },
+  "incendium:technical/sentrys_wrath": {
+    "criteria": {
+      "log_spam_fixer": "2026-12-09 16:56:41 +0200"
+    },
+    "done": false
+  },
+  "incendium:technical/on_block": {
+    "criteria": {
+      "log_spam_fixer": "2026-12-09 16:56:41 +0200"
+    },
+    "done": false
+  },
+  "incendium:technical/feed_ghastling": {
+    "criteria": {
+      "log_spam_fixer": "2026-12-09 16:56:41 +0200"
+    },
+    "done": false
+  },
+  "incendium:technical/multiplex_crossbow": {
+    "criteria": {
+      "log_spam_fixer": "2026-12-09 16:56:41 +0200"
+    },
+    "done": false
+  },
+  "incendium:technical/on_player_hurt": {
+    "criteria": {
+      "log_spam_fixer": "2026-12-09 16:56:41 +0200"
+    },
+    "done": false
+  },
+  "incendium:technical/on_kill": {
+    "criteria": {
+      "log_spam_fixer": "2026-12-09 16:56:41 +0200"
+    },
+    "done": false
+  },
+  "incendium:technical/on_inventory_change": {
+    "criteria": {
+      "log_spam_fixer": "2026-12-09 16:56:41 +0200"
+    },
+    "done": false
+  },
+  "incendium:technical/holy_wrath": {
+    "criteria": {
+      "log_spam_fixer": "2026-12-09 16:56:41 +0200"
+    },
+    "done": false
+  },
+  "incendium:technical/inventory/firestorm": {
+    "criteria": {
+      "log_spam_fixer": "2026-12-09 16:56:41 +0200"
+    },
+    "done": false
+  },
+  "incendium:technical/give_ghastling": {
+    "criteria": {
+      "log_spam_fixer": "2026-12-09 16:56:41 +0200"
+    },
+    "done": false
+  },
+  "incendium:technical/inventory/sentrys_wrath": {
+    "criteria": {
+      "log_spam_fixer": "2026-12-09 16:56:41 +0200"
+    },
+    "done": false
+  },
+  "incendium:technical/firestorm": {
+    "criteria": {
+      "log_spam_fixer": "2026-12-09 16:56:41 +0200"
+    },
+    "done": false
+  },
+  "minecraft:recipes/building_blocks/dripstone_block": {
+    "criteria": {
+      "has_pointed_dripstone": "2026-12-09 16:55:02 +0200"
+    },
+    "done": true
+  },
+  "twigs:recipes/compacted_dripstone": {
+    "criteria": {
+      "has_pointed_dripstone": "2026-12-09 16:55:02 +0200"
     },
     "done": true
   },
