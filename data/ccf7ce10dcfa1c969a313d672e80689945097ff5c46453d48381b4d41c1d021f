@@ -1,0 +1,17 @@
+{
+	id: "6b3f8d43-bbe3-3fc9-8b59-92e027e8c3d7"
+	type: "player"
+	player_name: "X_Bomax_X"
+	ranks: {
+		6b3f8d43-bbe3-3fc9-8b59-92e027e8c3d7: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "X_Bomax_X"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59FFF5"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
