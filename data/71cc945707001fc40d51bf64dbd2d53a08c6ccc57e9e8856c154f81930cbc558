@@ -12261,74 +12261,73 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 17:16:41 +0200"
+      "log_spam_fixer": "2026-12-09 17:26:44 +0200"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 17:16:41 +0200"
+      "log_spam_fixer": "2026-12-09 17:26:44 +0200"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 17:16:41 +0200"
+      "log_spam_fixer": "2026-12-09 17:26:44 +0200"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 17:16:41 +0200"
+      "log_spam_fixer": "2026-12-09 17:26:44 +0200"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "requirement": "2026-12-09 17:16:58 +0200",
-      "log_spam_fixer": "2026-12-09 17:16:41 +0200"
+      "log_spam_fixer": "2026-12-09 17:26:44 +0200"
     },
-    "done": true
+    "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 17:16:41 +0200"
+      "log_spam_fixer": "2026-12-09 17:26:44 +0200"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 17:16:41 +0200"
+      "log_spam_fixer": "2026-12-09 17:26:44 +0200"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 17:16:41 +0200"
+      "log_spam_fixer": "2026-12-09 17:26:44 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 17:16:41 +0200"
+      "log_spam_fixer": "2026-12-09 17:26:44 +0200"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 17:16:41 +0200"
+      "log_spam_fixer": "2026-12-09 17:26:44 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 17:16:41 +0200"
+      "log_spam_fixer": "2026-12-09 17:26:44 +0200"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 17:16:41 +0200"
+      "log_spam_fixer": "2026-12-09 17:26:44 +0200"
     },
     "done": false
   },
@@ -12350,9 +12349,21 @@
     },
     "done": true
   },
+  "natures_spirit:recipes/building_blocks/sugi_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-09 17:18:18 +0200"
+    },
+    "done": true
+  },
   "regions_unexplored:recipes/decorations/cherry_branch_from_cherry_log": {
     "criteria": {
       "has_log": "2026-12-09 17:04:36 +0200"
+    },
+    "done": true
+  },
+  "natures_spirit:recipes/redstone/sugi_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-09 17:18:18 +0200"
     },
     "done": true
   },
@@ -12380,9 +12391,21 @@
     },
     "done": true
   },
+  "natures_spirit:recipes/redstone/sugi_door": {
+    "criteria": {
+      "has_planks": "2026-12-09 17:18:18 +0200"
+    },
+    "done": true
+  },
   "suppsquared:recipes/decorations/item_shelf_cherry": {
     "criteria": {
       "has_item": "2026-12-09 17:07:32 +0200"
+    },
+    "done": true
+  },
+  "natures_spirit:recipes/redstone/sugi_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-09 17:18:18 +0200"
     },
     "done": true
   },
@@ -12395,6 +12418,12 @@
   "handcrafted:recipes/misc/cherry_drawer": {
     "criteria": {
       "has_cherry_drawer": "2026-12-09 17:07:32 +0200"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/decorations/natures_spirit/sign_post_sugi": {
+    "criteria": {
+      "has_item": "2026-12-09 17:18:18 +0200"
     },
     "done": true
   },
@@ -12431,6 +12460,12 @@
   "natures_spirit:recipes/building_blocks/sugi_planks": {
     "criteria": {
       "has_logs": "2026-12-09 17:05:16 +0200"
+    },
+    "done": true
+  },
+  "spelunkery:recipes/emerald": {
+    "criteria": {
+      "has_item": "2026-12-09 17:19:09 +0200"
     },
     "done": true
   },
@@ -12494,6 +12529,12 @@
     },
     "done": true
   },
+  "suppsquared:recipes/decorations/natures_spirit/item_shelf_sugi": {
+    "criteria": {
+      "has_item": "2026-12-09 17:18:18 +0200"
+    },
+    "done": true
+  },
   "umbrellas:recipes/decorations/cherry_umbrella_stand": {
     "criteria": {
       "has_cherry_planks": "2026-12-09 17:07:32 +0200"
@@ -12536,6 +12577,12 @@
     },
     "done": true
   },
+  "natures_spirit:recipes/decorations/sugi_fence": {
+    "criteria": {
+      "has_planks": "2026-12-09 17:18:18 +0200"
+    },
+    "done": true
+  },
   "handcrafted:recipes/misc/cherry_counter": {
     "criteria": {
       "has_cherry_counter": "2026-12-09 17:07:32 +0200"
@@ -12545,6 +12592,12 @@
   "supplementaries:recipes/decorations/sign_post_cherry": {
     "criteria": {
       "has_item": "2026-12-09 17:07:32 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/emerald_block": {
+    "criteria": {
+      "has_emerald": "2026-12-09 17:19:09 +0200"
     },
     "done": true
   },
@@ -12602,6 +12655,12 @@
     },
     "done": true
   },
+  "natures_spirit:recipes/redstone/sugi_button": {
+    "criteria": {
+      "has_planks": "2026-12-09 17:18:18 +0200"
+    },
+    "done": true
+  },
   "regions_unexplored:recipes/decorations/spruce_shrub": {
     "criteria": {
       "has_spruce_sapling": "2026-12-09 17:04:24 +0200"
@@ -12620,9 +12679,21 @@
     },
     "done": true
   },
+  "natures_spirit:recipes/building_blocks/sugi_slab": {
+    "criteria": {
+      "has_planks": "2026-12-09 17:18:18 +0200"
+    },
+    "done": true
+  },
   "sophisticatedstorage:recipes/misc/cherry_chest": {
     "criteria": {
       "has_cherry_plank": "2026-12-09 17:07:32 +0200"
+    },
+    "done": true
+  },
+  "natures_spirit:recipes/redstone/sugi_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-09 17:18:18 +0200"
     },
     "done": true
   },
@@ -12674,6 +12745,18 @@
     },
     "done": true
   },
+  "advancednetherite:recipes/misc/netherite_emerald_ingot": {
+    "criteria": {
+      "has_emerald": "2026-12-09 17:19:09 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/trade": {
+    "criteria": {
+      "traded": "2026-12-09 17:19:09 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/cherry_fence_gate": {
     "criteria": {
       "has_planks": "2026-12-09 17:07:32 +0200"
@@ -12689,6 +12772,12 @@
   "create:recipes/building_blocks/cherry_window": {
     "criteria": {
       "has_ingredient": "2026-12-09 17:07:32 +0200"
+    },
+    "done": true
+  },
+  "natures_spirit:recipes/decorations/sugi_sign": {
+    "criteria": {
+      "has_planks": "2026-12-09 17:18:18 +0200"
     },
     "done": true
   },
