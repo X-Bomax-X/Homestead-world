@@ -1,0 +1,12 @@
+{
+	version: 1
+	uuid: "b288599053cc47798e9f2798ee32f773"
+	name: "charaXL#b2885990"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	claimed_rewards: { }
+	player_data: { }
+}

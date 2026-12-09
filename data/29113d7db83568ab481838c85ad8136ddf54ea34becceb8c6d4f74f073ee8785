@@ -1,0 +1,17 @@
+{
+	id: "b2885990-53cc-4779-8e9f-2798ee32f773"
+	type: "player"
+	player_name: "charaXL"
+	ranks: {
+		b2885990-53cc-4779-8e9f-2798ee32f773: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "charaXL"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF598D"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
