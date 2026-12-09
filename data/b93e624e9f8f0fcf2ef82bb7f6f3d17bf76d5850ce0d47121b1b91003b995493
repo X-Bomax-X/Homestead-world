@@ -6563,6 +6563,7 @@
       "minecraft:skeleton": "2026-12-08 12:12:25 +0200",
       "minecraft:spider": "2026-12-09 15:51:58 +0200",
       "minecraft:creeper": "2026-12-08 14:48:45 +0200",
+      "minecraft:enderman": "2026-12-09 20:20:05 +0200",
       "minecraft:zombie": "2026-12-08 12:10:56 +0200"
     },
     "done": false
@@ -13240,73 +13241,73 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 20:17:26 +0200"
+      "log_spam_fixer": "2026-12-09 20:27:26 +0200"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 20:17:26 +0200"
+      "log_spam_fixer": "2026-12-09 20:27:26 +0200"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 20:17:26 +0200"
+      "log_spam_fixer": "2026-12-09 20:27:26 +0200"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 20:17:26 +0200"
+      "log_spam_fixer": "2026-12-09 20:27:26 +0200"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 20:17:26 +0200"
+      "log_spam_fixer": "2026-12-09 20:27:26 +0200"
     },
     "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 20:17:26 +0200"
+      "log_spam_fixer": "2026-12-09 20:27:26 +0200"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 20:17:26 +0200"
+      "log_spam_fixer": "2026-12-09 20:27:26 +0200"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 20:17:26 +0200"
+      "log_spam_fixer": "2026-12-09 20:27:26 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 20:17:26 +0200"
+      "log_spam_fixer": "2026-12-09 20:27:26 +0200"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 20:17:26 +0200"
+      "log_spam_fixer": "2026-12-09 20:27:26 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 20:17:26 +0200"
+      "log_spam_fixer": "2026-12-09 20:27:26 +0200"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 20:17:26 +0200"
+      "log_spam_fixer": "2026-12-09 20:27:26 +0200"
     },
     "done": false
   },
@@ -13331,6 +13332,12 @@
   "master_cutter:recipes/stone/mossy_stone_bricks": {
     "criteria": {
       "requirement": "2026-12-09 16:34:17 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/yellow_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
     },
     "done": true
   },
@@ -13367,6 +13374,12 @@
   "minecraft:recipes/combat/diamond_sword": {
     "criteria": {
       "has_diamond": "2026-12-09 15:20:21 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/white_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
     },
     "done": true
   },
@@ -13484,6 +13497,12 @@
     },
     "done": true
   },
+  "cozystudioscore:recipes/misc/peaceful_mob_drops/shulker_shell": {
+    "criteria": {
+      "has_end_stone": "2026-12-09 20:18:02 +0200"
+    },
+    "done": true
+  },
   "simpleradio:recipes/misc/receiving_module": {
     "criteria": {
       "has_redstone": "2026-12-09 15:18:19 +0200"
@@ -13499,6 +13518,12 @@
   "createdeco:recipes/decorations/decal_electrical": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/light_blue_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
     },
     "done": true
   },
@@ -13640,6 +13665,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/light_blue_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "lootr:1barrel": {
     "criteria": {
       "opened_barrel": "2026-12-09 19:59:08 +0200"
@@ -13652,6 +13683,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/green_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/decal_no_entry": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
@@ -13661,6 +13698,12 @@
   "clutter:recipes/decorations/stripped_spruce_chair": {
     "criteria": {
       "has_spruce_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/blue_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
     },
     "done": true
   },
@@ -13700,6 +13743,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/pink_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/nozzle": {
     "criteria": {
       "has_item": "2026-12-09 14:48:43 +0200"
@@ -13724,9 +13773,21 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/pink_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/polished_cut_dripstone_from_stone_types_dripstone_stonecutting": {
     "criteria": {
       "has_stone_types_dripstone": "2026-12-09 20:13:24 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/blue_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
     },
     "done": true
   },
@@ -13757,6 +13818,12 @@
   "create:recipes/misc/crafting/kinetics/speedometer": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/end_stone_brick_stairs_from_end_stone_brick_stonecutting": {
+    "criteria": {
+      "has_end_stone_brick": "2026-12-09 20:21:31 +0200"
     },
     "done": true
   },
@@ -13796,6 +13863,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/end_stone_bricks": {
+    "criteria": {
+      "has_end_stone": "2026-12-09 20:18:02 +0200"
+    },
+    "done": true
+  },
   "justhammers:recipes/tools/iron_reinforced_impact_hammer": {
     "criteria": {
       "has_material": "2026-12-09 18:43:50 +0200"
@@ -13811,6 +13884,12 @@
   "minecraft:recipes/redstone/cherry_button": {
     "criteria": {
       "has_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/black_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
     },
     "done": true
   },
@@ -13835,6 +13914,12 @@
   "natures_spirit:recipes/redstone/sugi_door": {
     "criteria": {
       "has_planks": "2026-12-09 16:36:57 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/magenta_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
     },
     "done": true
   },
@@ -13916,6 +14001,18 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/purple_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/brown_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
+    },
+    "done": true
+  },
   "handcrafted:recipes/misc/spruce_drawer": {
     "criteria": {
       "has_spruce_drawer": "2026-12-09 16:52:51 +0200"
@@ -13970,6 +14067,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/lime_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
+    },
+    "done": true
+  },
   "simpleradio:recipes/misc/transmitting_module": {
     "criteria": {
       "has_copper_wire": "2026-12-09 15:56:46 +0200"
@@ -13985,6 +14088,12 @@
   "handcrafted:recipes/misc/spruce_fancy_bed": {
     "criteria": {
       "has_spruce_fancy_bed": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/purple_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
     },
     "done": true
   },
@@ -14048,6 +14157,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/yellow_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "supplementaries:recipes/decorations/natures_spirit/sign_post_sugi": {
     "criteria": {
       "has_item": "2026-12-09 16:36:57 +0200"
@@ -14090,6 +14205,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/blue_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/super_glue": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
@@ -14117,6 +14238,18 @@
   "create:recipes/misc/crafting/kinetics/water_wheel": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/magenta_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/gray_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
     },
     "done": true
   },
@@ -14150,9 +14283,27 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/brown_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/orange_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
+    },
+    "done": true
+  },
   "vinery:recipes/spruce_wine_rack_small": {
     "criteria": {
       "has_spruce_planks": "2026-12-09 16:52:51 +0200"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/end_stone_lamp": {
+    "criteria": {
+      "has_end_stone": "2026-12-09 20:18:02 +0200"
     },
     "done": true
   },
@@ -14306,6 +14457,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/red_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
+    },
+    "done": true
+  },
   "incendium:misc/root": {
     "criteria": {
       "incendium:inverted_forest": "2026-12-09 15:16:07 +0200"
@@ -14333,6 +14490,12 @@
   "createdeco:recipes/decorations/decal_ice": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/white_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
     },
     "done": true
   },
@@ -14540,6 +14703,12 @@
     },
     "done": true
   },
+  "candlelight:recipes/end_kitchen_sink": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "regions_unexplored:recipes/redstone/raw_redstone_block": {
     "criteria": {
       "has_redstone": "2026-12-09 15:18:19 +0200"
@@ -14576,6 +14745,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/green_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/pink_shipping_container": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
@@ -14588,6 +14763,18 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/blue_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/light_gray_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
+    },
+    "done": true
+  },
   "handcrafted:recipes/misc/spruce_couch": {
     "criteria": {
       "has_spruce_couch": "2026-12-09 16:52:51 +0200"
@@ -14597,6 +14784,12 @@
   "createdeco:recipes/decorations/andesite_support_wedge_from_stonecutting": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "candlelight:recipes/end_counter": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
     },
     "done": true
   },
@@ -14654,6 +14847,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/end_stone_brick_slab_from_end_stone_brick_stonecutting": {
+    "criteria": {
+      "has_end_stone_brick": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "minecraft:nether/root": {
     "criteria": {
       "entered_nether": "2026-12-09 15:16:07 +0200"
@@ -14684,6 +14883,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/cyan_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
+    },
+    "done": true
+  },
   "clutter:recipes/decorations/cherry_table": {
     "criteria": {
       "has_cherry_log": "2026-12-09 16:28:34 +0200"
@@ -14699,6 +14904,12 @@
   "createdeco:recipes/building_blocks/dean_bricks": {
     "criteria": {
       "has_item": "2026-12-09 20:13:24 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/black_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
     },
     "done": true
   },
@@ -14768,6 +14979,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/end_stone_brick_stairs_from_end_stone_stonecutting": {
+    "criteria": {
+      "has_end_stone": "2026-12-09 20:18:02 +0200"
+    },
+    "done": true
+  },
   "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/polished_deepslate_stairs_from_deepslate_stonecutting": {
     "criteria": {
       "has_deepslate": "2026-12-09 20:13:27 +0200"
@@ -14804,6 +15021,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/orange_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/small_ochrum_bricks_from_stone_types_ochrum_stonecutting": {
     "criteria": {
       "has_stone_types_ochrum": "2026-12-09 20:13:24 +0200"
@@ -14816,6 +15039,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "handcrafted:recipes/misc/cherry_cupboard": {
     "criteria": {
       "has_cherry_cupboard": "2026-12-09 16:36:42 +0200"
@@ -14825,6 +15054,12 @@
   "tokimistoolshed:recipes/misc/diamond_scythe": {
     "criteria": {
       "has_diamond": "2026-12-09 15:20:21 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/purple_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
     },
     "done": true
   },
@@ -14849,6 +15084,18 @@
   "create:recipes/misc/crafting/kinetics/rope_pulley": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/end_stone_brick_slab_from_end_stone_stonecutting": {
+    "criteria": {
+      "has_end_stone": "2026-12-09 20:18:02 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/white_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
     },
     "done": true
   },
@@ -14885,6 +15132,12 @@
   "minecraft:story/shiny_gear": {
     "criteria": {
       "diamond_helmet": "2026-12-09 16:11:00 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/green_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
     },
     "done": true
   },
@@ -14948,9 +15201,21 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/orange_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
+    },
+    "done": true
+  },
   "suppsquared:recipes/decorations/natures_spirit/item_shelf_sugi": {
     "criteria": {
       "has_item": "2026-12-09 16:36:57 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/black_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
     },
     "done": true
   },
@@ -15026,6 +15291,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/pink_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/gold_ingot_from_blasting_nether_gold_ore": {
     "criteria": {
       "has_nether_gold_ore": "2026-12-09 20:00:04 +0200"
@@ -15044,9 +15315,21 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/lime_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
+    },
+    "done": true
+  },
   "umbrellas:recipes/decorations/cherry_umbrella_stand": {
     "criteria": {
       "has_cherry_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/end_stone_brick_wall_from_end_stone_stonecutting": {
+    "criteria": {
+      "has_end_stone": "2026-12-09 20:18:02 +0200"
     },
     "done": true
   },
@@ -15056,15 +15339,33 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/brown_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/mechanical_drill": {
     "criteria": {
       "has_item": "2026-12-09 14:48:38 +0200"
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "candlelight:recipes/cherry_chair": {
     "criteria": {
       "has_cherry_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/light_gray_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
     },
     "done": true
   },
@@ -15170,6 +15471,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/light_blue_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/decal_right": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
@@ -15197,6 +15504,12 @@
   "create:recipes/misc/crafting/logistics/pulse_timer": {
     "criteria": {
       "has_item": "2026-12-09 15:18:19 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/light_gray_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
     },
     "done": true
   },
@@ -15266,6 +15579,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/red_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/dripstone_block_from_stone_types_dripstone_stonecutting": {
     "criteria": {
       "has_stone_types_dripstone": "2026-12-09 20:13:24 +0200"
@@ -15311,6 +15630,12 @@
   "createdeco:recipes/decorations/cyan_shipping_container": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/red_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
     },
     "done": true
   },
@@ -15362,15 +15687,33 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/white_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/decal_top_left": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/orange_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/diamond_boots": {
     "criteria": {
       "has_diamond": "2026-12-09 15:20:21 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/red_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
     },
     "done": true
   },
@@ -15392,6 +15735,12 @@
     },
     "done": true
   },
+  "candlelight:recipes/end_stove": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "handcrafted:recipes/misc/cherry_dining_bench": {
     "criteria": {
       "has_cherry_dining_bench": "2026-12-09 16:36:42 +0200"
@@ -15401,6 +15750,12 @@
   "tokimistoolshed:recipes/misc/diamond_hammer": {
     "criteria": {
       "has_diamond": "2026-12-09 15:20:21 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/cyan_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
     },
     "done": true
   },
@@ -15416,9 +15771,21 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/black_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/tools/flint_and_steel": {
     "criteria": {
       "has_flint": "2026-12-09 15:15:07 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/gray_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
     },
     "done": true
   },
@@ -15530,6 +15897,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/end_stone_bricks_from_end_stone_stonecutting": {
+    "criteria": {
+      "has_end_stone": "2026-12-09 20:18:02 +0200"
+    },
+    "done": true
+  },
   "regions_unexplored:recipes/redstone/redstone_bud": {
     "criteria": {
       "has_redstone": "2026-12-09 15:18:19 +0200"
@@ -15587,6 +15960,12 @@
   "natures_spirit:recipes/redstone/sugi_button": {
     "criteria": {
       "has_planks": "2026-12-09 16:36:57 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/gray_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
     },
     "done": true
   },
@@ -15656,6 +16035,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/light_gray_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/ochrum_pillar_from_stone_types_ochrum_stonecutting": {
     "criteria": {
       "has_stone_types_ochrum": "2026-12-09 20:13:24 +0200"
@@ -15671,6 +16056,12 @@
   "spelunkery:spelunkery/rough_diamond": {
     "criteria": {
       "item": "2026-12-09 15:18:40 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/cyan_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
     },
     "done": true
   },
@@ -15737,6 +16128,24 @@
   "supplementaries:recipes/redstone_illuminator": {
     "criteria": {
       "has_redstone": "2026-12-09 15:18:19 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/yellow_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/lime_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/purple_end_stone_brick_slab": {
+    "criteria": {
+      "has_end_stone_brick_slab": "2026-12-09 20:25:47 +0200"
     },
     "done": true
   },
@@ -15818,6 +16227,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/lime_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/deepslate_tile_stairs_from_deepslate_stonecutting": {
     "criteria": {
       "has_deepslate": "2026-12-09 20:13:27 +0200"
@@ -15845,6 +16260,18 @@
   "create:recipes/misc/crafting/kinetics/sticky_mechanical_piston": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/brown_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/pink_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
     },
     "done": true
   },
@@ -15938,6 +16365,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/green_end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_brick_wall": "2026-12-09 20:22:28 +0200"
+    },
+    "done": true
+  },
   "tokimistoolshed:recipes/misc/obsidian_lumber_axe": {
     "criteria": {
       "has_obsidian_ingot": "2026-12-09 18:38:26 +0200"
@@ -15947,6 +16380,12 @@
   "create:recipes/misc/crafting/kinetics/mechanical_bearing": {
     "criteria": {
       "has_item": "2026-12-09 14:48:38 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/light_blue_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
     },
     "done": true
   },
@@ -15980,6 +16419,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/magenta_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/white_dacite_cobblestone_stairs_from_white_dacite_cobblestone_stonecutting": {
     "criteria": {
       "has_white_dacite_cobblestone": "2026-12-09 20:13:24 +0200"
@@ -16001,6 +16446,12 @@
   "clutter:recipes/decorations/stripped_cherry_chair": {
     "criteria": {
       "has_cherry_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/end_stone_brick_wall": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
     },
     "done": true
   },
@@ -16034,6 +16485,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/yellow_end_stone_brick_stairs": {
+    "criteria": {
+      "has_end_stone_brick_stairs": "2026-12-09 20:25:04 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/spruce_slab": {
     "criteria": {
       "has_planks": "2026-12-09 16:52:51 +0200"
@@ -16055,6 +16512,12 @@
   "create:recipes/misc/crafting/logistics/andesite_funnel": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/magenta_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
     },
     "done": true
   },
@@ -16136,6 +16599,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/end_stone_brick_wall_from_end_stone_brick_stonecutting": {
+    "criteria": {
+      "has_end_stone_brick": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "suppsquared:recipes/decorations/item_shelf_spruce": {
     "criteria": {
       "has_item": "2026-12-09 16:52:51 +0200"
@@ -16193,6 +16662,12 @@
   "create:recipes/building_blocks/small_ochrum_brick_wall_from_stone_types_ochrum_stonecutting": {
     "criteria": {
       "has_stone_types_ochrum": "2026-12-09 20:13:24 +0200"
+    },
+    "done": true
+  },
+  "master_cutter:recipes/stone/end_stone": {
+    "criteria": {
+      "requirement": "2026-12-09 20:18:02 +0200"
     },
     "done": true
   },
@@ -16268,6 +16743,12 @@
     },
     "done": true
   },
+  "dyedend:recipes/building_blocks/cyan_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
+    },
+    "done": true
+  },
   "simpleradio:recipes/misc/speaker_module": {
     "criteria": {
       "has_copper_wire": "2026-12-09 15:56:46 +0200"
@@ -16283,6 +16764,12 @@
   "minecraft:recipes/tools/diamond_axe": {
     "criteria": {
       "has_diamond": "2026-12-09 15:20:21 +0200"
+    },
+    "done": true
+  },
+  "dyedend:recipes/building_blocks/gray_end_stone_bricks": {
+    "criteria": {
+      "has_end_stone_bricks": "2026-12-09 20:21:31 +0200"
     },
     "done": true
   },
