@@ -13226,79 +13226,85 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:26:35 +0200"
+      "log_spam_fixer": "2026-12-09 16:36:42 +0200"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:26:35 +0200"
+      "log_spam_fixer": "2026-12-09 16:36:42 +0200"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:26:35 +0200"
+      "log_spam_fixer": "2026-12-09 16:36:42 +0200"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:26:35 +0200"
+      "log_spam_fixer": "2026-12-09 16:36:42 +0200"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:26:35 +0200"
+      "log_spam_fixer": "2026-12-09 16:36:42 +0200"
     },
     "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:26:35 +0200"
+      "log_spam_fixer": "2026-12-09 16:36:42 +0200"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:26:35 +0200"
+      "log_spam_fixer": "2026-12-09 16:36:42 +0200"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:26:35 +0200"
+      "log_spam_fixer": "2026-12-09 16:36:42 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:26:35 +0200"
+      "log_spam_fixer": "2026-12-09 16:36:42 +0200"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:26:35 +0200"
+      "log_spam_fixer": "2026-12-09 16:36:42 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:26:35 +0200"
+      "log_spam_fixer": "2026-12-09 16:36:42 +0200"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-09 16:26:35 +0200"
+      "log_spam_fixer": "2026-12-09 16:36:42 +0200"
     },
     "done": false
   },
   "createdeco:recipes/decorations/light_blue_shipping_container": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
+    },
+    "done": true
+  },
+  "master_cutter:recipes/stone/mossy_stone_bricks": {
+    "criteria": {
+      "requirement": "2026-12-09 16:34:17 +0200"
     },
     "done": true
   },
@@ -13332,9 +13338,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/cherry_fence": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/decal_up": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
+    },
+    "done": true
+  },
+  "natures_spirit:recipes/building_blocks/sugi_wood": {
+    "criteria": {
+      "has_log": "2026-12-09 16:28:52 +0200"
     },
     "done": true
   },
@@ -13344,9 +13362,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/mossy_stone_brick_wall": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-12-09 16:34:17 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/tools/diamond_pickaxe": {
     "criteria": {
       "has_diamond": "2026-12-09 15:20:21 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cherry_planks": {
+    "criteria": {
+      "has_log": "2026-12-09 16:28:34 +0200"
     },
     "done": true
   },
@@ -13365,6 +13395,18 @@
   "create:recipes/misc/crafting/kinetics/wooden_bracket": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "natures_spirit:recipes/building_blocks/sugi_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:57 +0200"
+    },
+    "done": true
+  },
+  "regions_unexplored:recipes/decorations/cherry_branch_from_cherry_log": {
+    "criteria": {
+      "has_log": "2026-12-09 16:28:34 +0200"
     },
     "done": true
   },
@@ -13416,6 +13458,12 @@
     },
     "done": true
   },
+  "natures_spirit:recipes/redstone/sugi_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:57 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/decal_down": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
@@ -13434,6 +13482,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/cherry_sign": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "railways:recipes/misc/crafting/track_switch_andesite": {
     "criteria": {
       "has_item": "2026-12-09 14:48:38 +0200"
@@ -13443,6 +13497,12 @@
   "create:recipes/misc/crafting/kinetics/metal_girder": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/cherry_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:42 +0200"
     },
     "done": true
   },
@@ -13500,6 +13560,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/transportation/powered_rail": {
+    "criteria": {
+      "has_rail": "2026-12-09 16:34:17 +0200"
+    },
+    "done": true
+  },
   "create:recipes/decorations/andesite_scaffolding_from_andesite_alloy_stonecutting": {
     "criteria": {
       "has_andesite_alloy": "2026-12-09 14:46:15 +0200"
@@ -13536,6 +13602,18 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/cherry_button": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "candlelight:recipes/cherry_cabinet": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/linear_chassis": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
@@ -13548,6 +13626,12 @@
     },
     "done": true
   },
+  "natures_spirit:recipes/redstone/sugi_door": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:57 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/logistics/powered_latch": {
     "criteria": {
       "has_item": "2026-12-09 15:18:19 +0200"
@@ -13557,6 +13641,12 @@
   "minecraft:recipes/redstone/note_block": {
     "criteria": {
       "has_redstone": "2026-12-09 15:18:19 +0200"
+    },
+    "done": true
+  },
+  "suppsquared:recipes/decorations/item_shelf_cherry": {
+    "criteria": {
+      "has_item": "2026-12-09 16:36:42 +0200"
     },
     "done": true
   },
@@ -13584,6 +13674,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/transportation/detector_rail": {
+    "criteria": {
+      "has_rail": "2026-12-09 16:34:17 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/encased_chain_drive_from_zinc": {
     "criteria": {
       "has_item": "2026-12-09 14:48:38 +0200"
@@ -13599,6 +13695,12 @@
   "createdeco:recipes/decorations/blue_shipping_container": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
+    },
+    "done": true
+  },
+  "natures_spirit:recipes/redstone/sugi_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:57 +0200"
     },
     "done": true
   },
@@ -13620,6 +13722,12 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/cherry_drawer": {
+    "criteria": {
+      "has_cherry_drawer": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/materials/rose_quartz": {
     "criteria": {
       "has_item": "2026-12-09 15:18:19 +0200"
@@ -13635,6 +13743,18 @@
   "createdeco:recipes/decorations/andesite_facade_from_stonecutting": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/decorations/natures_spirit/sign_post_sugi": {
+    "criteria": {
+      "has_item": "2026-12-09 16:36:57 +0200"
+    },
+    "done": true
+  },
+  "candlelight:recipes/cherry_table": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 16:36:42 +0200"
     },
     "done": true
   },
@@ -13662,6 +13782,12 @@
     },
     "done": true
   },
+  "candlelight:recipes/cherry_drawer": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/water_wheel": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
@@ -13674,9 +13800,21 @@
     },
     "done": true
   },
+  "twigs:recipes/tables/cherry_table": {
+    "criteria": {
+      "has_bamboo": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "sophisticatedstorage:recipes/misc/diamond_shulker_from_diamond_chest": {
     "criteria": {
       "has_diamond_chest": "2026-12-09 16:14:57 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_brick_slab": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-12-09 16:34:17 +0200"
     },
     "done": true
   },
@@ -13689,6 +13827,12 @@
   "minecraft:recipes/building_blocks/granite": {
     "criteria": {
       "has_quartz": "2026-12-09 15:16:54 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/activator_rail": {
+    "criteria": {
+      "has_rail": "2026-12-09 16:34:17 +0200"
     },
     "done": true
   },
@@ -13713,6 +13857,12 @@
   "create:recipes/misc/crafting/kinetics/clutch": {
     "criteria": {
       "has_item": "2026-12-09 14:48:38 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/cherry_short_bench": {
+    "criteria": {
+      "has_cherry_log": "2026-12-09 16:28:34 +0200"
     },
     "done": true
   },
@@ -13782,6 +13932,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/mossy_stone_brick_stairs_from_mossy_stone_brick_stonecutting": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-12-09 16:34:17 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/decal_radioactive": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
@@ -13791,6 +13947,12 @@
   "minecraft:story/mine_diamond": {
     "criteria": {
       "diamond": "2026-12-09 15:20:21 +0200"
+    },
+    "done": true
+  },
+  "natures_spirit:recipes/building_blocks/sugi_planks": {
+    "criteria": {
+      "has_logs": "2026-12-09 16:28:52 +0200"
     },
     "done": true
   },
@@ -13815,6 +13977,12 @@
   "create:recipes/misc/crafting/kinetics/display_board": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_brick_slab_from_mossy_stone_brick_stonecutting": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-12-09 16:34:17 +0200"
     },
     "done": true
   },
@@ -13854,15 +14022,33 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/cherry_bench": {
+    "criteria": {
+      "has_cherry_bench": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "mythicupgrades:recipes/building_blocks/ruby_crystal_block_from_shards": {
     "criteria": {
       "has_ruby_crystal_shard": "2026-12-09 15:28:15 +0200"
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/cherry_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "spelunkery:recipes/cinnabar": {
     "criteria": {
       "has_item": "2026-12-09 15:18:19 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/cherry_corner_trim": {
+    "criteria": {
+      "has_cherry_corner_trim": "2026-12-09 16:36:42 +0200"
     },
     "done": true
   },
@@ -13881,6 +14067,12 @@
   "clutter:recipes/decorations/quartz_crystal": {
     "criteria": {
       "has_quartz": "2026-12-09 15:16:54 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/cherry_barrel": {
+    "criteria": {
+      "has_cherry_plank": "2026-12-09 16:36:42 +0200"
     },
     "done": true
   },
@@ -13926,6 +14118,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/stripped_cherry_bench": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "create:recipes/decorations/andesite_ladder_from_andesite_alloy_stonecutting": {
     "criteria": {
       "has_andesite_alloy": "2026-12-09 14:46:15 +0200"
@@ -13953,6 +14151,12 @@
   "create:recipes/misc/crafting/kinetics/contraption_controls": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/cherry_table": {
+    "criteria": {
+      "has_cherry_log": "2026-12-09 16:28:34 +0200"
     },
     "done": true
   },
@@ -13986,6 +14190,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/mossy_stone_brick_wall_from_mossy_stone_brick_stonecutting": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-12-09 16:34:17 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/gearshift": {
     "criteria": {
       "has_item": "2026-12-09 14:48:38 +0200"
@@ -13995,6 +14205,18 @@
   "supplementaries:recipes/soap/globe": {
     "criteria": {
       "has_globe_sepia": "2026-12-09 15:46:42 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/cherry_wall_cupboard": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/cherry_cupboard": {
+    "criteria": {
+      "has_cherry_cupboard": "2026-12-09 16:36:42 +0200"
     },
     "done": true
   },
@@ -14040,6 +14262,12 @@
     },
     "done": true
   },
+  "candlelight:recipes/cherry_shelf": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/weighted_ejector": {
     "criteria": {
       "has_item": "2026-12-09 14:48:38 +0200"
@@ -14073,6 +14301,12 @@
   "minecraft:recipes/misc/raw_gold": {
     "criteria": {
       "has_raw_gold_block": "2026-12-09 15:28:05 +0200"
+    },
+    "done": true
+  },
+  "suppsquared:recipes/decorations/natures_spirit/item_shelf_sugi": {
+    "criteria": {
+      "has_item": "2026-12-09 16:36:57 +0200"
     },
     "done": true
   },
@@ -14130,6 +14364,12 @@
     },
     "done": true
   },
+  "umbrellas:recipes/decorations/cherry_umbrella_stand": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/propeller": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
@@ -14139,6 +14379,12 @@
   "create:recipes/misc/crafting/kinetics/mechanical_drill": {
     "criteria": {
       "has_item": "2026-12-09 14:48:38 +0200"
+    },
+    "done": true
+  },
+  "candlelight:recipes/cherry_chair": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 16:36:42 +0200"
     },
     "done": true
   },
@@ -14160,9 +14406,39 @@
     },
     "done": true
   },
+  "sophisticatedstorage:recipes/misc/cherry_limited_barrel_1": {
+    "criteria": {
+      "has_cherry_plank": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/cherry_limited_barrel_3": {
+    "criteria": {
+      "has_cherry_plank": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/cherry_limited_barrel_2": {
+    "criteria": {
+      "has_cherry_plank": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/cherry_limited_barrel_4": {
+    "criteria": {
+      "has_cherry_plank": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/nether_brick": {
     "criteria": {
       "has_netherrack": "2026-12-09 15:26:49 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/stripped_cherry_table": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 16:36:42 +0200"
     },
     "done": true
   },
@@ -14181,6 +14457,12 @@
   "create:recipes/misc/crafting/kinetics/cuckoo_clock": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "natures_spirit:recipes/decorations/sugi_fence": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:57 +0200"
     },
     "done": true
   },
@@ -14205,6 +14487,18 @@
   "candlelight:recipes/quartz_counter": {
     "criteria": {
       "has_quartz": "2026-12-09 15:16:54 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/cherry_counter": {
+    "criteria": {
+      "has_cherry_counter": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/decorations/sign_post_cherry": {
+    "criteria": {
+      "has_item": "2026-12-09 16:36:42 +0200"
     },
     "done": true
   },
@@ -14238,6 +14532,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/cherry_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/appliances/clipboard": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
@@ -14259,6 +14559,12 @@
   "create:recipes/misc/crafting/kinetics/millstone": {
     "criteria": {
       "has_item": "2026-12-09 14:48:38 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cherry_wood": {
+    "criteria": {
+      "has_log": "2026-12-09 16:28:34 +0200"
     },
     "done": true
   },
@@ -14292,9 +14598,27 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/cherry_chair": {
+    "criteria": {
+      "has_cherry_log": "2026-12-09 16:28:34 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/cherry_dining_bench": {
+    "criteria": {
+      "has_cherry_dining_bench": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "tokimistoolshed:recipes/misc/diamond_hammer": {
     "criteria": {
       "has_diamond": "2026-12-09 15:20:21 +0200"
+    },
+    "done": true
+  },
+  "master_cutter:recipes/wood/cherry": {
+    "criteria": {
+      "requirement": "2026-12-09 16:28:34 +0200"
     },
     "done": true
   },
@@ -14316,6 +14640,18 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/mossy_stone_brick_stairs": {
+    "criteria": {
+      "has_mossy_stone_bricks": "2026-12-09 16:34:17 +0200"
+    },
+    "done": true
+  },
+  "mcwpaths:recipes/cherry": {
+    "criteria": {
+      "has_wood": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/dropper": {
     "criteria": {
       "has_redstone": "2026-12-09 15:18:19 +0200"
@@ -14331,6 +14667,12 @@
   "createdeco:recipes/decorations/blue_andesite_lamp": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/cherry_desk": {
+    "criteria": {
+      "has_cherry_desk": "2026-12-09 16:36:42 +0200"
     },
     "done": true
   },
@@ -14364,6 +14706,12 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/cherry_table": {
+    "criteria": {
+      "has_cherry_table": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/piston": {
     "criteria": {
       "has_redstone": "2026-12-09 15:18:19 +0200"
@@ -14394,6 +14742,12 @@
     },
     "done": true
   },
+  "natures_spirit:recipes/redstone/sugi_button": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:57 +0200"
+    },
+    "done": true
+  },
   "simpleradio:recipes/building_blocks/microphone": {
     "criteria": {
       "has_listener_module": "2026-12-09 15:57:15 +0200"
@@ -14409,6 +14763,12 @@
   "minecraft:recipes/redstone/redstone_torch": {
     "criteria": {
       "has_redstone": "2026-12-09 15:18:19 +0200"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/cherry_bench": {
+    "criteria": {
+      "has_cherry_log": "2026-12-09 16:28:34 +0200"
     },
     "done": true
   },
@@ -14460,6 +14820,12 @@
     },
     "done": true
   },
+  "natures_spirit:recipes/building_blocks/sugi_slab": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:57 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/tools/diamond_shovel": {
     "criteria": {
       "has_diamond": "2026-12-09 15:20:21 +0200"
@@ -14484,6 +14850,12 @@
     },
     "done": true
   },
+  "sophisticatedstorage:recipes/misc/cherry_chest": {
+    "criteria": {
+      "has_cherry_plank": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "supplementaries:recipes/redstone_illuminator": {
     "criteria": {
       "has_redstone": "2026-12-09 15:18:19 +0200"
@@ -14499,6 +14871,12 @@
   "createdeco:recipes/decorations/decal_fluid": {
     "criteria": {
       "has_item": "2026-12-09 14:47:07 +0200"
+    },
+    "done": true
+  },
+  "natures_spirit:recipes/redstone/sugi_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:57 +0200"
     },
     "done": true
   },
@@ -14520,6 +14898,18 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/cherry_fancy_bed": {
+    "criteria": {
+      "has_cherry_fancy_bed": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/cherry_door": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/sticky_mechanical_piston": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
@@ -14532,15 +14922,39 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/cherry_couch": {
+    "criteria": {
+      "has_cherry_couch": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cherry_slab": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/analog_lever": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
     },
     "done": true
   },
+  "clutter:recipes/decorations/cherry_cupboard": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "create:andesite_casing": {
     "criteria": {
       "0": "2026-12-09 14:48:36 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/cherry_side_table": {
+    "criteria": {
+      "has_cherry_side_table": "2026-12-09 16:36:42 +0200"
     },
     "done": true
   },
@@ -14574,6 +14988,12 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/cherry_nightstand": {
+    "criteria": {
+      "has_cherry_nightstand": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "minecraft:story/enchant_item": {
     "criteria": {
       "enchanted_item": "2026-12-09 15:10:00 +0200"
@@ -14586,6 +15006,12 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/stripped_cherry_chair": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/logistics/andesite_tunnel": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
@@ -14595,6 +15021,12 @@
   "regions_unexplored:recipes/building_blocks/silt_coarse_dirt": {
     "criteria": {
       "has_gravel": "2026-12-09 15:14:47 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/trade": {
+    "criteria": {
+      "traded": "2026-12-09 16:37:08 +0200"
     },
     "done": true
   },
@@ -14634,6 +15066,18 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/cherry_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/cherry_chair": {
+    "criteria": {
+      "has_cherry_chair": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/mechanical_mixer": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
@@ -14652,6 +15096,24 @@
     },
     "done": true
   },
+  "create:recipes/building_blocks/cherry_window": {
+    "criteria": {
+      "has_ingredient": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
+  "natures_spirit:recipes/decorations/sugi_sign": {
+    "criteria": {
+      "has_planks": "2026-12-09 16:36:57 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/cherry_shelf": {
+    "criteria": {
+      "has_cherry_shelf": "2026-12-09 16:36:42 +0200"
+    },
+    "done": true
+  },
   "create:recipes/misc/crafting/kinetics/metal_bracket": {
     "criteria": {
       "has_item": "2026-12-09 14:46:15 +0200"
@@ -14661,6 +15123,12 @@
   "spelunkery:recipes/flint": {
     "criteria": {
       "has_item": "2026-12-09 15:15:07 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/cherry_pillar_trim": {
+    "criteria": {
+      "has_cherry_pillar_trim": "2026-12-09 16:36:42 +0200"
     },
     "done": true
   },
