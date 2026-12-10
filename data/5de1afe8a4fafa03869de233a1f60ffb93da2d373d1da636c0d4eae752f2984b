@@ -20657,73 +20657,73 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:02:52 +0200"
+      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:02:52 +0200"
+      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:02:52 +0200"
+      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:02:52 +0200"
+      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:02:52 +0200"
+      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
     },
     "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:02:52 +0200"
+      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:02:52 +0200"
+      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:02:52 +0200"
+      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:02:52 +0200"
+      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:02:52 +0200"
+      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:02:52 +0200"
+      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:02:52 +0200"
+      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
     },
     "done": false
   },
@@ -20733,9 +20733,57 @@
     },
     "done": true
   },
+  "mythicupgrades:recipes/building_blocks/polished_ruby_schist_stairs_from_stone_stonecutting": {
+    "criteria": {
+      "has_ruby_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_veridium_brick_slab_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/sapphire_schist_slab_from_stone": {
+    "criteria": {
+      "has_sapphire_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "spelunkery:spelunkery/glowstick": {
+    "criteria": {
+      "item": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_veridium_brick_wall_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_veridium_brick_wall_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/ruby_schist_wall_from_schist": {
+    "criteria": {
+      "has_ruby_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
   "cozystudioscore:recipes/mushroom_stem": {
     "criteria": {
       "has_ingredient": "2026-12-10 16:56:36 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_veridium_stairs_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
     },
     "done": true
   },
@@ -20745,9 +20793,153 @@
     },
     "done": true
   },
+  "farm_and_charm:recipes/potato_bag": {
+    "criteria": {
+      "has_potato": "2026-12-10 17:07:47 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_nether_bricks_from_nether_bricks_stonecutting": {
+    "criteria": {
+      "has_nether_bricks": "2026-12-10 17:05:19 +0200"
+    },
+    "done": true
+  },
+  "nethersdelight:recipes/decorations/nether_brick_smoker": {
+    "criteria": {
+      "has_nether_bricks": "2026-12-10 17:05:19 +0200"
+    },
+    "done": true
+  },
+  "twigs:recipes/calcite/polished_calcite_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "twigs:recipes/calcite/calcite_slab": {
+    "criteria": {
+      "has_item": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "twigs:recipes/calcite/calcite_wall_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato_from_campfire_cooking": {
+    "criteria": {
+      "has_potato": "2026-12-10 17:07:47 +0200"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/misc/peaceful_mob_drops/slime": {
+    "criteria": {
+      "has_lily_pad": "2026-12-10 17:07:27 +0200"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/food/peaceful_mob_drops/tropical_fish": {
+    "criteria": {
+      "has_kelp": "2026-12-10 17:08:49 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_veridium_slab_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/cyan_shipping_container_from_dyeing_vaults": {
     "criteria": {
       "has_item": "2026-12-10 16:49:27 +0200"
+    },
+    "done": true
+  },
+  "mcwholidays:recipes/outlined_cobweb": {
+    "criteria": {
+      "has_planks": "2026-12-10 17:06:44 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/nether_brick_stairs_from_nether_bricks_stonecutting": {
+    "criteria": {
+      "has_nether_bricks": "2026-12-10 17:05:19 +0200"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/food/peaceful_mob_drops/salmon": {
+    "criteria": {
+      "has_kelp": "2026-12-10 17:08:49 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/nether_brick_fence": {
+    "criteria": {
+      "has_nether_bricks": "2026-12-10 17:05:19 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/polished_sapphire_stone_from_stone": {
+    "criteria": {
+      "has_sapphire_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_veridium_slab_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "mcwholidays:recipes/chaotic_cobweb": {
+    "criteria": {
+      "has_planks": "2026-12-10 17:06:44 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cracked_nether_bricks": {
+    "criteria": {
+      "has_nether_bricks": "2026-12-10 17:05:19 +0200"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/cherry_cabinet": {
+    "criteria": {
+      "has_cherry_trapdoor": "2026-12-10 17:07:27 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_calcite_bricks_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "mcwholidays:recipes/hanging_cobweb": {
+    "criteria": {
+      "has_planks": "2026-12-10 17:06:44 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_veridium_brick_slab_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/nether_brick_slab_from_nether_bricks_stonecutting": {
+    "criteria": {
+      "has_nether_bricks": "2026-12-10 17:05:19 +0200"
+    },
+    "done": true
+  },
+  "mcwholidays:recipes/witch_cauldron": {
+    "criteria": {
+      "has_planks": "2026-12-10 17:08:20 +0200"
     },
     "done": true
   },
@@ -20757,15 +20949,51 @@
     },
     "done": true
   },
+  "twigs:recipes/calcite/polished_calcite_bricks_from_calcite_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "alcocraftplus:mug": {
+    "criteria": {
+      "requirement": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/pink_shipping_container_from_dyeing_vaults": {
     "criteria": {
       "has_item": "2026-12-10 16:49:27 +0200"
     },
     "done": true
   },
+  "create:recipes/building_blocks/small_calcite_brick_wall_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "natures_spirit:recipes/building_blocks/travertine_from_calcite": {
+    "criteria": {
+      "has_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/sapphire_schist_wall_from_stonecutting": {
+    "criteria": {
+      "has_sapphire_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
   "farmersdelight:recipes/cooking/mushroom_stew": {
     "criteria": {
       "has_any_ingredient": "2026-12-10 16:56:36 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/sapphire_schist_stairs_from_stone": {
+    "criteria": {
+      "has_sapphire_stone": "2026-12-10 17:04:55 +0200"
     },
     "done": true
   },
@@ -20781,6 +21009,12 @@
     },
     "done": true
   },
+  "create:recipes/building_blocks/cut_veridium_wall_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/light_blue_shipping_container_from_dyeing_vaults": {
     "criteria": {
       "has_item": "2026-12-10 16:49:27 +0200"
@@ -20793,9 +21027,87 @@
     },
     "done": true
   },
+  "mythicupgrades:recipes/building_blocks/sapphire_schist_wall_from_schist": {
+    "criteria": {
+      "has_sapphire_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/dried_kelp_from_smoking": {
+    "criteria": {
+      "has_kelp": "2026-12-10 17:08:49 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_veridium_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/sapphire_schist_stairs_from_stonecutting": {
+    "criteria": {
+      "has_sapphire_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/layered_calcite_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "regions_unexplored:recipes/decorations/spruce_branch_from_spruce_log": {
+    "criteria": {
+      "has_log": "2026-12-10 17:07:52 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_calcite_wall_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
   "biomeswevegone:recipes/decorations/foragers_table": {
     "criteria": {
       "has_mushrooms": "2026-12-10 16:56:36 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/nether_brick_wall_from_nether_bricks_stonecutting": {
+    "criteria": {
+      "has_nether_bricks": "2026-12-10 17:05:19 +0200"
+    },
+    "done": true
+  },
+  "create:stock_ticker": {
+    "criteria": {
+      "0": "2026-12-10 17:12:24 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/polished_ruby_schist_slab_from_stone_stonecutting": {
+    "criteria": {
+      "has_ruby_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_calcite_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/polished_ruby_stone_from_stonecutting": {
+    "criteria": {
+      "has_ruby_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/ruby_schist_slab_from_stonecutting": {
+    "criteria": {
+      "has_ruby_stone": "2026-12-10 17:04:55 +0200"
     },
     "done": true
   },
@@ -20811,6 +21123,42 @@
     },
     "done": true
   },
+  "twigs:recipes/calcite/polished_calcite": {
+    "criteria": {
+      "has_item": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "twigs:recipes/calcite/calcite_stairs": {
+    "criteria": {
+      "has_item": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/nether_brick_stairs": {
+    "criteria": {
+      "has_nether_bricks": "2026-12-10 17:05:19 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/ruby_schist_wall_from_stonecutting": {
+    "criteria": {
+      "has_ruby_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_calcite_brick_slab_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass_cobweb": {
+    "criteria": {
+      "has_cobweb": "2026-12-10 17:06:44 +0200"
+    },
+    "done": true
+  },
   "cozystudioscore:recipes/building_blocks/red_mushroom_block": {
     "criteria": {
       "has_red_mushroom": "2026-12-10 16:56:36 +0200"
@@ -20822,6 +21170,78 @@
       "has_item": "2026-12-10 16:49:27 +0200"
     },
     "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_planks": {
+    "criteria": {
+      "has_logs": "2026-12-10 17:07:52 +0200"
+    },
+    "done": true
+  },
+  "mcwholidays:recipes/pyramid_cobweb": {
+    "criteria": {
+      "has_planks": "2026-12-10 17:06:44 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/calcite_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "mcwholidays:recipes/triangle_cobweb": {
+    "criteria": {
+      "has_planks": "2026-12-10 17:06:44 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_calcite_brick_stairs_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "beachparty:main/find_a_overgrown_disc": {
+    "criteria": {
+      "find_a_overgrown_disc": "2026-12-10 17:06:44 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_veridium_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/calcite_pillar_trim": {
+    "criteria": {
+      "has_calcite_pillar_trim": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_calcite_stairs_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pink_dye_from_bwg_2_dye_tag": {
+    "criteria": {
+      "has_2_dye_tag": "2026-12-10 17:04:56 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_calcite_brick_stairs_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "beachparty:main/get_all_music_discs": {
+    "criteria": {
+      "beachparty:overgrown_disc": "2026-12-10 17:06:44 +0200"
+    },
+    "done": false
   },
   "icys-better-horses:hell_on_hooves": {
     "criteria": {
@@ -20835,9 +21255,27 @@
     },
     "done": true
   },
+  "mcwholidays:recipes/cornered_cobweb": {
+    "criteria": {
+      "has_planks": "2026-12-10 17:06:44 +0200"
+    },
+    "done": true
+  },
   "spelunkery:recipes/charcoal": {
     "criteria": {
       "has_item": "2026-12-10 16:55:25 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/polished_sapphire_schist_stairs_from_stone_stonecutting": {
+    "criteria": {
+      "has_sapphire_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/calcite_pillar_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
     },
     "done": true
   },
@@ -20853,9 +21291,135 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/chiseled_nether_bricks": {
+    "criteria": {
+      "has_nether_brick_slab": "2026-12-10 17:06:44 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/ruby_schist_slab_from_stone": {
+    "criteria": {
+      "has_ruby_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "hexalia:recipes/ritual_table/nautilite_from_ritual_table": {
+    "criteria": {
+      "has_kelp": "2026-12-10 17:08:49 +0200"
+    },
+    "done": false
+  },
+  "create:recipes/building_blocks/cut_veridium_bricks_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/dried_kelp_from_smelting": {
+    "criteria": {
+      "has_kelp": "2026-12-10 17:08:49 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/dried_kelp_from_campfire_cooking": {
+    "criteria": {
+      "has_kelp": "2026-12-10 17:08:49 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_calcite_slab_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/polished_ruby_stone_from_stone": {
+    "criteria": {
+      "has_ruby_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "master_cutter:recipes/stone/nether_bricks": {
+    "criteria": {
+      "requirement": "2026-12-10 17:05:19 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/ruby_schist_stairs_from_stone": {
+    "criteria": {
+      "has_ruby_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_wood": {
+    "criteria": {
+      "has_log": "2026-12-10 17:07:52 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/white_dye_from_bwg_2_dye_tag": {
+    "criteria": {
+      "has_2_dye_tag": "2026-12-10 17:07:27 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/brown_shipping_container_from_dyeing_vaults": {
     "criteria": {
       "has_item": "2026-12-10 16:49:27 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/building_blocks/verdant_bricks": {
+    "criteria": {
+      "has_item": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_calcite_slab_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "mcwholidays:recipes/half_cobweb": {
+    "criteria": {
+      "has_planks": "2026-12-10 17:06:44 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_calcite_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato_from_smoking": {
+    "criteria": {
+      "has_potato": "2026-12-10 17:07:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_calcite_stairs_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_calcite_brick_wall_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/layered_veridium_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/sapphire_schist_slab_from_stonecutting": {
+    "criteria": {
+      "has_sapphire_stone": "2026-12-10 17:04:55 +0200"
     },
     "done": true
   },
@@ -20871,9 +21435,45 @@
     },
     "done": true
   },
+  "cozystudioscore:recipes/food/peaceful_mob_drops/cod": {
+    "criteria": {
+      "has_kelp": "2026-12-10 17:08:49 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/ruby_schist_stairs_from_stonecutting": {
+    "criteria": {
+      "has_ruby_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
   "friendsandfoes:adventure/activate_zombie_horse_trap": {
     "criteria": {
       "friendsandfoes:activate_zombie_horse_trap": "2026-12-10 16:22:29 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_calcite_bricks_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_veridium_stairs_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_veridium_brick_stairs_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "twigs:recipes/calcite/calcite_wall": {
+    "criteria": {
+      "has_item": "2026-12-10 17:05:46 +0200"
     },
     "done": true
   },
@@ -20883,15 +21483,105 @@
     },
     "done": true
   },
+  "mcwholidays:recipes/spooky_cobweb": {
+    "criteria": {
+      "has_planks": "2026-12-10 17:06:44 +0200"
+    },
+    "done": true
+  },
+  "twigs:recipes/calcite/calcite_slab_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "master_cutter:recipes/wood/spruce": {
+    "criteria": {
+      "requirement": "2026-12-10 17:07:52 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/polished_sapphire_schist_slab_from_stone_stonecutting": {
+    "criteria": {
+      "has_sapphire_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "hearth_and_home:recipes/polished_calcite": {
+    "criteria": {
+      "has_item": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/nether_brick_wall": {
+    "criteria": {
+      "has_nether_bricks": "2026-12-10 17:05:19 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/veridium_pillar_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_veridium_wall_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/controller_rail": {
+    "criteria": {
+      "has_item": "2026-12-10 17:05:17 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/veridium_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_veridium_bricks_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_veridium_brick_stairs_from_stone_types_veridium_stonecutting": {
+    "criteria": {
+      "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_calcite_brick_slab_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/white_shipping_container_from_dyeing_vaults": {
     "criteria": {
       "has_item": "2026-12-10 16:49:27 +0200"
     },
     "done": true
   },
+  "minecraft:recipes/food/baked_potato": {
+    "criteria": {
+      "has_potato": "2026-12-10 17:07:47 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/gray_shipping_container_from_dyeing_vaults": {
     "criteria": {
       "has_item": "2026-12-10 16:49:27 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/nether_brick_slab": {
+    "criteria": {
+      "has_nether_bricks": "2026-12-10 17:05:19 +0200"
     },
     "done": true
   },
@@ -20904,6 +21594,36 @@
   "createdeco:recipes/decorations/black_shipping_container_from_dyeing_vaults": {
     "criteria": {
       "has_item": "2026-12-10 16:49:27 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_calcite_wall_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "spelunkery:recipes/glowstick": {
+    "criteria": {
+      "has_item": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "mythicupgrades:recipes/building_blocks/polished_sapphire_stone_from_stonecutting": {
+    "criteria": {
+      "has_sapphire_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/calcite_corner_trim": {
+    "criteria": {
+      "has_calcite_corner_trim": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "twigs:recipes/calcite/calcite_stairs_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:05:46 +0200"
     },
     "done": true
   },
