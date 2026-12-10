@@ -20657,79 +20657,85 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
+      "log_spam_fixer": "2026-12-10 17:22:54 +0200"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
+      "log_spam_fixer": "2026-12-10 17:22:54 +0200"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
+      "log_spam_fixer": "2026-12-10 17:22:54 +0200"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
+      "log_spam_fixer": "2026-12-10 17:22:54 +0200"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
+      "log_spam_fixer": "2026-12-10 17:22:54 +0200"
     },
     "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
+      "log_spam_fixer": "2026-12-10 17:22:54 +0200"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
+      "log_spam_fixer": "2026-12-10 17:22:54 +0200"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
+      "log_spam_fixer": "2026-12-10 17:22:54 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
+      "log_spam_fixer": "2026-12-10 17:22:54 +0200"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
+      "log_spam_fixer": "2026-12-10 17:22:54 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
+      "log_spam_fixer": "2026-12-10 17:22:54 +0200"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-10 17:12:54 +0200"
+      "log_spam_fixer": "2026-12-10 17:22:54 +0200"
     },
     "done": false
   },
   "farmersdelight:recipes/cooking/mushroom_rice": {
     "criteria": {
       "has_any_ingredient": "2026-12-10 16:56:36 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/elevator_pulley": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
     },
     "done": true
   },
@@ -20751,6 +20757,12 @@
     },
     "done": true
   },
+  "createdeco:recipes/decorations/brass_catwalk_stairs_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
+  },
   "spelunkery:spelunkery/glowstick": {
     "criteria": {
       "item": "2026-12-10 17:04:55 +0200"
@@ -20760,6 +20772,12 @@
   "create:recipes/building_blocks/cut_veridium_brick_wall_from_stone_types_veridium_stonecutting": {
     "criteria": {
       "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/logistics/brass_tunnel": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
     },
     "done": true
   },
@@ -20781,6 +20799,12 @@
     },
     "done": true
   },
+  "create:brass": {
+    "criteria": {
+      "0": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/polished_cut_veridium_stairs_from_stone_types_veridium_stonecutting": {
     "criteria": {
       "has_stone_types_veridium": "2026-12-10 17:05:47 +0200"
@@ -20796,6 +20820,12 @@
   "farm_and_charm:recipes/potato_bag": {
     "criteria": {
       "has_potato": "2026-12-10 17:07:47 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_bars_overlay_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
     },
     "done": true
   },
@@ -20820,6 +20850,12 @@
   "twigs:recipes/calcite/calcite_slab": {
     "criteria": {
       "has_item": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_bars_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
     },
     "done": true
   },
@@ -20862,6 +20898,24 @@
   "mcwholidays:recipes/outlined_cobweb": {
     "criteria": {
       "has_planks": "2026-12-10 17:06:44 +0200"
+    },
+    "done": true
+  },
+  "create:rose_quartz": {
+    "criteria": {
+      "0": "2026-12-10 17:20:36 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/brass_hand": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/spruce_shelf": {
+    "criteria": {
+      "has_stripped_spruce_log": "2026-12-10 17:22:56 +0200"
     },
     "done": true
   },
@@ -20913,6 +20967,12 @@
     },
     "done": true
   },
+  "create:recipes/misc/crafting/logistics/redstone_contact": {
+    "criteria": {
+      "has_item": "2026-12-10 17:23:05 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/small_calcite_bricks_from_stone_types_calcite_stonecutting": {
     "criteria": {
       "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
@@ -20946,6 +21006,12 @@
   "minecraft:recipes/food/mushroom_stew": {
     "criteria": {
       "has_red_mushroom": "2026-12-10 16:56:36 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_catwalk_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
     },
     "done": true
   },
@@ -21003,6 +21069,18 @@
     },
     "done": true
   },
+  "create:recipes/misc/crafting/kinetics/mechanical_arm": {
+    "criteria": {
+      "has_item": "2026-12-10 17:23:05 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_rose_quartz_tiles_from_polished_rose_quartz_stonecutting": {
+    "criteria": {
+      "has_polished_rose_quartz": "2026-12-10 17:20:36 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/magenta_shipping_container_from_dyeing_vaults": {
     "criteria": {
       "has_item": "2026-12-10 16:49:27 +0200"
@@ -21051,6 +21129,12 @@
     },
     "done": true
   },
+  "create:recipes/decorations/brass_bars_from_brass_ingots_stonecutting": {
+    "criteria": {
+      "has_brass_ingots": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/layered_calcite_from_stone_types_calcite_stonecutting": {
     "criteria": {
       "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
@@ -21087,6 +21171,12 @@
     },
     "done": true
   },
+  "createdeco:recipes/decorations/brass_support": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
+  },
   "mythicupgrades:recipes/building_blocks/polished_ruby_schist_slab_from_stone_stonecutting": {
     "criteria": {
       "has_ruby_stone": "2026-12-10 17:04:55 +0200"
@@ -21096,6 +21186,12 @@
   "create:recipes/building_blocks/polished_cut_calcite_from_stone_types_calcite_stonecutting": {
     "criteria": {
       "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/mechanical_crafter": {
+    "criteria": {
+      "has_item": "2026-12-10 17:23:05 +0200"
     },
     "done": true
   },
@@ -21153,6 +21249,12 @@
     },
     "done": true
   },
+  "createdeco:recipes/decorations/brass_support_wedge_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
+  },
   "explorerscompass:explorers_compass_cobweb": {
     "criteria": {
       "has_cobweb": "2026-12-10 17:06:44 +0200"
@@ -21165,6 +21267,18 @@
     },
     "done": true
   },
+  "create:recipes/misc/crafting/logistics/stockpile_switch": {
+    "criteria": {
+      "has_item": "2026-12-10 17:23:05 +0200"
+    },
+    "done": true
+  },
+  "spelunkery:recipes/shard": {
+    "criteria": {
+      "has_item": "2026-12-10 17:16:04 +0200"
+    },
+    "done": true
+  },
   "createdeco:recipes/decorations/green_shipping_container_from_dyeing_vaults": {
     "criteria": {
       "has_item": "2026-12-10 16:49:27 +0200"
@@ -21174,6 +21288,12 @@
   "minecraft:recipes/building_blocks/spruce_planks": {
     "criteria": {
       "has_logs": "2026-12-10 17:07:52 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/sequenced_gearshift": {
+    "criteria": {
+      "has_item": "2026-12-10 17:23:05 +0200"
     },
     "done": true
   },
@@ -21198,6 +21318,18 @@
   "create:recipes/building_blocks/cut_calcite_brick_stairs_from_stone_types_calcite_stonecutting": {
     "criteria": {
       "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/flywheel": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/rose_quartz_tiles_from_polished_rose_quartz_stonecutting": {
+    "criteria": {
+      "has_polished_rose_quartz": "2026-12-10 17:20:36 +0200"
     },
     "done": true
   },
@@ -21231,9 +21363,27 @@
     },
     "done": true
   },
+  "create:recipes/misc/crafting/kinetics/placard": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_bars": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/small_calcite_brick_stairs_from_stone_types_calcite_stonecutting": {
     "criteria": {
       "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/logistics/brass_funnel": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
     },
     "done": true
   },
@@ -21242,6 +21392,30 @@
       "beachparty:overgrown_disc": "2026-12-10 17:06:44 +0200"
     },
     "done": false
+  },
+  "create:recipes/misc/crafting/logistics/content_observer": {
+    "criteria": {
+      "has_item": "2026-12-10 17:23:05 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stripped_spruce_wood": {
+    "criteria": {
+      "has_log": "2026-12-10 17:22:56 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/logistics/display_link": {
+    "criteria": {
+      "has_item": "2026-12-10 17:23:05 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_catwalk_railing_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
   },
   "icys-better-horses:hell_on_hooves": {
     "criteria": {
@@ -21303,6 +21477,12 @@
     },
     "done": true
   },
+  "create:recipes/misc/crafting/materials/electron_tube": {
+    "criteria": {
+      "has_item": "2026-12-10 17:15:56 +0200"
+    },
+    "done": true
+  },
   "hexalia:recipes/ritual_table/nautilite_from_ritual_table": {
     "criteria": {
       "has_kelp": "2026-12-10 17:08:49 +0200"
@@ -21336,6 +21516,12 @@
   "mythicupgrades:recipes/building_blocks/polished_ruby_stone_from_stone": {
     "criteria": {
       "has_ruby_stone": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/decorations/brass_table_cloth_from_brass_ingots_stonecutting": {
+    "criteria": {
+      "has_brass_ingots": "2026-12-10 17:22:26 +0200"
     },
     "done": true
   },
@@ -21375,6 +21561,12 @@
     },
     "done": true
   },
+  "createdeco:recipes/decorations/brass_facade_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/polished_cut_calcite_slab_from_stone_types_calcite_stonecutting": {
     "criteria": {
       "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
@@ -21405,9 +21597,21 @@
     },
     "done": true
   },
+  "create:recipes/misc/crafting/kinetics/clockwork_bearing": {
+    "criteria": {
+      "has_item": "2026-12-10 17:23:05 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/cut_calcite_brick_wall_from_stone_types_calcite_stonecutting": {
     "criteria": {
       "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/curiosities/peculiar_bell": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
     },
     "done": true
   },
@@ -21435,6 +21639,12 @@
     },
     "done": true
   },
+  "create:recipes/misc/crafting/kinetics/rotation_speed_controller": {
+    "criteria": {
+      "has_item": "2026-12-10 17:23:05 +0200"
+    },
+    "done": true
+  },
   "cozystudioscore:recipes/food/peaceful_mob_drops/cod": {
     "criteria": {
       "has_kelp": "2026-12-10 17:08:49 +0200"
@@ -21450,6 +21660,18 @@
   "friendsandfoes:adventure/activate_zombie_horse_trap": {
     "criteria": {
       "friendsandfoes:activate_zombie_horse_trap": "2026-12-10 16:22:29 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_door": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/spruce_hanging_sign": {
+    "criteria": {
+      "has_stripped_logs": "2026-12-10 17:22:56 +0200"
     },
     "done": true
   },
@@ -21471,6 +21693,12 @@
     },
     "done": true
   },
+  "createdeco:recipes/decorations/brass_mesh_fence_from_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
+  },
   "twigs:recipes/calcite/calcite_wall": {
     "criteria": {
       "has_item": "2026-12-10 17:05:46 +0200"
@@ -21483,9 +21711,21 @@
     },
     "done": true
   },
+  "create:recipes/misc/crafting/kinetics/attribute_filter": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
+  },
   "mcwholidays:recipes/spooky_cobweb": {
     "criteria": {
       "has_planks": "2026-12-10 17:06:44 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/materials/brass_block_from_compacting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
     },
     "done": true
   },
@@ -21579,9 +21819,21 @@
     },
     "done": true
   },
+  "create:brass_casing": {
+    "criteria": {
+      "0": "2026-12-10 17:23:01 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/nether_brick_slab": {
     "criteria": {
       "has_nether_bricks": "2026-12-10 17:05:19 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/decorations/brass_scaffolding_from_brass_ingots_stonecutting": {
+    "criteria": {
+      "has_brass_ingots": "2026-12-10 17:22:26 +0200"
     },
     "done": true
   },
@@ -21597,15 +21849,39 @@
     },
     "done": true
   },
+  "create:recipes/misc/crafting/kinetics/brass_door": {
+    "criteria": {
+      "has_item": "2026-12-10 17:23:05 +0200"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/polished_cut_calcite_wall_from_stone_types_calcite_stonecutting": {
     "criteria": {
       "has_stone_types_calcite": "2026-12-10 17:05:46 +0200"
     },
     "done": true
   },
+  "create:recipes/misc/crafting/materials/brass_nugget_from_decompacting": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/rose_quartz_block_from_rose_quartz_stonecutting": {
+    "criteria": {
+      "has_rose_quartz": "2026-12-10 17:15:56 +0200"
+    },
+    "done": true
+  },
   "spelunkery:recipes/glowstick": {
     "criteria": {
       "has_item": "2026-12-10 17:04:55 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/decorations/brass_ladder_from_brass_ingots_stonecutting": {
+    "criteria": {
+      "has_brass_ingots": "2026-12-10 17:22:26 +0200"
     },
     "done": true
   },
@@ -21624,6 +21900,18 @@
   "twigs:recipes/calcite/calcite_stairs_stonecutting": {
     "criteria": {
       "has_item": "2026-12-10 17:05:46 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/nixie_tube": {
+    "criteria": {
+      "has_item": "2026-12-10 17:23:05 +0200"
+    },
+    "done": true
+  },
+  "createdeco:recipes/decorations/brass_trapdoor": {
+    "criteria": {
+      "has_item": "2026-12-10 17:22:26 +0200"
     },
     "done": true
   },
