@@ -3,7 +3,7 @@
 	fly: false
 	god: false
 	nick: ""
-	last_seen: { dim: "minecraft:overworld", x: -292, y: 68, z: 855, time: 1796893385187L, xRot: 24.749588f, yRot: -17.26587f }
+	last_seen: { dim: "minecraft:overworld", x: -276, y: 64, z: 417, time: 1796894697578L, xRot: 10.949999f, yRot: -51.750008f }
 	recording: "none"
 	teleport_history: [
 		{ dim: "minecraft:overworld", x: -538, y: -50, z: 1064, time: 1796735912735L }
@@ -15,6 +15,7 @@
 		{ dim: "minecraft:overworld", x: -224, y: -24, z: 837, time: 1796888863066L }
 		{ dim: "minecraft:overworld", x: -245, y: -60, z: 844, time: 1796890115991L }
 		{ dim: "minecraft:overworld", x: -219, y: -52, z: 847, time: 1796890758545L }
+		{ dim: "minecraft:overworld", x: -101, y: 33, z: 640, time: 1796894688426L }
 	]
 	homes: { }
 	kit_use_times: { }
