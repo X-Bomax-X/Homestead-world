@@ -7,7 +7,7 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:57:14 +0300"
     },
     "done": false
   },
@@ -44,6 +44,12 @@
   "supplementaries:recipes/flags/flag_magenta": {
     "criteria": {
       "has_stick": "2026-12-11 23:01:49 +0300"
+    },
+    "done": true
+  },
+  "constructionwand:recipes/tools/stone_wand": {
+    "criteria": {
+      "has_item": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -126,6 +132,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/granite_wall_from_granite_stonecutting": {
+    "criteria": {
+      "has_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
   "tokimistoolshed:recipes/tools/netherite_excavator": {
     "criteria": {
       "has_netherite": "2026-12-11 22:58:31 +0300",
@@ -176,6 +188,12 @@
     },
     "done": true
   },
+  "twigs:recipes/cobblestone_bricks/cobblestone_brick_stairs_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "regions_unexplored:recipes/building_blocks/cyan_painted_planks": {
     "criteria": {
       "has_planks": "2026-12-11 23:01:44 +0300"
@@ -203,6 +221,12 @@
   "vc_gliders:recipes/transportation/paraglider_gold": {
     "criteria": {
       "has_crafting_table": "2026-12-11 23:08:35 +0300"
+    },
+    "done": true
+  },
+  "master_cutter:recipes/stone/cobblestone": {
+    "criteria": {
+      "requirement": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -272,6 +296,12 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/granite_corner_trim": {
+    "criteria": {
+      "has_granite_corner_trim": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
   "tokimistoolshed:recipes/tools/iron_excavator": {
     "criteria": {
       "has_stick": "2026-12-11 22:58:31 +0300",
@@ -309,6 +339,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/cobblestone_slab": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "tokimistoolshed:recipes/smelting/golden_scythe_smelting": {
     "criteria": {
       "has_golden_scythe": "2026-12-11 22:58:31 +0300"
@@ -341,7 +377,7 @@
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:57:14 +0300"
     },
     "done": false
   },
@@ -363,6 +399,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/cobblestone_stairs": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "cozystudioscore:recipes/deepslate_stonecutting/cobbled_deepslate_wall_from_deepslate_stonecutting": {
     "criteria": {
       "has_ingredient": "2026-12-11 22:58:31 +0300"
@@ -372,6 +414,12 @@
   "meadow:recipes/umbra_bed": {
     "criteria": {
       "has_oak_planks": "2026-12-11 23:08:32 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_granite_stairs_from_granite_stonecutting": {
+    "criteria": {
+      "has_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -462,9 +510,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/combat/stone_sword": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "spuds_shops:recipes/building_blocks/shop_oak_pink": {
     "criteria": {
       "has_oak_planks": "2026-12-11 23:08:32 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobblestone_wall": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -474,9 +534,21 @@
     },
     "done": true
   },
+  "candlelight:recipes/granite_kitchen_sink": {
+    "criteria": {
+      "has_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
   "tokimistoolshed:recipes/smelting/copper_hammer_smelting": {
     "criteria": {
       "has_copper_hammer": "2026-12-11 22:58:31 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_axe": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -518,7 +590,7 @@
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:57:14 +0300"
     },
     "done": false
   },
@@ -531,6 +603,18 @@
   "natures_spirit:recipes/transportation/saxaul_boat": {
     "criteria": {
       "in_water": "2026-12-11 23:00:46 +0300"
+    },
+    "done": true
+  },
+  "candlelight:recipes/cobblestone_stove": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/gravel_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -597,6 +681,12 @@
   "vc_gliders:recipes/misc/reinforced_paper_gold": {
     "criteria": {
       "has_crafting_table": "2026-12-11 23:08:35 +0300"
+    },
+    "done": true
+  },
+  "twigs:recipes/cobblestone_bricks/cobblestone_bricks_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -676,7 +766,7 @@
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:57:14 +0300"
     },
     "done": false
   },
@@ -689,6 +779,12 @@
   "vinery:recipes/dark_cherry_fence_gate": {
     "criteria": {
       "has_stick": "2026-12-11 23:01:49 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_granite_brick_slab_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -713,6 +809,12 @@
   "biomeswevegone:recipes/transportation/green_enchanted_boat": {
     "criteria": {
       "in_water": "2026-12-11 23:00:46 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_granite": {
+    "criteria": {
+      "has_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -831,6 +933,12 @@
     },
     "done": true
   },
+  "candlelight:recipes/cobblestone_counter": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "toms_storage:unlock_glowstone": {
     "criteria": {
       "inv_changed-glowstone": "2026-12-11 22:58:31 +0300"
@@ -852,6 +960,12 @@
   "tokimistoolshed:recipes/tools/obsidian_excavator": {
     "criteria": {
       "has_obsidian_ingot": "2026-12-11 22:58:31 +0300"
+    },
+    "done": true
+  },
+  "twigs:recipes/cobblestone_bricks/cobblestone_brick_wall_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -885,6 +999,18 @@
     },
     "done": true
   },
+  "minecraft:story/mine_stone": {
+    "criteria": {
+      "get_stone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/furnace": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "handcrafted:recipes/misc/oak_fancy_bed": {
     "criteria": {
       "has_oak_fancy_bed": "2026-12-11 23:08:32 +0300"
@@ -903,10 +1029,16 @@
     },
     "done": true
   },
+  "biomeswevegone:recipes/building_blocks/rocky_stone": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "requirement": "2026-12-11 23:47:43 +0300",
-      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
+      "requirement": "2026-12-11 23:57:15 +0300",
+      "log_spam_fixer": "2026-12-11 23:57:14 +0300"
     },
     "done": true
   },
@@ -1038,6 +1170,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/granite_stairs_from_granite_stonecutting": {
+    "criteria": {
+      "has_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
   "natures_spirit:recipes/transportation/joshua_boat": {
     "criteria": {
       "in_water": "2026-12-11 23:00:46 +0300"
@@ -1107,6 +1245,18 @@
   "spelunkery:recipes/stick": {
     "criteria": {
       "has_item": "2026-12-11 23:01:49 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/granite_pillar_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_granite_wall_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -1206,6 +1356,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/tools/stone_shovel": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "spuds_shops:recipes/building_blocks/shop_oak_black": {
     "criteria": {
       "has_oak_planks": "2026-12-11 23:08:32 +0300"
@@ -1221,6 +1377,12 @@
   "biomeswevegone:recipes/decorations/ironwood_crafting_table": {
     "criteria": {
       "has_ironwood_planks": "2026-12-11 23:01:44 +0300"
+    },
+    "done": true
+  },
+  "candlelight:recipes/granite_counter": {
+    "criteria": {
+      "has_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -1272,6 +1434,12 @@
     },
     "done": true
   },
+  "create:recipes/building_blocks/cut_granite_brick_wall_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
   "tokimistoolshed:recipes/tools/stone_scythe": {
     "criteria": {
       "has_stick": "2026-12-11 22:58:31 +0300"
@@ -1287,6 +1455,12 @@
   "mcaccel:recipes/decorations/jack_o_lantern_shout": {
     "criteria": {
       "has_carved_pumpkin_shout": "2026-12-11 23:30:15 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_granite_stairs_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -1347,6 +1521,12 @@
   "vinery:recipes/grapevine_lattice": {
     "criteria": {
       "has_stick": "2026-12-11 23:01:49 +0300"
+    },
+    "done": true
+  },
+  "sootychimneys:recipes/decorations/cobblestone_chimney": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -1486,6 +1666,18 @@
   "bakery:recipes/tray": {
     "criteria": {
       "has_oak_planks": "2026-12-11 23:08:32 +0300"
+    },
+    "done": true
+  },
+  "tokimistoolshed:recipes/misc/stone_scythe": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
+  "tokimistoolshed:recipes/misc/stone_excavator": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -1700,6 +1892,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/cobblestone_stairs_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "farmersdelight:recipes/decorations/cutting_board": {
     "criteria": {
       "has_stick": "2026-12-11 23:01:49 +0300"
@@ -1721,6 +1919,12 @@
   "vc_gliders:recipes/misc/reinforced_paper_netherite": {
     "criteria": {
       "has_crafting_table": "2026-12-11 23:08:35 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/stone_hoe": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -1808,6 +2012,12 @@
     },
     "done": true
   },
+  "create:recipes/building_blocks/granite_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
   "deeperdarker:recipes/transportation/echo_boat": {
     "criteria": {
       "in_water": "2026-12-11 23:00:46 +0300"
@@ -1817,6 +2027,12 @@
   "mcaccel:recipes/decorations/jack_o_lantern_smile": {
     "criteria": {
       "has_carved_pumpkin_smile": "2026-12-11 23:30:15 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_granite_brick_slab_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -1848,6 +2064,12 @@
   "minecraft:recipes/tools/wooden_axe": {
     "criteria": {
       "has_stick": "2026-12-11 23:01:49 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/granite_slab_from_granite_stonecutting": {
+    "criteria": {
+      "has_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -1917,6 +2139,12 @@
     },
     "done": true
   },
+  "create:recipes/building_blocks/small_granite_brick_stairs_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
   "tokimistoolshed:recipes/tools/netherite_lumber_axe": {
     "criteria": {
       "has_diamond_lumber_axe": "2026-12-11 22:58:31 +0300",
@@ -1948,15 +2176,33 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/granite_slab": {
+    "criteria": {
+      "has_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
   "toms_storage:unlock_chest": {
     "criteria": {
       "inv_changed-chest": "2026-12-11 22:58:31 +0300"
     },
     "done": true
   },
+  "create:recipes/building_blocks/cut_granite_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
+  "tokimistoolshed:recipes/misc/stone_hammer": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:57:14 +0300"
     },
     "done": false
   },
@@ -1972,9 +2218,27 @@
     },
     "done": true
   },
+  "create:recipes/building_blocks/cut_granite_brick_stairs_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
   "spuds_shops:recipes/building_blocks/shop_oak_light_gray": {
     "criteria": {
       "has_oak_planks": "2026-12-11 23:08:32 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_granite_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/granite_pillar_trim": {
+    "criteria": {
+      "has_granite_pillar_trim": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -2004,7 +2268,7 @@
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:57:14 +0300"
     },
     "done": false
   },
@@ -2076,13 +2340,19 @@
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:57:14 +0300"
     },
     "done": false
   },
   "cozystudioscore:recipes/red_concrete_powder": {
     "criteria": {
       "has_concrete": "2026-12-11 22:58:31 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/cobblestone_wall_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -2119,6 +2389,12 @@
   "regions_unexplored:recipes/building_blocks/red_painted_planks": {
     "criteria": {
       "has_planks": "2026-12-11 23:01:44 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/lever": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -2207,6 +2483,12 @@
     },
     "done": true
   },
+  "cozystudioscore:recipes/kiln/stone": {
+    "criteria": {
+      "has_ingredient": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/composter": {
     "criteria": {
       "has_wood_slab": "2026-12-11 23:08:41 +0300"
@@ -2225,6 +2507,12 @@
     },
     "done": true
   },
+  "supplementaries:recipes/checker": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "regions_unexplored:recipes/building_blocks/light_gray_painted_planks": {
     "criteria": {
       "has_planks": "2026-12-11 23:01:44 +0300"
@@ -2240,6 +2528,12 @@
   "candlelight:recipes/oak_chair": {
     "criteria": {
       "has_oak_planks": "2026-12-11 23:08:32 +0300"
+    },
+    "done": true
+  },
+  "twigs:recipes/cobblestone_bricks/cobblestone_brick_slab_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -2273,6 +2567,12 @@
     },
     "done": true
   },
+  "twigs:recipes/cobblestone_bricks/cobblestone_bricks": {
+    "criteria": {
+      "has_item": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "tokimistoolshed:recipes/tools/iron_scythe": {
     "criteria": {
       "has_stick": "2026-12-11 22:58:31 +0300",
@@ -2283,6 +2583,12 @@
   "vinery:recipes/dark_cherry_fence": {
     "criteria": {
       "has_stick": "2026-12-11 23:01:49 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_granite_slab_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -2300,7 +2606,7 @@
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:57:14 +0300"
     },
     "done": false
   },
@@ -2318,7 +2624,7 @@
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:57:14 +0300"
     },
     "done": false
   },
@@ -2395,6 +2701,12 @@
     },
     "done": true
   },
+  "create:recipes/building_blocks/cut_granite_wall_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
   "tokimistoolshed:recipes/tools/wooden_lumber_axe": {
     "criteria": {
       "has_stick": "2026-12-11 22:58:31 +0300"
@@ -2462,6 +2774,12 @@
     },
     "done": true
   },
+  "candlelight:recipes/granite_stove": {
+    "criteria": {
+      "has_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
   "supplementaries:recipes/flags/flag_red": {
     "criteria": {
       "has_stick": "2026-12-11 23:01:49 +0300"
@@ -2483,6 +2801,12 @@
   "tokimistoolshed:recipes/misc/wooden_hammer": {
     "criteria": {
       "has_planks": "2026-12-11 23:01:44 +0300"
+    },
+    "done": true
+  },
+  "mcwpaths:recipes/cobblestone": {
+    "criteria": {
+      "has_wood": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -2606,6 +2930,12 @@
     },
     "done": true
   },
+  "create:recipes/building_blocks/cut_granite_slab_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
   "clutter:recipes/decorations/stripped_oak_table": {
     "criteria": {
       "has_oak_planks": "2026-12-11 23:08:32 +0300"
@@ -2636,6 +2966,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/cobblestone_slab_from_cobblestone_stonecutting": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "minecraft:adventure/kill_all_mobs": {
     "criteria": {
       "minecraft:spider": "2026-12-11 23:02:57 +0300",
@@ -2643,9 +2979,21 @@
     },
     "done": false
   },
+  "minecraft:recipes/building_blocks/stone": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "biomeswevegone:recipes/decorations/ironwood_hanging_sign": {
     "criteria": {
       "has_stripped_logs": "2026-12-11 23:34:12 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_granite_from_granite_stonecutting": {
+    "criteria": {
+      "has_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -2669,6 +3017,12 @@
     },
     "done": true
   },
+  "hexalia:recipes/tools/athame": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "clutter:recipes/decorations/oak_wall_cupboard": {
     "criteria": {
       "has_oak_planks": "2026-12-11 23:08:32 +0300"
@@ -2684,6 +3038,12 @@
   "tokimistoolshed:recipes/smelting/obsidian_excavator_smelting": {
     "criteria": {
       "has_obsidian_excavator": "2026-12-11 22:58:31 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/granite_stairs": {
+    "criteria": {
+      "has_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -2705,9 +3065,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/tools/stone_pickaxe": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "regions_unexplored:recipes/transportation/larch_boat": {
     "criteria": {
       "in_water": "2026-12-11 23:00:46 +0300"
+    },
+    "done": true
+  },
+  "mcwpaths:recipes/granite": {
+    "criteria": {
+      "has_wood": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -2720,6 +3092,12 @@
   "hearth_and_home:recipes/parquets": {
     "criteria": {
       "has_item": "2026-12-11 23:01:44 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/granite_wall": {
+    "criteria": {
+      "has_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -2750,6 +3128,12 @@
   "natures_spirit:recipes/transportation/willow_boat": {
     "criteria": {
       "in_water": "2026-12-11 23:00:46 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_granite_slab_from_granite_stonecutting": {
+    "criteria": {
+      "has_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -2816,6 +3200,12 @@
   "umbrellas:recipes/tools/pink_umbrella": {
     "criteria": {
       "has_stick": "2026-12-11 23:01:49 +0300"
+    },
+    "done": true
+  },
+  "tokimistoolshed:recipes/misc/stone_lumber_axe": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
     },
     "done": true
   },
@@ -2897,6 +3287,12 @@
     },
     "done": true
   },
+  "master_cutter:recipes/stone/granite": {
+    "criteria": {
+      "requirement": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
   "biomeswevegone:recipes/transportation/ebony_boat": {
     "criteria": {
       "in_water": "2026-12-11 23:00:46 +0300"
@@ -2959,7 +3355,7 @@
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:57:14 +0300"
     },
     "done": false
   },
@@ -2996,6 +3392,12 @@
   "tokimistoolshed:recipes/smelting/golden_lumber_axe_smelting": {
     "criteria": {
       "has_golden_lumber_axe": "2026-12-11 22:58:31 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/layered_granite_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -3059,6 +3461,12 @@
     },
     "done": true
   },
+  "create:recipes/building_blocks/small_granite_brick_wall_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
   "lootr:root": {
     "criteria": {
       "always_true": "2026-12-11 22:58:51 +0300"
@@ -3067,7 +3475,7 @@
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:57:14 +0300"
     },
     "done": false
   },
@@ -3086,6 +3494,12 @@
   "minecraft:husbandry/root": {
     "criteria": {
       "consumed_item": "2026-12-11 23:23:11 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_granite_bricks_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },
@@ -3143,6 +3557,12 @@
     },
     "done": true
   },
+  "candlelight:recipes/cobblestone_kitchen_sink": {
+    "criteria": {
+      "has_cobblestone": "2026-12-11 23:52:47 +0300"
+    },
+    "done": true
+  },
   "regions_unexplored:recipes/transportation/mauve_boat": {
     "criteria": {
       "in_water": "2026-12-11 23:00:46 +0300"
@@ -3194,6 +3614,18 @@
   "biomeswevegone:recipes/decorations/ironwood_fence": {
     "criteria": {
       "has_planks": "2026-12-11 23:01:44 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_granite_stairs_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_granite_bricks_from_stone_types_granite_stonecutting": {
+    "criteria": {
+      "has_stone_types_granite": "2026-12-11 23:53:26 +0300"
     },
     "done": true
   },

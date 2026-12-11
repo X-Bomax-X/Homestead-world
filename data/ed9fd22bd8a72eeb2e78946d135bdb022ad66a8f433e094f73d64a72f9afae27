@@ -8,6 +8,9 @@
 	teleport_history: [
 		{ dim: "minecraft:overworld", x: -110, y: 120, z: 845, time: 1797019368865L }
 		{ dim: "minecraft:overworld", x: -122, y: 64, z: 825, time: 1797020916160L }
+		{ dim: "minecraft:overworld", x: -115, y: 120, z: 853, time: 1797022611471L }
+		{ dim: "minecraft:overworld", x: -112, y: 120, z: 861, time: 1797022629373L }
+		{ dim: "minecraft:overworld", x: -112, y: 121, z: 855, time: 1797022665350L }
 	]
 	homes: { }
 	kit_use_times: { }
