@@ -7,7 +7,7 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:27:14 +0300"
+      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
     },
     "done": false
   },
@@ -23,9 +23,21 @@
     },
     "done": true
   },
+  "mcaccel:recipes/decorations/jack_o_lantern_heart": {
+    "criteria": {
+      "has_carved_pumpkin_heart": "2026-12-11 23:30:15 +0300"
+    },
+    "done": true
+  },
   "cozystudioscore:recipes/yellow_concrete_powder": {
     "criteria": {
       "has_concrete": "2026-12-11 22:58:31 +0300"
+    },
+    "done": true
+  },
+  "regions_unexplored:recipes/building_blocks/deepslate_viridescent_nylium": {
+    "criteria": {
+      "has_mushroom": "2026-12-11 23:30:42 +0300"
     },
     "done": true
   },
@@ -323,7 +335,7 @@
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:27:14 +0300"
+      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
     },
     "done": false
   },
@@ -500,7 +512,7 @@
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:27:14 +0300"
+      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
     },
     "done": false
   },
@@ -525,6 +537,12 @@
   "tokimistoolshed:recipes/smelting/iron_hammer_smelting": {
     "criteria": {
       "has_iron_hammer": "2026-12-11 22:58:31 +0300"
+    },
+    "done": true
+  },
+  "mcaccel:recipes/decorations/jack_o_lantern_check": {
+    "criteria": {
+      "has_carved_pumpkin_check": "2026-12-11 23:30:15 +0300"
     },
     "done": true
   },
@@ -652,7 +670,7 @@
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:27:14 +0300"
+      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
     },
     "done": false
   },
@@ -764,6 +782,12 @@
     },
     "done": true
   },
+  "mcaccel:recipes/decorations/jack_o_lantern_evil": {
+    "criteria": {
+      "has_carved_pumpkin_evil": "2026-12-11 23:30:15 +0300"
+    },
+    "done": true
+  },
   "bakery:recipes/brick_counter": {
     "criteria": {
       "has_oak_planks": "2026-12-11 23:08:32 +0300"
@@ -868,7 +892,7 @@
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:27:14 +0300"
+      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
     },
     "done": false
   },
@@ -1015,6 +1039,12 @@
   "spuds_shops:recipes/building_blocks/shop_oak_orange": {
     "criteria": {
       "has_oak_planks": "2026-12-11 23:08:32 +0300"
+    },
+    "done": true
+  },
+  "mcaccel:recipes/decorations/jack_o_lantern_derp": {
+    "criteria": {
+      "has_carved_pumpkin_derp": "2026-12-11 23:30:15 +0300"
     },
     "done": true
   },
@@ -1174,6 +1204,12 @@
     },
     "done": true
   },
+  "mcaccel:recipes/decorations/jack_o_lantern_x": {
+    "criteria": {
+      "has_carved_pumpkin_x": "2026-12-11 23:30:15 +0300"
+    },
+    "done": true
+  },
   "tokimistoolshed:recipes/tools/wooden_hammer": {
     "criteria": {
       "has_stick": "2026-12-11 22:58:31 +0300"
@@ -1189,6 +1225,12 @@
   "tokimistoolshed:recipes/tools/wooden_scythe": {
     "criteria": {
       "has_stick": "2026-12-11 22:58:31 +0300"
+    },
+    "done": true
+  },
+  "fairylights:recipes/decorations/oil_lantern": {
+    "criteria": {
+      "has_torch": "2026-12-11 23:30:15 +0300"
     },
     "done": true
   },
@@ -1219,6 +1261,12 @@
   "supplementaries:recipes/flower_box": {
     "criteria": {
       "minecraft:wooden_slabs": "2026-12-11 23:08:41 +0300"
+    },
+    "done": true
+  },
+  "mcaccel:recipes/decorations/jack_o_lantern_shout": {
+    "criteria": {
+      "has_carved_pumpkin_shout": "2026-12-11 23:30:15 +0300"
     },
     "done": true
   },
@@ -1333,6 +1381,12 @@
   "handcrafted:recipes/misc/fox_trophy": {
     "criteria": {
       "has_fox_trophy": "2026-12-11 23:01:44 +0300"
+    },
+    "done": true
+  },
+  "twigs:recipes/lamps/lamp": {
+    "criteria": {
+      "has_item": "2026-12-11 23:30:15 +0300"
     },
     "done": true
   },
@@ -1547,6 +1601,12 @@
     },
     "done": true
   },
+  "regions_unexplored:recipes/building_blocks/viridescent_nylium": {
+    "criteria": {
+      "has_mushroom": "2026-12-11 23:30:42 +0300"
+    },
+    "done": true
+  },
   "meadow:recipes/flecked_bed": {
     "criteria": {
       "has_planks": "2026-12-11 23:08:32 +0300"
@@ -1734,6 +1794,12 @@
     },
     "done": true
   },
+  "mcaccel:recipes/decorations/jack_o_lantern_smile": {
+    "criteria": {
+      "has_carved_pumpkin_smile": "2026-12-11 23:30:15 +0300"
+    },
+    "done": true
+  },
   "tokimistoolshed:recipes/tools/golden_lumber_axe": {
     "criteria": {
       "has_stick": "2026-12-11 22:58:31 +0300",
@@ -1870,7 +1936,7 @@
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:27:14 +0300"
+      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
     },
     "done": false
   },
@@ -1918,7 +1984,7 @@
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:27:14 +0300"
+      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
     },
     "done": false
   },
@@ -1970,6 +2036,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/mud_bricks": {
+    "criteria": {
+      "has_packed_mud": "2026-12-11 23:30:15 +0300"
+    },
+    "done": true
+  },
   "biomeswevegone:recipes/transportation/redwood_boat": {
     "criteria": {
       "in_water": "2026-12-11 23:00:46 +0300"
@@ -1984,7 +2056,7 @@
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:27:14 +0300"
+      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
     },
     "done": false
   },
@@ -2139,6 +2211,12 @@
     },
     "done": true
   },
+  "fairylights:recipes/decorations/candle_lantern": {
+    "criteria": {
+      "has_torch": "2026-12-11 23:30:15 +0300"
+    },
+    "done": true
+  },
   "candlelight:recipes/oak_chair": {
     "criteria": {
       "has_oak_planks": "2026-12-11 23:08:32 +0300"
@@ -2202,7 +2280,7 @@
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:27:14 +0300"
+      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
     },
     "done": false
   },
@@ -2220,7 +2298,7 @@
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:27:14 +0300"
+      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
     },
     "done": false
   },
@@ -2540,9 +2618,16 @@
   },
   "minecraft:adventure/kill_all_mobs": {
     "criteria": {
-      "minecraft:spider": "2026-12-11 23:02:57 +0300"
+      "minecraft:spider": "2026-12-11 23:02:57 +0300",
+      "minecraft:creeper": "2026-12-11 23:29:14 +0300"
     },
     "done": false
+  },
+  "biomeswevegone:recipes/decorations/ironwood_hanging_sign": {
+    "criteria": {
+      "has_stripped_logs": "2026-12-11 23:34:12 +0300"
+    },
+    "done": true
   },
   "tokimistoolshed:recipes/tools/diamond_scythe": {
     "criteria": {
@@ -2822,6 +2907,12 @@
     },
     "done": true
   },
+  "spelunkery:recipes/inkcap_mushroom": {
+    "criteria": {
+      "has_item": "2026-12-11 23:30:42 +0300"
+    },
+    "done": true
+  },
   "regions_unexplored:recipes/transportation/blackwood_boat": {
     "criteria": {
       "in_water": "2026-12-11 23:00:46 +0300"
@@ -2848,9 +2939,15 @@
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:27:14 +0300"
+      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
     },
     "done": false
+  },
+  "biomeswevegone:recipes/building_blocks/stripped_ironwood_wood": {
+    "criteria": {
+      "has_log": "2026-12-11 23:34:12 +0300"
+    },
+    "done": true
   },
   "regions_unexplored:recipes/transportation/eucalyptus_boat": {
     "criteria": {
@@ -2900,9 +2997,21 @@
     },
     "done": true
   },
+  "spelunkery:spelunkery/every_fungus": {
+    "criteria": {
+      "inkcap_mushroom": "2026-12-11 23:30:42 +0300"
+    },
+    "done": false
+  },
   "regions_unexplored:recipes/transportation/palm_boat": {
     "criteria": {
       "in_water": "2026-12-11 23:00:46 +0300"
+    },
+    "done": true
+  },
+  "fairylights:recipes/decorations/incandescent_light": {
+    "criteria": {
+      "has_torch": "2026-12-11 23:30:15 +0300"
     },
     "done": true
   },
@@ -2924,6 +3033,12 @@
     },
     "done": true
   },
+  "supplementaries:recipes/sconce": {
+    "criteria": {
+      "has_torch": "2026-12-11 23:30:15 +0300"
+    },
+    "done": true
+  },
   "lootr:root": {
     "criteria": {
       "always_true": "2026-12-11 22:58:51 +0300"
@@ -2932,7 +3047,7 @@
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:27:14 +0300"
+      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
     },
     "done": false
   },
@@ -3032,6 +3147,12 @@
     },
     "done": true
   },
+  "mcaccel:recipes/decorations/jack_o_lantern_herobrine": {
+    "criteria": {
+      "has_carved_pumpkin_herobrine": "2026-12-11 23:30:15 +0300"
+    },
+    "done": true
+  },
   "tokimistoolshed:recipes/smelting/diamond_lumber_axe_smelting": {
     "criteria": {
       "has_diamond_lumber_axe": "2026-12-11 22:58:31 +0300"
@@ -3080,6 +3201,12 @@
     },
     "done": false
   },
+  "mcaccel:recipes/decorations/jack_o_lantern_creeper": {
+    "criteria": {
+      "has_carved_pumpkin_creeper": "2026-12-11 23:30:15 +0300"
+    },
+    "done": true
+  },
   "cozystudioscore:recipes/deepslate_stonecutting/polished_deepslate_from_deepslate_stonecutting": {
     "criteria": {
       "has_ingredient": "2026-12-11 22:58:31 +0300"
@@ -3089,6 +3216,12 @@
   "create:recipes/building_blocks/oak_window": {
     "criteria": {
       "has_ingredient": "2026-12-11 23:08:32 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/white_dye_from_bwg_dye_tag": {
+    "criteria": {
+      "has_dye_tag": "2026-12-11 23:31:33 +0300"
     },
     "done": true
   },
