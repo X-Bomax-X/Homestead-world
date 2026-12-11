@@ -12936,6 +12936,7 @@
     "criteria": {
       "diamond_ore": "2026-12-09 20:42:49 +0200",
       "copper_ore": "2026-12-11 09:53:43 +0200",
+      "coal_ore": "2026-12-11 10:28:28 +0200",
       "deepslate_gold_ore": "2026-12-09 19:12:08 +0200"
     },
     "done": false
@@ -22449,74 +22450,73 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 10:23:39 +0200"
+      "log_spam_fixer": "2026-12-11 10:33:39 +0200"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 10:23:39 +0200"
+      "log_spam_fixer": "2026-12-11 10:33:39 +0200"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 10:23:39 +0200"
+      "log_spam_fixer": "2026-12-11 10:33:39 +0200"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 10:23:39 +0200"
+      "log_spam_fixer": "2026-12-11 10:33:39 +0200"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "requirement": "2026-12-11 10:24:24 +0200",
-      "log_spam_fixer": "2026-12-11 10:23:39 +0200"
+      "log_spam_fixer": "2026-12-11 10:33:39 +0200"
     },
-    "done": true
+    "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 10:23:39 +0200"
+      "log_spam_fixer": "2026-12-11 10:33:39 +0200"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 10:23:39 +0200"
+      "log_spam_fixer": "2026-12-11 10:33:39 +0200"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 10:23:39 +0200"
+      "log_spam_fixer": "2026-12-11 10:33:39 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 10:23:39 +0200"
+      "log_spam_fixer": "2026-12-11 10:33:39 +0200"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 10:23:39 +0200"
+      "log_spam_fixer": "2026-12-11 10:33:39 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 10:23:39 +0200"
+      "log_spam_fixer": "2026-12-11 10:33:39 +0200"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 10:23:39 +0200"
+      "log_spam_fixer": "2026-12-11 10:33:39 +0200"
     },
     "done": false
   },
@@ -22526,9 +22526,51 @@
     },
     "done": true
   },
+  "spelunkery:recipes/coal_ores": {
+    "criteria": {
+      "has_item": "2026-12-11 10:28:28 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/dripstone_pillar_trim": {
+    "criteria": {
+      "has_dripstone_pillar_trim": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_dripstone_wall_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_dripstone_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/copper_ingot_from_smelting_copper_ore": {
     "criteria": {
       "has_copper_ore": "2026-12-11 09:53:43 +0200"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/decorations/pointed_dripstone_from_dripstone_block_stonecutting": {
+    "criteria": {
+      "has_dripstone_block": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_dripstone_brick_slab_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/dripstone_pillar_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
     },
     "done": true
   },
@@ -22544,9 +22586,99 @@
     },
     "done": true
   },
+  "create:recipes/building_blocks/cut_dripstone_slab_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_dripstone_stairs_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_dripstone_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_dripstone_wall_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_dripstone_brick_stairs_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_dripstone_brick_stairs_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_dripstone_bricks_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_dripstone_brick_slab_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/dripstone_block_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/coal_from_blasting_coal_ore": {
+    "criteria": {
+      "has_coal_ore": "2026-12-11 10:28:28 +0200"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/dripstone_corner_trim": {
+    "criteria": {
+      "has_dripstone_corner_trim": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_dripstone_slab_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_dripstone_brick_wall_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_dripstone_bricks_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
   "create:mechanical_press": {
     "criteria": {
       "0": "2026-12-11 10:06:35 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/layered_dripstone_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
     },
     "done": true
   },
@@ -22556,15 +22688,33 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/coal_from_smelting_coal_ore": {
+    "criteria": {
+      "has_coal_ore": "2026-12-11 10:28:28 +0200"
+    },
+    "done": true
+  },
   "railways:recipes/misc/crafting/fuel_tank": {
     "criteria": {
       "has_item": "2026-12-11 10:12:23 +0200"
     },
     "done": true
   },
+  "create:recipes/building_blocks/polished_cut_dripstone_stairs_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
+    },
+    "done": true
+  },
   "spelunkery:recipes/copper_ores": {
     "criteria": {
       "has_item": "2026-12-11 09:53:43 +0200"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_dripstone_brick_wall_from_stone_types_dripstone_stonecutting": {
+    "criteria": {
+      "has_stone_types_dripstone": "2026-12-11 10:26:06 +0200"
     },
     "done": true
   },
