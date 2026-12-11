@@ -7,7 +7,7 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
     },
     "done": false
   },
@@ -218,6 +218,12 @@
     },
     "done": true
   },
+  "farmersdelight:recipes/food/roasted_mutton_chops": {
+    "criteria": {
+      "has_mutton": "2026-12-11 23:41:07 +0300"
+    },
+    "done": true
+  },
   "advancednetherite:recipes/netherite_diamond_block": {
     "criteria": {
       "has_ingredients": "2026-12-11 22:58:31 +0300"
@@ -335,7 +341,7 @@
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
     },
     "done": false
   },
@@ -512,7 +518,7 @@
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
     },
     "done": false
   },
@@ -670,7 +676,7 @@
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
     },
     "done": false
   },
@@ -758,6 +764,12 @@
     },
     "done": true
   },
+  "farmersdelight:recipes/food/mutton_wrap": {
+    "criteria": {
+      "has_mutton": "2026-12-11 23:41:07 +0300"
+    },
+    "done": true
+  },
   "biomeswevegone:biomeswevegone/husbandry/root": {
     "criteria": {
       "consumed_item": "2026-12-11 23:23:11 +0300"
@@ -766,6 +778,7 @@
   },
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
+      "cooked_mutton": "2026-12-11 23:41:11 +0300",
       "apple": "2026-12-11 23:23:11 +0300"
     },
     "done": false
@@ -892,9 +905,10 @@
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
+      "requirement": "2026-12-11 23:47:43 +0300",
+      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
     },
-    "done": false
+    "done": true
   },
   "biomeswevegone:recipes/transportation/pine_boat": {
     "criteria": {
@@ -1123,6 +1137,12 @@
   "cozystudioscore:recipes/deepslate_stonecutting/polished_deepslate_wall_from_deepslate_stonecutting": {
     "criteria": {
       "has_ingredient": "2026-12-11 22:58:31 +0300"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/shepherds_pie_block": {
+    "criteria": {
+      "has_cooked_mutton": "2026-12-11 23:41:07 +0300"
     },
     "done": true
   },
@@ -1936,7 +1956,7 @@
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
     },
     "done": false
   },
@@ -1984,7 +2004,7 @@
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
     },
     "done": false
   },
@@ -2056,7 +2076,7 @@
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
     },
     "done": false
   },
@@ -2280,7 +2300,7 @@
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
     },
     "done": false
   },
@@ -2298,7 +2318,7 @@
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
     },
     "done": false
   },
@@ -2939,7 +2959,7 @@
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
     },
     "done": false
   },
@@ -3047,7 +3067,7 @@
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-11 23:37:15 +0300"
+      "log_spam_fixer": "2026-12-11 23:47:15 +0300"
     },
     "done": false
   },
