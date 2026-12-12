@@ -1,0 +1,15 @@
+{
+  "port": 21312,
+  "maxPlayers": 8,
+  "GameMode": "survival",
+  "motd": "Мир в локальной сети",
+  "AllPlayersCheats": false,
+  "Whitelist": false,
+  "UseUPnP": false,
+  "AllowCommands": false,
+  "OnlineMode": false,
+  "EnableUUIDFixer": false,
+  "ForceOfflinePlayers": [],
+  "PvP": true,
+  "CopyToClipboard": false
+}
