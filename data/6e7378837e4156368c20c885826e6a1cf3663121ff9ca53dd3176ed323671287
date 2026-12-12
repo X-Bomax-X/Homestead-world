@@ -23109,73 +23109,74 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-12 14:56:46 +0200"
+      "log_spam_fixer": "2026-12-12 15:06:48 +0200"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-12 14:56:46 +0200"
+      "log_spam_fixer": "2026-12-12 15:06:48 +0200"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-12 14:56:46 +0200"
+      "log_spam_fixer": "2026-12-12 15:06:48 +0200"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-12 14:56:46 +0200"
+      "log_spam_fixer": "2026-12-12 15:06:48 +0200"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-12 14:56:46 +0200"
+      "requirement": "2026-12-12 15:07:03 +0200",
+      "log_spam_fixer": "2026-12-12 15:06:48 +0200"
     },
-    "done": false
+    "done": true
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-12 14:56:46 +0200"
+      "log_spam_fixer": "2026-12-12 15:06:48 +0200"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-12 14:56:46 +0200"
+      "log_spam_fixer": "2026-12-12 15:06:48 +0200"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-12 14:56:46 +0200"
+      "log_spam_fixer": "2026-12-12 15:06:48 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-12 14:56:46 +0200"
+      "log_spam_fixer": "2026-12-12 15:06:48 +0200"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-12 14:56:46 +0200"
+      "log_spam_fixer": "2026-12-12 15:06:48 +0200"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-12 14:56:46 +0200"
+      "log_spam_fixer": "2026-12-12 15:06:48 +0200"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-12 14:56:46 +0200"
+      "log_spam_fixer": "2026-12-12 15:06:48 +0200"
     },
     "done": false
   },
@@ -23259,7 +23260,9 @@
   },
   "deeperdarker:main/explore_otherside": {
     "criteria": {
-      "blooming_caverns": "2026-12-12 14:53:00 +0200"
+      "overcast_columns": "2026-12-12 15:02:45 +0200",
+      "blooming_caverns": "2026-12-12 14:53:00 +0200",
+      "echoing_forest": "2026-12-12 15:01:40 +0200"
     },
     "done": false
   },
@@ -23319,6 +23322,7 @@
   },
   "deeperdarker:main/kill_all_sculk_mobs": {
     "criteria": {
+      "shattered": "2026-12-12 15:02:53 +0200",
       "sludge": "2026-12-12 14:56:29 +0200"
     },
     "done": false
