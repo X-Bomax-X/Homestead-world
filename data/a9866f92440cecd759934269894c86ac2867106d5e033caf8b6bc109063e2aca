@@ -23706,9 +23706,10 @@
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
+      "requirement": "2026-12-13 17:53:36 +0200",
       "log_spam_fixer": "2026-12-13 17:53:27 +0200"
     },
-    "done": false
+    "done": true
   },
   "incendium:technical/on_kill": {
     "criteria": {
