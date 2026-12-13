@@ -3099,6 +3099,7 @@
       "cooked_mutton": "2026-12-09 10:49:39 +0200",
       "cooked_beef": "2026-12-09 10:49:37 +0200",
       "porkchop": "2026-12-09 10:40:41 +0200",
+      "rotten_flesh": "2026-12-13 14:33:45 +0200",
       "golden_carrot": "2026-12-13 13:37:21 +0200"
     },
     "done": false
@@ -10212,6 +10213,18 @@
   "candlelight:recipes/wine_glass": {
     "criteria": {
       "has_glass_pane": "2026-12-13 13:55:06 +0200"
+    },
+    "done": true
+  },
+  "biomeswevegone:recipes/decorations/ironwood_hanging_sign": {
+    "criteria": {
+      "has_stripped_logs": "2026-12-13 14:32:49 +0200"
+    },
+    "done": true
+  },
+  "biomeswevegone:recipes/building_blocks/stripped_ironwood_wood": {
+    "criteria": {
+      "has_log": "2026-12-13 14:32:49 +0200"
     },
     "done": true
   },
