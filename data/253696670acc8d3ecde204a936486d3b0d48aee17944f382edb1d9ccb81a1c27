@@ -3,7 +3,7 @@
 	fly: false
 	god: false
 	nick: ""
-	last_seen: { dim: "minecraft:overworld", x: -119, y: 117, z: 877, time: 1797184503908L, xRot: 28.779808f, yRot: -65.95624f }
+	last_seen: { dim: "minecraft:overworld", x: -131, y: 117, z: 912, time: 1797186507448L, xRot: 0.04507467f, yRot: 179.69885f }
 	recording: "none"
 	teleport_history: [
 		{ dim: "minecraft:overworld", x: -115, y: 117, z: 846, time: 1797022965712L }
