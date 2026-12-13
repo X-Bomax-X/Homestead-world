@@ -4039,73 +4039,73 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 08:53:03 +0300"
+      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 08:53:03 +0300"
+      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 08:53:03 +0300"
+      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 08:53:03 +0300"
+      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 08:53:03 +0300"
+      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
     },
     "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 08:53:03 +0300"
+      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 08:53:03 +0300"
+      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 08:53:03 +0300"
+      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 08:53:03 +0300"
+      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 08:53:03 +0300"
+      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 08:53:03 +0300"
+      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 08:53:03 +0300"
+      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
     },
     "done": false
   },
@@ -5279,6 +5279,12 @@
     },
     "done": true
   },
+  "cozystudioscore:recipes/misc/peaceful_mob_drops/ink_sac": {
+    "criteria": {
+      "has_coal": "2026-12-13 08:55:18 +0300"
+    },
+    "done": true
+  },
   "minecraft:story/upgrade_tools": {
     "criteria": {
       "stone_pickaxe": "2026-12-13 08:52:55 +0300"
@@ -5294,6 +5300,12 @@
   "mcwpaths:recipes/mud_brick": {
     "criteria": {
       "has_wood": "2026-12-13 08:51:24 +0300"
+    },
+    "done": true
+  },
+  "beachparty:recipes/palm_tall_torch": {
+    "criteria": {
+      "has_coal": "2026-12-13 08:55:18 +0300"
     },
     "done": true
   },
@@ -5321,9 +5333,27 @@
     },
     "done": true
   },
+  "beachparty:recipes/palm_torch": {
+    "criteria": {
+      "has_bamboo": "2026-12-13 08:55:18 +0300"
+    },
+    "done": true
+  },
+  "spelunkery:recipes/coal": {
+    "criteria": {
+      "has_item": "2026-12-13 08:55:18 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/mud_brick_stairs_from_mud_bricks_stonecutting": {
     "criteria": {
       "has_mud_bricks": "2026-12-13 08:51:24 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coal_block": {
+    "criteria": {
+      "has_coal": "2026-12-13 08:55:18 +0300"
     },
     "done": true
   },
