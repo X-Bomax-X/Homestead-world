@@ -4039,73 +4039,73 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
+      "log_spam_fixer": "2026-12-13 09:13:11 +0300"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
+      "log_spam_fixer": "2026-12-13 09:13:11 +0300"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
+      "log_spam_fixer": "2026-12-13 09:13:11 +0300"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
+      "log_spam_fixer": "2026-12-13 09:13:11 +0300"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
+      "log_spam_fixer": "2026-12-13 09:13:11 +0300"
     },
     "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
+      "log_spam_fixer": "2026-12-13 09:13:11 +0300"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
+      "log_spam_fixer": "2026-12-13 09:13:11 +0300"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
+      "log_spam_fixer": "2026-12-13 09:13:11 +0300"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
+      "log_spam_fixer": "2026-12-13 09:13:11 +0300"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
+      "log_spam_fixer": "2026-12-13 09:13:11 +0300"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
+      "log_spam_fixer": "2026-12-13 09:13:11 +0300"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 09:03:07 +0300"
+      "log_spam_fixer": "2026-12-13 09:13:11 +0300"
     },
     "done": false
   },
@@ -5273,9 +5273,57 @@
     },
     "done": true
   },
+  "create:recipes/building_blocks/cut_deepslate_brick_wall_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/deepslate_brick_wall_from_deepslate_bricks_stonecutting": {
+    "criteria": {
+      "has_deepslate_bricks": "2026-12-13 09:11:36 +0300"
+    },
+    "done": true
+  },
+  "master_cutter:recipes/stone/deepslate": {
+    "criteria": {
+      "requirement": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/mud_brick_slab_from_mud_bricks_stonecutting": {
     "criteria": {
       "has_mud_bricks": "2026-12-13 08:51:24 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_deepslate_brick_slab_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "hexalia:recipes/misc/ritual_table": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/cobbled_deepslate_slab_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/polished_deepslate_wall_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_brick_slab_from_deepslate_bricks_stonecutting": {
+    "criteria": {
+      "has_deepslate_bricks": "2026-12-13 09:11:36 +0300"
     },
     "done": true
   },
@@ -5285,15 +5333,69 @@
     },
     "done": true
   },
+  "create:recipes/building_blocks/cut_deepslate_brick_stairs_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
   "minecraft:story/upgrade_tools": {
     "criteria": {
       "stone_pickaxe": "2026-12-13 08:52:55 +0300"
     },
     "done": true
   },
+  "create:recipes/building_blocks/polished_cut_deepslate_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_deepslate_bricks_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
   "master_cutter:recipes/stone/mud_bricks": {
     "criteria": {
       "requirement": "2026-12-13 08:51:24 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_tile_stairs_from_deepslate_bricks_stonecutting": {
+    "criteria": {
+      "has_deepslate_bricks": "2026-12-13 09:11:36 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/deepslate_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/deepslate_tile_wall_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/chiseled_deepslate_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_deepslate_stairs_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/cobbled_deepslate_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
     },
     "done": true
   },
@@ -5309,9 +5411,87 @@
     },
     "done": true
   },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/deepslate_tile_slab_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_deepslate_slab_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/deepslate_tiles_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/mud_brick_wall": {
     "criteria": {
       "has_mud_bricks": "2026-12-13 08:51:24 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/deepslate_bricks_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/deepslate_lamp": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_tiles_from_deepslate_bricks_stonecutting": {
+    "criteria": {
+      "has_deepslate_bricks": "2026-12-13 09:11:36 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/polished_deepslate_slab_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/polished_deepslate_stairs_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_deepslate_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "regions_unexplored:recipes/building_blocks/deepslate_prismoss": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_brick_stairs": {
+    "criteria": {
+      "has_deepslate_bricks": "2026-12-13 09:11:36 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_deepslate_wall_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/deepslate_pillar_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
     },
     "done": true
   },
@@ -5327,15 +5507,135 @@
     },
     "done": true
   },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/deepslate_brick_slab_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "candlelight:recipes/deepslate_kitchen_sink": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/cobbled_deepslate_wall_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "candlelight:recipes/deepslate_counter": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_deepslate_wall_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/deepslate_pillar_trim": {
+    "criteria": {
+      "has_deepslate_pillar_trim": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/mud_brick_slab": {
     "criteria": {
       "has_mud_bricks": "2026-12-13 08:51:24 +0300"
     },
     "done": true
   },
+  "supplementaries:recipes/crystal_display": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "twigs:recipes/columns/deepslate_column": {
+    "criteria": {
+      "has_item": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/layered_deepslate_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/cobbled_deepslate_stairs_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/deepslate_tile_wall_from_deepslate_bricks_stonecutting": {
+    "criteria": {
+      "has_deepslate_bricks": "2026-12-13 09:11:36 +0300"
+    },
+    "done": true
+  },
+  "regions_unexplored:recipes/building_blocks/deepslate_grass_block": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/deepslate_brick_wall": {
+    "criteria": {
+      "has_deepslate_bricks": "2026-12-13 09:11:36 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/deepslate_corner_trim": {
+    "criteria": {
+      "has_deepslate_corner_trim": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_deepslate_bricks_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/deepslate_tile_stairs_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cracked_deepslate_bricks": {
+    "criteria": {
+      "has_deepslate_bricks": "2026-12-13 09:11:36 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/polished_deepslate_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
   "beachparty:recipes/palm_torch": {
     "criteria": {
       "has_bamboo": "2026-12-13 08:55:18 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_deepslate_brick_stairs_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/small_deepslate_brick_wall_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
     },
     "done": true
   },
@@ -5351,6 +5651,24 @@
     },
     "done": true
   },
+  "twigs:recipes/columns/deepslate_column_stonecutting": {
+    "criteria": {
+      "has_item": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_tiles": {
+    "criteria": {
+      "has_deepslate_bricks": "2026-12-13 09:11:36 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_brick_stairs_from_deepslate_bricks_stonecutting": {
+    "criteria": {
+      "has_deepslate_bricks": "2026-12-13 09:11:36 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/coal_block": {
     "criteria": {
       "has_coal": "2026-12-13 08:55:18 +0300"
@@ -5360,6 +5678,54 @@
   "minecraft:recipes/decorations/torch": {
     "criteria": {
       "has_stone_pickaxe": "2026-12-13 08:52:55 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/deepslate_brick_stairs_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_deepslate_stairs_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "candlelight:recipes/deepslate_stove": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_deepslate_brick_slab_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/polished_cut_deepslate_slab_from_stone_types_deepslate_stonecutting": {
+    "criteria": {
+      "has_stone_types_deepslate": "2026-12-13 09:11:46 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_brick_slab": {
+    "criteria": {
+      "has_deepslate_bricks": "2026-12-13 09:11:36 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/deepslate_tile_slab_from_deepslate_bricks_stonecutting": {
+    "criteria": {
+      "has_deepslate_bricks": "2026-12-13 09:11:36 +0300"
+    },
+    "done": true
+  },
+  "cozystudioscore:recipes/building_blocks/deepslate_stonecutting/deepslate_brick_wall_from_deepslate_stonecutting": {
+    "criteria": {
+      "has_deepslate": "2026-12-13 09:11:46 +0300"
     },
     "done": true
   },
