@@ -11691,73 +11691,73 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 12:56:02 +0300"
+      "log_spam_fixer": "2026-12-13 13:06:15 +0300"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 12:56:02 +0300"
+      "log_spam_fixer": "2026-12-13 13:06:15 +0300"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 12:56:02 +0300"
+      "log_spam_fixer": "2026-12-13 13:06:15 +0300"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 12:56:02 +0300"
+      "log_spam_fixer": "2026-12-13 13:06:15 +0300"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 12:56:02 +0300"
+      "log_spam_fixer": "2026-12-13 13:06:15 +0300"
     },
     "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 12:56:02 +0300"
+      "log_spam_fixer": "2026-12-13 13:06:15 +0300"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 12:56:02 +0300"
+      "log_spam_fixer": "2026-12-13 13:06:15 +0300"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 12:56:02 +0300"
+      "log_spam_fixer": "2026-12-13 13:06:15 +0300"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 12:56:02 +0300"
+      "log_spam_fixer": "2026-12-13 13:06:15 +0300"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 12:56:02 +0300"
+      "log_spam_fixer": "2026-12-13 13:06:15 +0300"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 12:56:02 +0300"
+      "log_spam_fixer": "2026-12-13 13:06:15 +0300"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 12:56:02 +0300"
+      "log_spam_fixer": "2026-12-13 13:06:15 +0300"
     },
     "done": false
   },
@@ -11767,9 +11767,27 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/birch_button": {
+    "criteria": {
+      "has_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/mud_brick_slab_from_mud_bricks_stonecutting": {
     "criteria": {
       "has_mud_bricks": "2026-12-13 12:02:55 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/misc/crafting/kinetics/smart_chute": {
+    "criteria": {
+      "has_item": "2026-12-13 12:58:16 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_nightstand": {
+    "criteria": {
+      "has_birch_nightstand": "2026-12-13 12:57:35 +0300"
     },
     "done": true
   },
@@ -11785,9 +11803,27 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/birch_slab": {
+    "criteria": {
+      "has_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "vinery:recipes/birch_wine_rack_small": {
+    "criteria": {
+      "has_birch_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
   "regions_unexplored:recipes/decorations/birch_shrub": {
     "criteria": {
       "has_birch_sapling": "2026-12-13 12:41:27 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_cupboard": {
+    "criteria": {
+      "has_birch_cupboard": "2026-12-13 12:57:35 +0300"
     },
     "done": true
   },
@@ -11803,6 +11839,18 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/birch_counter": {
+    "criteria": {
+      "has_birch_counter": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "candlelight:recipes/birch_table": {
+    "criteria": {
+      "has_birch_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/redstone_lamp": {
     "criteria": {
       "has_glowstone": "2026-12-13 12:20:17 +0300"
@@ -11812,6 +11860,36 @@
   "minecraft:recipes/misc/firework_rocket_simple": {
     "criteria": {
       "has_gunpowder": "2026-12-13 12:31:46 +0300"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/birch_wall_cupboard": {
+    "criteria": {
+      "has_birch_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_desk": {
+    "criteria": {
+      "has_birch_desk": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "vinery:recipes/birch_wine_rack_big": {
+    "criteria": {
+      "has_birch_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_fancy_bed": {
+    "criteria": {
+      "has_birch_fancy_bed": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/birch_chest": {
+    "criteria": {
+      "has_birch_plank": "2026-12-13 12:57:35 +0300"
     },
     "done": true
   },
@@ -11827,9 +11905,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/birch_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
   "master_cutter:recipes/stone/mud_bricks": {
     "criteria": {
       "requirement": "2026-12-13 12:02:55 +0300"
+    },
+    "done": true
+  },
+  "candlelight:recipes/birch_chair": {
+    "criteria": {
+      "has_birch_planks": "2026-12-13 12:57:35 +0300"
     },
     "done": true
   },
@@ -11851,6 +11941,18 @@
     },
     "done": true
   },
+  "candlelight:recipes/birch_shelf": {
+    "criteria": {
+      "has_birch_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "candlelight:recipes/birch_cabinet": {
+    "criteria": {
+      "has_birch_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
   "create:recipes/building_blocks/cut_granite_brick_stairs": {
     "criteria": {
       "has_cut_granite_bricks": "2026-12-13 12:30:17 +0300"
@@ -11860,6 +11962,42 @@
   "mcwpaths:recipes/mud_brick": {
     "criteria": {
       "has_wood": "2026-12-13 12:02:55 +0300"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/stripped_birch_chair": {
+    "criteria": {
+      "has_birch_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/birch_limited_barrel_4": {
+    "criteria": {
+      "has_birch_plank": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/birch_limited_barrel_3": {
+    "criteria": {
+      "has_birch_plank": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/birch_limited_barrel_2": {
+    "criteria": {
+      "has_birch_plank": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/birch_limited_barrel_1": {
+    "criteria": {
+      "has_birch_plank": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "suppsquared:recipes/decorations/item_shelf_birch": {
+    "criteria": {
+      "has_item": "2026-12-13 12:57:35 +0300"
     },
     "done": true
   },
@@ -11875,6 +12013,12 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/birch_pillar_trim": {
+    "criteria": {
+      "has_birch_pillar_trim": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/deepslate_tile_slab_from_deepslate_tiles_stonecutting": {
     "criteria": {
       "has_deepslate_tiles": "2026-12-13 11:40:06 +0300"
@@ -11887,9 +12031,27 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/birch_bench": {
+    "criteria": {
+      "has_birch_bench": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "create:contraption_actors": {
+    "criteria": {
+      "0": "2026-12-13 12:59:11 +0300"
+    },
+    "done": true
+  },
   "spelunkery:recipes/gunpowder": {
     "criteria": {
       "has_item": "2026-12-13 12:31:46 +0300"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/birch_cupboard": {
+    "criteria": {
+      "has_birch_planks": "2026-12-13 12:57:35 +0300"
     },
     "done": true
   },
@@ -11905,6 +12067,24 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/birch_fence": {
+    "criteria": {
+      "has_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_shelf": {
+    "criteria": {
+      "has_birch_shelf": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/birch_sign": {
+    "criteria": {
+      "has_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/mud_brick_stairs": {
     "criteria": {
       "has_mud_bricks": "2026-12-13 12:02:55 +0300"
@@ -11914,6 +12094,18 @@
   "simpleradio:recipes/building_blocks/receiver": {
     "criteria": {
       "has_antenna": "2026-12-13 12:21:08 +0300"
+    },
+    "done": true
+  },
+  "umbrellas:recipes/decorations/birch_umbrella_stand": {
+    "criteria": {
+      "has_birch_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "mcwpaths:recipes/birch": {
+    "criteria": {
+      "has_wood": "2026-12-13 12:57:35 +0300"
     },
     "done": true
   },
@@ -11947,9 +12139,27 @@
     },
     "done": true
   },
+  "handcrafted:recipes/misc/birch_drawer": {
+    "criteria": {
+      "has_birch_drawer": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/deepslate_tile_slab": {
     "criteria": {
       "has_deepslate_tiles": "2026-12-13 11:40:06 +0300"
+    },
+    "done": true
+  },
+  "clutter:recipes/decorations/stripped_birch_table": {
+    "criteria": {
+      "has_birch_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/birch_window": {
+    "criteria": {
+      "has_ingredient": "2026-12-13 12:57:35 +0300"
     },
     "done": true
   },
@@ -11959,9 +12169,39 @@
     },
     "done": true
   },
+  "candlelight:recipes/birch_drawer": {
+    "criteria": {
+      "has_birch_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_door": {
+    "criteria": {
+      "has_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
   "clutter:recipes/decorations/birch_bench": {
     "criteria": {
       "has_birch_log": "2026-12-13 12:41:27 +0300"
+    },
+    "done": true
+  },
+  "create:super_glue": {
+    "criteria": {
+      "0": "2026-12-13 12:59:01 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_table": {
+    "criteria": {
+      "has_birch_table": "2026-12-13 12:57:35 +0300"
     },
     "done": true
   },
@@ -11971,9 +12211,39 @@
     },
     "done": true
   },
+  "supplementaries:recipes/decorations/sign_post_birch": {
+    "criteria": {
+      "has_item": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/birch_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_side_table": {
+    "criteria": {
+      "has_birch_side_table": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_corner_trim": {
+    "criteria": {
+      "has_birch_corner_trim": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
   "cratedelight:recipes/building_blocks/gunpowder_bag": {
     "criteria": {
       "has_gunpowder": "2026-12-13 12:31:46 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_couch": {
+    "criteria": {
+      "has_birch_couch": "2026-12-13 12:57:35 +0300"
     },
     "done": true
   },
@@ -11989,15 +12259,51 @@
     },
     "done": true
   },
+  "clutter:recipes/decorations/stripped_birch_bench": {
+    "criteria": {
+      "has_birch_planks": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_dining_bench": {
+    "criteria": {
+      "has_birch_dining_bench": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/birch_chair": {
+    "criteria": {
+      "has_birch_chair": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
+  "sophisticatedstorage:recipes/misc/birch_barrel": {
+    "criteria": {
+      "has_birch_plank": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/deepslate_tile_stairs": {
     "criteria": {
       "has_deepslate_tiles": "2026-12-13 11:40:06 +0300"
     },
     "done": true
   },
+  "twigs:recipes/tables/birch_table": {
+    "criteria": {
+      "has_bamboo": "2026-12-13 12:57:35 +0300"
+    },
+    "done": true
+  },
   "minecraft:husbandry/plant_seed": {
     "criteria": {
       "wheat": "2026-12-13 12:47:56 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/birch_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-13 12:57:35 +0300"
     },
     "done": true
   },
