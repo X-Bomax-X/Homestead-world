@@ -8738,74 +8738,73 @@
   },
   "incendium:technical/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 11:35:22 +0300"
+      "log_spam_fixer": "2026-12-13 11:45:28 +0300"
     },
     "done": false
   },
   "incendium:technical/on_block": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 11:35:22 +0300"
+      "log_spam_fixer": "2026-12-13 11:45:28 +0300"
     },
     "done": false
   },
   "incendium:technical/feed_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 11:35:22 +0300"
+      "log_spam_fixer": "2026-12-13 11:45:28 +0300"
     },
     "done": false
   },
   "incendium:technical/multiplex_crossbow": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 11:35:22 +0300"
+      "log_spam_fixer": "2026-12-13 11:45:28 +0300"
     },
     "done": false
   },
   "incendium:technical/on_player_hurt": {
     "criteria": {
-      "requirement": "2026-12-13 11:35:40 +0300",
-      "log_spam_fixer": "2026-12-13 11:35:22 +0300"
+      "log_spam_fixer": "2026-12-13 11:45:28 +0300"
     },
-    "done": true
+    "done": false
   },
   "incendium:technical/on_kill": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 11:35:22 +0300"
+      "log_spam_fixer": "2026-12-13 11:45:28 +0300"
     },
     "done": false
   },
   "incendium:technical/on_inventory_change": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 11:35:22 +0300"
+      "log_spam_fixer": "2026-12-13 11:45:28 +0300"
     },
     "done": false
   },
   "incendium:technical/holy_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 11:35:22 +0300"
+      "log_spam_fixer": "2026-12-13 11:45:28 +0300"
     },
     "done": false
   },
   "incendium:technical/inventory/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 11:35:22 +0300"
+      "log_spam_fixer": "2026-12-13 11:45:28 +0300"
     },
     "done": false
   },
   "incendium:technical/give_ghastling": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 11:35:22 +0300"
+      "log_spam_fixer": "2026-12-13 11:45:28 +0300"
     },
     "done": false
   },
   "incendium:technical/inventory/sentrys_wrath": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 11:35:22 +0300"
+      "log_spam_fixer": "2026-12-13 11:45:28 +0300"
     },
     "done": false
   },
   "incendium:technical/firestorm": {
     "criteria": {
-      "log_spam_fixer": "2026-12-13 11:35:22 +0300"
+      "log_spam_fixer": "2026-12-13 11:45:28 +0300"
     },
     "done": false
   },
@@ -8833,6 +8832,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/polished_granite_slab": {
+    "criteria": {
+      "has_polished_granite": "2026-12-13 11:38:36 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/deepslate_brick_wall_from_polished_deepslate_stonecutting": {
     "criteria": {
       "has_polished_deepslate": "2026-12-13 11:34:56 +0300"
@@ -8845,9 +8850,27 @@
     },
     "done": true
   },
+  "supplementaries:recipes/bamboo_spikes": {
+    "criteria": {
+      "minecraft:wooden_slabs": "2026-12-13 11:45:28 +0300"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/blackboard": {
+    "criteria": {
+      "minecraft:wooden_slabs": "2026-12-13 11:45:28 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/cracked_deepslate_tiles": {
     "criteria": {
       "has_deepslate_tiles": "2026-12-13 11:35:15 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_granite_stairs": {
+    "criteria": {
+      "has_polished_granite": "2026-12-13 11:38:36 +0300"
     },
     "done": true
   },
@@ -8878,6 +8901,18 @@
   "minecraft:recipes/building_blocks/polished_deepslate_slab": {
     "criteria": {
       "has_polished_deepslate": "2026-12-13 11:34:56 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_granite_brick_slab": {
+    "criteria": {
+      "has_cut_granite_bricks": "2026-12-13 11:38:25 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/cut_granite_brick_stairs": {
+    "criteria": {
+      "has_cut_granite_bricks": "2026-12-13 11:38:25 +0300"
     },
     "done": true
   },
@@ -8929,6 +8964,24 @@
     },
     "done": true
   },
+  "supplementaries:recipes/jar": {
+    "criteria": {
+      "minecraft:wooden_slabs": "2026-12-13 11:45:28 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/wood_bowl": {
+    "criteria": {
+      "has_wood_bowl": "2026-12-13 11:45:28 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/wood_plate": {
+    "criteria": {
+      "has_wood_plate": "2026-12-13 11:45:28 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/deepslate_bricks": {
     "criteria": {
       "has_polished_deepslate": "2026-12-13 11:34:56 +0300"
@@ -8944,6 +8997,12 @@
   "minecraft:recipes/building_blocks/deepslate_brick_stairs": {
     "criteria": {
       "has_deepslate_bricks": "2026-12-13 11:34:57 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_granite_stairs_from_polished_granite_stonecutting": {
+    "criteria": {
+      "has_polished_granite": "2026-12-13 11:38:36 +0300"
     },
     "done": true
   },
@@ -8965,9 +9024,27 @@
     },
     "done": true
   },
+  "create:recipes/building_blocks/cut_granite_brick_wall": {
+    "criteria": {
+      "has_cut_granite_bricks": "2026-12-13 11:38:25 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/polished_deepslate_stairs": {
     "criteria": {
       "has_polished_deepslate": "2026-12-13 11:34:56 +0300"
+    },
+    "done": true
+  },
+  "handcrafted:recipes/misc/wood_cup": {
+    "criteria": {
+      "has_wood_cup": "2026-12-13 11:45:28 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/composter": {
+    "criteria": {
+      "has_wood_slab": "2026-12-13 11:45:28 +0300"
     },
     "done": true
   },
@@ -8995,6 +9072,12 @@
     },
     "done": true
   },
+  "animal_feeding_trough:recipes/decorations/feeding_trough": {
+    "criteria": {
+      "has_wood_slab": "2026-12-13 11:45:28 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/deepslate_tile_stairs_from_deepslate_tiles_stonecutting": {
     "criteria": {
       "has_deepslate_tiles": "2026-12-13 11:35:15 +0300"
@@ -9007,9 +9090,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/polished_granite_slab_from_polished_granite_stonecutting": {
+    "criteria": {
+      "has_polished_granite": "2026-12-13 11:38:36 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/deepslate_brick_wall": {
     "criteria": {
       "has_deepslate_bricks": "2026-12-13 11:34:57 +0300"
+    },
+    "done": true
+  },
+  "supplementaries:recipes/item_shelf": {
+    "criteria": {
+      "minecraft:wooden_slabs": "2026-12-13 11:45:28 +0300"
     },
     "done": true
   },
