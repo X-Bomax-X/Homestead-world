@@ -1,0 +1,11 @@
+{
+	muted: false
+	fly: false
+	god: false
+	nick: ""
+	last_seen: { dim: "minecraft:overworld", x: -131, y: 117, z: 912, time: 1797234652233L, xRot: 0.04507467f, yRot: 179.69885f }
+	recording: "none"
+	teleport_history: [{ dim: "minecraft:overworld", x: -219, y: -54, z: 847, time: 1796890627595L }]
+	homes: { }
+	kit_use_times: { }
+}
